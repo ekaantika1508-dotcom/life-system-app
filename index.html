@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Life System 2027 · PFLEGIORA</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1d1c1a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Life System">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="The Life System 2027 by PFLEGIORA. One system. Every part of life.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/playfair-display-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Lora';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/lora-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Lora';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/lora-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/nunito-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/nunito-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+:root{--bg:#F4EFE6;--paper:#FCFAF5;--ink:#2F2D2A;--mut:#6F655C;--rule:#E2DACD;--soft:#EDE7DC;--acc:#646B4C;--onacc:#FCFAF5;color-scheme:light}
+:root{--tint:color-mix(in srgb,var(--acc) 16%,var(--paper))}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs,16px)/1.55 var(--fb,Inter,system-ui,sans-serif);overflow-x:clip}
+h1,h2,h3{font-family:var(--fh,"Cormorant Garamond",Georgia,serif);font-weight:600;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5vw,50px)}h2{font-size:27px;margin:34px 0 14px}h3{font-size:21px;margin-bottom:10px}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.app{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}
+body{padding-top:env(safe-area-inset-top)}
+nav.side{background:var(--paper);border-right:1px solid var(--rule);padding:24px 14px;position:sticky;top:0;height:100vh;overflow-y:auto}
+.brand{display:flex;flex-direction:column;gap:6px;margin:0 10px 22px}
+.brand svg{width:32px;height:32px}
+.brand small{font-size:11px;letter-spacing:.32em;color:var(--mut)}
+.brand b{font-family:var(--fh,"Cormorant Garamond",serif);font-size:22px;font-weight:600;line-height:1.1}
+.grp{font-size:12px;color:var(--mut);margin:16px 10px 4px}
+nav.side a{display:flex;align-items:center;padding:8px 10px;border-radius:9px;text-decoration:none;min-height:40px}
+nav.side a[aria-current]{background:var(--acc);color:var(--onacc)}
+nav.side a:hover:not([aria-current]){background:var(--soft)}
+.bottom{display:none}
+.sidefoot{display:flex;gap:6px;margin:18px 4px 0;padding-top:12px;border-top:1px solid var(--rule)}
+.sidefoot a{flex:1;justify-content:center;font-size:14px;border:1px solid var(--rule)}
+.fontcard{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.fontcard button{background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:12px;text-align:left;min-height:72px}
+.fontcard button.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.fontcard b{display:block;font-size:22px;font-weight:600;line-height:1.1}
+.fontcard span{font-size:12px;color:var(--mut)}
+.warn{background:var(--tint);border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:10px}
+main{padding:clamp(18px,4vw,44px);max-width:1160px;width:100%}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.top .sub{margin-top:8px;color:var(--mut)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.g2{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.card{background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:20px}
+.label{font-size:13px;color:var(--mut)}
+.big{font-family:var(--fh,"Cormorant Garamond",serif);font-size:42px;font-weight:600;line-height:1}
+.bar{height:8px;background:var(--soft);border-radius:8px;overflow:hidden;margin:10px 0 6px}
+.bar i{display:block;height:100%;background:var(--acc)}
+.row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--rule)}
+.row:last-child{border-bottom:0}
+.row .tx{flex:1}
+.row .amt{font-variant-numeric:tabular-nums}
+.row .dt{font-size:13px;color:var(--mut)}
+.check{width:26px;height:26px;border:1.5px solid var(--mut);border-radius:7px;background:none;flex:none;display:grid;place-items:center;padding:0;color:var(--onacc)}
+.check.on{background:var(--acc);border-color:var(--acc)}
+.check.on::after{content:"";width:10px;height:6px;border:2px solid currentColor;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.done{text-decoration:line-through;color:var(--mut)}
+.x{background:none;border:0;color:var(--mut);width:34px;height:34px;border-radius:8px;font-size:18px}
+.x:hover{background:var(--soft)}
+input[type=text],input[type=number],input[type=date],input[type=time],select,textarea{width:100%;background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:9px 12px;min-height:44px;font-size:16px}
+textarea{min-height:100px;resize:vertical;font-family:var(--fh,"Cormorant Garamond",serif);font-size:20px;line-height:1.4}
+.add{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.add input[name=t]{flex:1 1 150px}
+.add input[name=a]{flex:0 1 110px}
+.add input[name=dt]{flex:0 1 160px}
+.btn{background:var(--ink);color:var(--paper);border:0;border-radius:10px;padding:0 18px;min-height:44px;font-weight:500}
+.ghost{background:none;border:1px solid var(--rule);border-radius:10px;min-height:44px;padding:0 14px;color:var(--ink)}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pills button{border:1px solid var(--rule);background:none;border-radius:22px;min-height:44px;padding:0 16px}
+.pills button.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.drops{display:flex;gap:8px;flex-wrap:wrap}
+.drop{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--acc);background:none;opacity:.55}
+.drop.on{background:var(--acc);opacity:1}
+.tbl{width:100%;border-collapse:collapse}
+.tbl th{font-weight:500;font-size:13px;color:var(--mut);padding:6px 3px;text-align:center}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl td{padding:5px 3px;text-align:center;border-top:1px solid var(--rule)}
+.tbl td .check{margin:auto}
+.tbl input{min-height:38px;padding:6px;text-align:center}
+.scroll{overflow-x:auto}
+.pct{font-size:14px;color:var(--acc);font-weight:600}
+.tiles{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.tile{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:14px;text-align:left;min-height:88px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none}
+.tile span{font-size:12px;color:var(--mut)}
+.tile b{font-family:var(--fh,"Cormorant Garamond",serif);font-size:21px;font-weight:600;line-height:1.1}
+.tile:hover{border-color:var(--acc)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.cal .dh{font-size:12px;color:var(--mut);text-align:center}
+.day{min-height:64px;border:1px solid var(--rule);border-radius:10px;background:var(--paper);display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:6px;font-size:13px;text-align:left}
+.day.today{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.day em{font-style:normal;font-size:11px;font-weight:600;border-radius:6px;padding:1px 6px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.day small{font-size:11px;color:var(--mut)}
+.s-M em{background:color-mix(in srgb,#B8B47A 45%,var(--paper))}.s-A em{background:color-mix(in srgb,#C9A27E 45%,var(--paper))}.s-N em{background:var(--ink);color:var(--paper)}.s-O em{border:1px solid var(--rule);color:var(--mut)}.s-V em{background:var(--tint)}
+.mini{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.mini a{text-decoration:none;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:12px}
+.mini b{font-family:var(--fh,"Cormorant Garamond",serif);font-size:19px}
+.mini .cal{gap:2px;margin-top:6px}
+.mini .cal span{font-size:11px;text-align:center;padding:2px 0;border-radius:4px}
+.mini .cal span.ev{background:var(--tint);color:var(--ink);font-weight:600}
+.week{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.blocks .row{padding:3px 0}
+.blocks .row .dt{width:48px;flex:none}
+.blocks input{min-height:36px;border-color:transparent;background:transparent}
+.blocks input:focus{background:var(--bg);border-color:var(--rule)}
+.nsg{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.nsg button{aspect-ratio:1;border:1px solid var(--rule);background:var(--paper);border-radius:8px;font-size:13px}
+.nsg button.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:10px}
+.sw button{background:none;border:1px solid var(--rule);border-radius:12px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;color:var(--mut)}
+.sw i{width:40px;height:40px;border-radius:50%;border:1px solid var(--rule)}
+.sw button.on{border-color:var(--ink);color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.set{display:grid;gap:22px}
+.set .label{margin-bottom:8px}
+.hero{background:var(--acc);color:var(--onacc);border-radius:20px;padding:clamp(22px,4vw,40px);display:grid;gap:14px}
+.hero h1{color:var(--onacc)}
+.hero .icon{width:64px;height:64px}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.links a{display:inline-flex;align-items:center;gap:10px;background:var(--paper);color:var(--ink);text-decoration:none;border-radius:12px;padding:0 18px;min-height:48px;font-weight:500;border:1px solid var(--rule)}
+.links svg{width:20px;height:20px}
+.quote{font-family:var(--fh,"Cormorant Garamond",serif);font-size:24px;line-height:1.3}
+.note{font-size:13px;color:var(--mut);margin-top:28px}
+.dnav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sheet{position:fixed;left:0;right:0;bottom:0;margin:auto;max-width:560px;max-height:80vh;overflow:auto;background:var(--paper);border:1px solid var(--rule);border-radius:18px 18px 0 0;padding:22px;box-shadow:0 -10px 40px rgba(0,0,0,.15);transform:translateY(110%);transition:transform .25s;z-index:20}
+.sheet.open{transform:none}
+.sheet .tiles{margin:12px 0 18px}
+.splash{position:fixed;inset:0;background:var(--bg);display:grid;place-items:center;text-align:center;z-index:30;transition:opacity .6s}
+.splash.hide{opacity:0;pointer-events:none}
+.splash svg{width:56px;height:56px;margin-bottom:14px}
+.onb{max-width:520px;margin:6vh auto;display:grid;gap:18px}
+@media(prefers-reduced-motion:reduce){.sheet,.splash{transition:none}}
+@media(max-width:860px){
+ .app{grid-template-columns:minmax(0,1fr)}
+ nav.side{display:none}
+ .bottom{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--rule);z-index:10;padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+ .bottom a,.bottom button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;padding:6px 2px;text-decoration:none;background:none;border:0;border-radius:10px;min-height:52px;justify-content:center}
+ .bottom svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6}
+ .bottom [aria-current]{color:var(--acc);font-weight:600}
+ main{padding-bottom:110px}
+ .day{min-height:54px;padding:4px}
+ .day em{font-size:10px;padding:0 3px}
+}
+</style>
+</head>
+<body>
+<div class="splash hide" id="splash" aria-hidden="true"><div><svg viewBox="0 0 100 100" class="logo"></svg><h1 id="splash-t"></h1><p class="label" style="margin-top:8px">THE LIFE SYSTEM · PFLEGIORA</p></div></div>
+<div class="app">
+<nav class="side" id="side" aria-label="Sections"></nav>
+<main id="view"></main>
+</div>
+<nav class="bottom" id="bottom" aria-label="Quick"></nav>
+<div class="sheet" id="sheet" role="dialog" aria-label="Menu"></div>
+
+<script>
+{
+const K='ls27-app-v3';
+const ICON=(h,c,d)=>`<path d="M50 90 C20 68 6 52 6 33 C6 18 17 8 30 8 C39 8 46 13 50 20 C54 13 61 8 70 8 C83 8 94 18 94 33 C94 52 80 68 50 90 Z" style="fill:${h}"/><rect x="42" y="28" width="16" height="42" rx="5" style="fill:${c}"/><rect x="29" y="41" width="42" height="16" rx="5" style="fill:${c}"/><circle cx="88" cy="12" r="8" style="fill:${d}"/>`;
+const IG='https://www.instagram.com/pflegiora/', TT='https://www.tiktok.com/@pflegiora';
+
+/* ---------- text ---------- */
+const L={
+en:{loc:'en-GB',
+g_plan:'Plan',g_life:'Life',g_reflect:'Reflect',g_brand:'PFLEGIORA',
+dashboard:'Home',today:'Today',week:'Week',month:'Month',year:'Year 2027',shifts:'Time & shifts',finance:'Finance',wellbeing:'Wellbeing',work:'Work & study',home:'Home & life',journal:'Journal',notes:'Notes',review:'Review',about:'About PFLEGIORA',settings:'Settings',menu:'Menu',
+morning:'Good morning',afternoon:'Good afternoon',evening:'Good evening',welcome:n=>`Welcome, ${n}`,welcomeBack:n=>`Welcome back, ${n}`,tagline:'One system. Every part of life.',
+pri:"Today's priorities",openTodos:n=>`${n} open to-dos`,balance:'Balance this month',habWeek:'Habits this week',water:'Water',waterOf:n=>`${n} of 8 glasses`,hoursMonth:'Shift hours this month',allSec:'All sections',nextUp:'Coming up',nothing:'Nothing planned yet.',
+add:'Add',addPh:'Add an item',amount:'Amount',date:'Date',close:'Close',todayBtn:'Today',prev:'Previous',next:'Next',
+top3:'Top three',schedule:'Time blocks',todo:'To-do',appts:'Appointments',meals:'Meals',mealN:['Breakfast','Lunch','Dinner'],mood:'Mood',moods:['Low','Tired','Calm','Good','Great'],grat:'Grateful for',refl:'End-of-day reflection',sleep:'Sleep (h)',exercise:'Exercise (min)',
+wpri:'Weekly priorities',wreview:'Weekly review',wd:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+mgoals:'Monthly goals',mpri:'Monthly priorities',mnotes:'Month notes',tapDay:'Tap a day to open it.',
+agoals:'Annual goals',idates:'Important dates',bucket:'Bucket list',vision:'Vision for 2027',projects:'Yearly projects',
+shiftHint:'Tap a day to switch: morning, afternoon, night, day off, vacation, empty.',sh:['Morning','Afternoon','Night','Day off','Vacation'],planned:'Planned hours',overtime:'Overtime (h)',otTotal:'Overtime total',shNote:'Sample lengths: morning and afternoon 8 h, night 10 h.',
+income:'Income',fixed:'Fixed expenses',variable:'Variable expenses',subs:'Subscriptions',debt:'Debts (remaining)',savings:'Savings goal',efund:'Emergency fund',goal:'Goal',saved:'Saved',spent:'Spent',left:'Left',nospend:'No-spend days',autoCalc:'Totals are calculated for you.',
+habits:'Habit tracker',habit:'Habit',newHabit:'New habit',moodWeek:'Mood, sleep and exercise this week',avgSleep:'Average sleep',totalEx:'Exercise total',selfcare:'Self-care ideas',routines:'Routines',
+wproj:'Work projects',tasks:'Tasks',assign:'Assignments',exams:'Exams',reading:'Reading list',learn:'Learning goals',skills:'Skills to grow',
+clean:'Cleaning schedule',grocery:'Grocery list',mealplan:'Meal plan this week',maint:'Home maintenance',errands:'Errands',travel:'Travel plans',houseinfo:'Household information',
+entry:'Journal entry',brain:'Brain dump',achieve:'Achievements',lessons:'Lessons learned',future:'Future aspirations',write:'Start writing…',
+notesPh:'Ideas, lists, anything…',
+monthStats:'This month in numbers',habitsDone:'Habits done',journalDays:'Journal days',revWins:'Achievements',revChall:'Challenges',revLess:'Lessons learned',revNext:'Priorities for next month',yearRev:'Year review 2027',yrAcc:'Annual accomplishments',yrUnf:'Unfinished goals',yrFut:'Future priorities',yrFinal:'Final reflection',
+aboutLead:'PFLEGIORA creates clear, practical digital resources for learning, organisation and everyday life.',
+visionT:'Vision',visionX:'A world where everyone who cares for others has the clarity, knowledge and calm to care for themselves too.',
+missionT:'Mission',missionX:'We make learning and everyday organisation simpler: with nursing education (Pflege lernen) that is easy to understand, and with planning tools like The Life System that bring every part of life into one calm system.',
+learnT:'Learn Pflege with PFLEGIORA',learnX:'PFLEGIORA began as a place to learn Pflege (nursing care). The Life System grew from the same idea: structure helps you learn, work shifts and live well. Follow us for short lessons, exam tips and life in care.',
+follow:'Follow PFLEGIORA',draft:'Draft text for the owner to approve.',
+setName:'Your name',setNameHint:'Used for the welcome greeting.',setLang:'Language',setMode:'Appearance',modes:['Auto','Light','Dark'],setBg:'Background',bgs:{ivory:'Ivory',white:'White',sand:'Sand'},setAcc:'Accent colour',setWeek:'Week starts on',wkOpt:['Monday','Sunday'],reset:'Reset all data',resetSure:'Tap again to erase everything',
+onbT:'Welcome to The Life System',onbX:"Let's set up your planner. You can change everything later in Settings.",onbName:'What should we call you?',start:'Start planning',
+proto:'Preview version · Your data is encrypted and stays on this device.'},
+
+de:{loc:'de-DE',
+g_plan:'Planen',g_life:'Leben',g_reflect:'Reflektieren',g_brand:'PFLEGIORA',
+dashboard:'Start',today:'Heute',week:'Woche',month:'Monat',year:'Jahr 2027',shifts:'Zeit & Schichten',finance:'Finanzen',wellbeing:'Wohlbefinden',work:'Arbeit & Studium',home:'Zuhause & Alltag',journal:'Journal',notes:'Notizen',review:'Rückblick',about:'Über PFLEGIORA',settings:'Einstellungen',menu:'Menü',
+morning:'Guten Morgen',afternoon:'Guten Tag',evening:'Guten Abend',welcome:n=>`Willkommen, ${n}`,welcomeBack:n=>`Willkommen zurück, ${n}`,tagline:'One system. Every part of life.',
+pri:'Prioritäten heute',openTodos:n=>`${n} offene Aufgaben`,balance:'Saldo diesen Monat',habWeek:'Gewohnheiten diese Woche',water:'Wasser',waterOf:n=>`${n} von 8 Gläsern`,hoursMonth:'Schichtstunden diesen Monat',allSec:'Alle Bereiche',nextUp:'Demnächst',nothing:'Noch nichts geplant.',
+add:'Hinzufügen',addPh:'Eintrag hinzufügen',amount:'Betrag',date:'Datum',close:'Schließen',todayBtn:'Heute',prev:'Zurück',next:'Weiter',
+top3:'Die wichtigsten drei',schedule:'Zeitblöcke',todo:'Aufgaben',appts:'Termine',meals:'Mahlzeiten',mealN:['Frühstück','Mittagessen','Abendessen'],mood:'Stimmung',moods:['Schwach','Müde','Ruhig','Gut','Super'],grat:'Dankbar für',refl:'Tagesreflexion',sleep:'Schlaf (Std.)',exercise:'Bewegung (Min.)',
+wpri:'Wochenprioritäten',wreview:'Wochenrückblick',wd:['Mo','Di','Mi','Do','Fr','Sa','So'],
+mgoals:'Monatsziele',mpri:'Monatsprioritäten',mnotes:'Monatsnotizen',tapDay:'Tippe auf einen Tag, um ihn zu öffnen.',
+agoals:'Jahresziele',idates:'Wichtige Termine',bucket:'Bucket List',vision:'Vision für 2027',projects:'Jahresprojekte',
+shiftHint:'Tippe auf einen Tag zum Wechseln: Früh, Spät, Nacht, frei, Urlaub, leer.',sh:['Früh','Spät','Nacht','Frei','Urlaub'],planned:'Geplante Stunden',overtime:'Überstunden (Std.)',otTotal:'Überstunden gesamt',shNote:'Beispiel: Früh und Spät 8 Std., Nacht 10 Std.',
+income:'Einnahmen',fixed:'Fixkosten',variable:'Variable Ausgaben',subs:'Abos',debt:'Schulden (Rest)',savings:'Sparziel',efund:'Notgroschen',goal:'Ziel',saved:'Gespart',spent:'Ausgaben',left:'Übrig',nospend:'Ausgabenfreie Tage',autoCalc:'Summen werden automatisch berechnet.',
+habits:'Gewohnheiten',habit:'Gewohnheit',newHabit:'Neue Gewohnheit',moodWeek:'Stimmung, Schlaf und Bewegung diese Woche',avgSleep:'Schlaf im Schnitt',totalEx:'Bewegung gesamt',selfcare:'Selfcare-Ideen',routines:'Routinen',
+wproj:'Arbeitsprojekte',tasks:'Aufgaben',assign:'Hausarbeiten & Abgaben',exams:'Prüfungen',reading:'Leseliste',learn:'Lernziele',skills:'Kompetenzen',
+clean:'Putzplan',grocery:'Einkaufsliste',mealplan:'Essensplan diese Woche',maint:'Instandhaltung',errands:'Erledigungen',travel:'Reisepläne',houseinfo:'Haushaltsinfos',
+entry:'Journaleintrag',brain:'Brain Dump',achieve:'Erfolge',lessons:'Gelernte Lektionen',future:'Zukunftswünsche',write:'Schreib los…',
+notesPh:'Ideen, Listen, alles…',
+monthStats:'Dieser Monat in Zahlen',habitsDone:'Gewohnheiten erledigt',journalDays:'Journaltage',revWins:'Erfolge',revChall:'Herausforderungen',revLess:'Gelernte Lektionen',revNext:'Prioritäten nächsten Monat',yearRev:'Jahresrückblick 2027',yrAcc:'Erfolge des Jahres',yrUnf:'Offene Ziele',yrFut:'Zukünftige Prioritäten',yrFinal:'Abschließende Reflexion',
+aboutLead:'PFLEGIORA entwickelt klare, praktische digitale Ressourcen für Lernen, Organisation und Alltag.',
+visionT:'Vision',visionX:'Eine Welt, in der alle, die für andere sorgen, die Klarheit, das Wissen und die Ruhe haben, auch für sich selbst zu sorgen.',
+missionT:'Mission',missionX:'Wir machen Lernen und Alltagsorganisation einfacher: mit verständlicher Pflegebildung (Pflege lernen) und mit Planungswerkzeugen wie The Life System, die jeden Lebensbereich in ein ruhiges System bringen.',
+learnT:'Pflege lernen mit PFLEGIORA',learnX:'PFLEGIORA begann als Ort, um Pflege zu lernen. The Life System wächst aus derselben Idee: Struktur hilft beim Lernen, im Schichtdienst und im Leben. Folge uns für kurze Lerneinheiten, Prüfungstipps und Alltag in der Pflege.',
+follow:'PFLEGIORA folgen',draft:'Entwurfstext, Freigabe durch die Inhaberin ausstehend.',
+setName:'Dein Name',setNameHint:'Für die Begrüßung.',setLang:'Sprache',setMode:'Darstellung',modes:['Auto','Hell','Dunkel'],setBg:'Hintergrund',bgs:{ivory:'Elfenbein',white:'Weiß',sand:'Sand'},setAcc:'Akzentfarbe',setWeek:'Woche beginnt am',wkOpt:['Montag','Sonntag'],reset:'Alle Daten löschen',resetSure:'Nochmal tippen, um alles zu löschen',
+onbT:'Willkommen bei The Life System',onbX:'Richte deinen Planer ein. Alles lässt sich später in den Einstellungen ändern.',onbName:'Wie dürfen wir dich nennen?',start:'Loslegen',
+proto:'Vorschauversion · Deine Daten sind verschlüsselt und bleiben auf diesem Gerät.'},
+
+id:{loc:'id-ID',
+g_plan:'Rencana',g_life:'Kehidupan',g_reflect:'Refleksi',g_brand:'PFLEGIORA',
+dashboard:'Beranda',today:'Hari ini',week:'Minggu',month:'Bulan',year:'Tahun 2027',shifts:'Waktu & shift',finance:'Keuangan',wellbeing:'Kesejahteraan',work:'Kerja & studi',home:'Rumah & keseharian',journal:'Jurnal',notes:'Catatan',review:'Review',about:'Tentang PFLEGIORA',settings:'Pengaturan',menu:'Menu',
+morning:'Selamat pagi',afternoon:'Selamat siang',evening:'Selamat malam',welcome:n=>`Selamat datang, ${n}`,welcomeBack:n=>`Selamat datang kembali, ${n}`,tagline:'One system. Every part of life.',
+pri:'Prioritas hari ini',openTodos:n=>`${n} tugas belum selesai`,balance:'Saldo bulan ini',habWeek:'Kebiasaan minggu ini',water:'Air minum',waterOf:n=>`${n} dari 8 gelas`,hoursMonth:'Jam shift bulan ini',allSec:'Semua bagian',nextUp:'Akan datang',nothing:'Belum ada rencana.',
+add:'Tambah',addPh:'Tambah item',amount:'Jumlah',date:'Tanggal',close:'Tutup',todayBtn:'Hari ini',prev:'Sebelumnya',next:'Berikutnya',
+top3:'Tiga utama',schedule:'Blok waktu',todo:'Daftar tugas',appts:'Janji temu',meals:'Makan',mealN:['Sarapan','Makan siang','Makan malam'],mood:'Suasana hati',moods:['Lesu','Lelah','Tenang','Baik','Hebat'],grat:'Bersyukur untuk',refl:'Refleksi akhir hari',sleep:'Tidur (jam)',exercise:'Olahraga (menit)',
+wpri:'Prioritas minggu ini',wreview:'Review mingguan',wd:['Sen','Sel','Rab','Kam','Jum','Sab','Min'],
+mgoals:'Target bulanan',mpri:'Prioritas bulanan',mnotes:'Catatan bulan ini',tapDay:'Ketuk tanggal untuk membukanya.',
+agoals:'Target tahunan',idates:'Tanggal penting',bucket:'Bucket list',vision:'Visi 2027',projects:'Proyek tahunan',
+shiftHint:'Ketuk tanggal untuk mengganti: pagi, siang, malam, libur, cuti, kosong.',sh:['Pagi','Siang','Malam','Libur','Cuti'],planned:'Jam terencana',overtime:'Lembur (jam)',otTotal:'Total lembur',shNote:'Contoh durasi: pagi dan siang 8 jam, malam 10 jam.',
+income:'Pemasukan',fixed:'Pengeluaran tetap',variable:'Pengeluaran variabel',subs:'Langganan',debt:'Utang (sisa)',savings:'Target tabungan',efund:'Dana darurat',goal:'Target',saved:'Terkumpul',spent:'Keluar',left:'Sisa',nospend:'Hari tanpa belanja',autoCalc:'Total dihitung otomatis.',
+habits:'Pelacak kebiasaan',habit:'Kebiasaan',newHabit:'Kebiasaan baru',moodWeek:'Mood, tidur dan olahraga minggu ini',avgSleep:'Rata-rata tidur',totalEx:'Total olahraga',selfcare:'Ide self-care',routines:'Rutinitas',
+wproj:'Proyek kerja',tasks:'Tugas',assign:'Tugas kuliah',exams:'Ujian',reading:'Daftar bacaan',learn:'Target belajar',skills:'Keterampilan',
+clean:'Jadwal bersih-bersih',grocery:'Daftar belanja',mealplan:'Menu minggu ini',maint:'Perawatan rumah',errands:'Urusan',travel:'Rencana perjalanan',houseinfo:'Info rumah tangga',
+entry:'Jurnal hari ini',brain:'Brain dump',achieve:'Pencapaian',lessons:'Pelajaran',future:'Cita-cita',write:'Mulai menulis…',
+notesPh:'Ide, daftar, apa saja…',
+monthStats:'Bulan ini dalam angka',habitsDone:'Kebiasaan tercapai',journalDays:'Hari menulis jurnal',revWins:'Pencapaian',revChall:'Tantangan',revLess:'Pelajaran',revNext:'Prioritas bulan depan',yearRev:'Review tahun 2027',yrAcc:'Pencapaian tahun ini',yrUnf:'Target yang belum selesai',yrFut:'Prioritas ke depan',yrFinal:'Refleksi akhir tahun',
+aboutLead:'PFLEGIORA membuat sumber digital yang jelas dan praktis untuk belajar, berorganisasi, dan kehidupan sehari-hari.',
+visionT:'Visi',visionX:'Dunia di mana setiap orang yang merawat orang lain juga punya kejelasan, pengetahuan, dan ketenangan untuk merawat dirinya sendiri.',
+missionT:'Misi',missionX:'Kami membuat belajar dan mengatur keseharian jadi lebih mudah: lewat edukasi keperawatan (Pflege lernen) yang mudah dipahami, dan lewat alat perencanaan seperti The Life System yang menyatukan setiap bagian hidup dalam satu sistem yang tenang.',
+learnT:'Belajar Pflege bersama PFLEGIORA',learnX:'PFLEGIORA berawal sebagai tempat belajar Pflege (keperawatan). The Life System tumbuh dari ide yang sama: struktur membantu kita belajar, bekerja shift, dan hidup lebih seimbang. Ikuti kami untuk materi singkat, tips ujian, dan kehidupan di dunia perawatan.',
+follow:'Ikuti PFLEGIORA',draft:'Teks draf, menunggu persetujuan pemilik.',
+setName:'Nama kamu',setNameHint:'Dipakai untuk sapaan selamat datang.',setLang:'Bahasa',setMode:'Tampilan',modes:['Otomatis','Terang','Gelap'],setBg:'Latar',bgs:{ivory:'Gading',white:'Putih',sand:'Pasir'},setAcc:'Warna aksen',setWeek:'Minggu dimulai hari',wkOpt:['Senin','Minggu'],reset:'Hapus semua data',resetSure:'Ketuk lagi untuk menghapus semuanya',
+onbT:'Selamat datang di The Life System',onbX:'Yuk atur planner kamu. Semua bisa diubah nanti di Pengaturan.',onbName:'Kami panggil kamu siapa?',start:'Mulai merencanakan',
+proto:'Versi pratinjau · Datamu terenkripsi dan tetap di perangkat ini.'}};
+
+
+const X={
+en:{about:'About us',aboutT:'About us',aboutLead:'PFLEGIORA is a bilingual learning platform for nursing care (Pflege). The Life System is our planner for everyone who learns, works shifts and organises everyday life.',twoT:'More than a planner',
+learnT:'Learn Pflege with PFLEGIORA',learnX:'We explain nursing knowledge briefly, accurately and close to practice, in German and Indonesian.',forWhoT:'For whom?',forWho:'Nursing trainees (Azubis), nurses and everyone in the recognition process (Anerkennung) in Germany.',
+offers:[['Micro-lessons','Theory chapter by chapter, following the training textbook'],['Skill Lab','Full videos on all platforms'],['Animation with Ora','Full episodes on YouTube'],['Fun facts & quiz','Relaxed learning and exam practice']],
+lsT:'The Life System',lsX:'The same idea as our lessons, clear structure, now for your whole life: study, shifts, money, health and home in one calm system. Available as a planner for Goodnotes and as this app.',
+visionT:'Vision',visionX:'Making nursing knowledge understandable for everyone: bilingual, accurate and practical.',missionT:'Mission',
+mission:[['Explain expert knowledge briefly and clearly',''],['Checked with official sources','RKI · DNQP · AWMF · WHO'],['Connect theory with nursing practice',''],['Support trainees and nurses','including Indonesian nurses in Germany']],
+whereT:'Where to learn with us',whereX:'Instagram & TikTok: 1-minute videos. Full chapters and episodes on YouTube.',web:'Website',yt:'Full chapters & episodes',srcNote:'Checked with sources such as RKI · DNQP · AWMF · WHO',
+authCreate:'Create your account',authCreateX:'Your planner is protected by your password and encrypted on this device.',signInT:'Sign in',signInX:'Enter your password to open your planner.',email:'Email',pw:'Password',pw2:'Repeat password',show:'Show password',
+strength:['Too weak','Weak','Okay','Strong','Very strong'],pwRule:'At least 10 characters, with letters and numbers.',create:'Create account',signIn:'Sign in',wrong:'Email or password is not correct.',locked:n=>`Too many attempts. Try again in ${n} seconds.`,
+mismatch:'The passwords do not match.',weakPw:'Please choose a stronger password.',badEmail:'Please enter a valid email address.',needOk:'Please confirm the storage note.',forgot:'Forgot password?',
+forgotX:'In the full app you will get a reset link by email. In this prototype your data is encrypted with your password only, so it cannot be opened without it. You can erase this device and start again.',
+erase:'Erase this device',eraseSure:'Tap again to erase all data',consent:'I agree that my planner data is stored encrypted on this device.',secT:'Account & security',autolock:'Auto-lock after',never:'Never',lockNow:'Lock now',
+changePw:'Change password',curPw:'Current password',newPw:'New password',pwChanged:'Password changed.',encNote:'Your data is encrypted with AES-256. The key comes from your password (PBKDF2, 310,000 rounds) and is never stored. Without your password nobody can read it.',
+noCrypto:'This browser cannot encrypt data. Please use a current browser over https.',working:'One moment…'},
+de:{about:'Über uns',aboutT:'Über uns',aboutLead:'PFLEGIORA ist eine zweisprachige Lernplattform für die Pflege. The Life System ist unser Planer für alle, die lernen, im Schichtdienst arbeiten und ihren Alltag organisieren.',twoT:'Mehr als ein Planer',
+learnT:'Pflege lernen mit PFLEGIORA',learnX:'Wir erklären Pflegewissen kurz, korrekt und praxisnah, auf Deutsch und Indonesisch.',forWhoT:'Für wen?',forWho:'Pflege-Azubis, Pflegekräfte und alle im Anerkennungsverfahren.',
+offers:[['Mikro-Lektion','Theorie pro Kapitel nach dem Ausbildungsbuch'],['Skill Lab','Ganze Videos auf allen Plattformen'],['Animation mit Ora','Ganze Episoden auf YouTube'],['Fun Fact & Quiz','Entspannt lernen und Prüfungsfragen üben']],
+lsT:'The Life System',lsX:'Die gleiche Idee wie in unseren Lektionen, klare Struktur, jetzt für dein ganzes Leben: Lernen, Schichten, Geld, Gesundheit und Zuhause in einem ruhigen System. Als Planer für Goodnotes und als diese App.',
+visionT:'Vision',visionX:'Pflegewissen für alle verständlich machen – zweisprachig, korrekt und praxisnah.',missionT:'Mission',
+mission:[['Fachwissen kurz & klar erklären',''],['Mit offiziellen Quellen geprüft','RKI · DNQP · AWMF · WHO'],['Theorie mit Pflegepraxis verbinden',''],['Auszubildende & Pflegekräfte unterstützen','auch indonesische Pflegekräfte in Deutschland']],
+whereT:'So findest du uns',whereX:'Instagram & TikTok: 1-Minuten-Videos. Ganze Kapitel & Episoden auf YouTube.',web:'Website',yt:'Ganze Kapitel & Episoden',srcNote:'Geprüft mit Quellen wie RKI · DNQP · AWMF · WHO',
+authCreate:'Konto erstellen',authCreateX:'Dein Planer ist mit deinem Passwort geschützt und auf diesem Gerät verschlüsselt.',signInT:'Anmelden',signInX:'Gib dein Passwort ein, um deinen Planer zu öffnen.',email:'E-Mail',pw:'Passwort',pw2:'Passwort wiederholen',show:'Passwort anzeigen',
+strength:['Zu schwach','Schwach','Okay','Stark','Sehr stark'],pwRule:'Mindestens 10 Zeichen, mit Buchstaben und Zahlen.',create:'Konto erstellen',signIn:'Anmelden',wrong:'E-Mail oder Passwort ist falsch.',locked:n=>`Zu viele Versuche. Bitte in ${n} Sekunden erneut versuchen.`,
+mismatch:'Die Passwörter stimmen nicht überein.',weakPw:'Bitte wähle ein stärkeres Passwort.',badEmail:'Bitte gib eine gültige E-Mail-Adresse ein.',needOk:'Bitte bestätige den Speicherhinweis.',forgot:'Passwort vergessen?',
+forgotX:'In der fertigen App bekommst du einen Link zum Zurücksetzen per E-Mail. In diesem Prototyp sind deine Daten nur mit deinem Passwort verschlüsselt und ohne es nicht lesbar. Du kannst dieses Gerät löschen und neu beginnen.',
+erase:'Dieses Gerät löschen',eraseSure:'Nochmal tippen, um alle Daten zu löschen',consent:'Ich bin einverstanden, dass meine Planerdaten verschlüsselt auf diesem Gerät gespeichert werden.',secT:'Konto & Sicherheit',autolock:'Automatisch sperren nach',never:'Nie',lockNow:'Jetzt sperren',
+changePw:'Passwort ändern',curPw:'Aktuelles Passwort',newPw:'Neues Passwort',pwChanged:'Passwort geändert.',encNote:'Deine Daten sind mit AES-256 verschlüsselt. Der Schlüssel entsteht aus deinem Passwort (PBKDF2, 310.000 Runden) und wird nie gespeichert. Ohne dein Passwort kann niemand sie lesen.',
+noCrypto:'Dieser Browser kann nicht verschlüsseln. Bitte einen aktuellen Browser mit https nutzen.',working:'Einen Moment…'},
+id:{about:'Tentang kami',aboutT:'Tentang kami',aboutLead:'PFLEGIORA adalah platform belajar keperawatan dua bahasa. The Life System adalah planner kami untuk semua yang belajar, bekerja shift, dan mengatur keseharian.',twoT:'Lebih dari sekadar planner',
+learnT:'Belajar Pflege bersama PFLEGIORA',learnX:'Kami menjelaskan ilmu keperawatan secara singkat, akurat, dan dekat dengan praktik, dalam bahasa Jerman dan Indonesia.',forWhoT:'Untuk siapa?',forWho:'Azubi, perawat, dan perawat Indonesia yang sedang proses Anerkennung di Jerman.',
+offers:[['Mikro-Lektion','Teori per bab sesuai buku Ausbildung'],['Skill Lab','Video utuh di semua platform'],['Animation mit Ora','Episode full di YouTube'],['Fun Fact & Quiz','Belajar santai & latihan soal ujian']],
+lsT:'The Life System',lsX:'Ide yang sama dengan materi belajar kami, yaitu struktur yang jelas, kini untuk seluruh hidupmu: belajar, shift, keuangan, kesehatan, dan rumah dalam satu sistem yang tenang. Tersedia sebagai planner Goodnotes dan aplikasi ini.',
+visionT:'Visi',visionX:'Menjadikan ilmu keperawatan mudah dipahami semua orang — dua bahasa, akurat, dan dekat dengan praktik.',missionT:'Misi',
+mission:[['Menjelaskan ilmu keperawatan singkat & jelas',''],['Diperiksa dengan sumber resmi','RKI · DNQP · AWMF · WHO'],['Menghubungkan teori dengan praktik keperawatan',''],['Mendukung Azubi & perawat Indonesia di Jerman','']],
+whereT:'Temukan kami di sini',whereX:'Instagram & TikTok: video 1 menit. Versi full (1 bab & episode) di YouTube.',web:'Website',yt:'Versi full hanya di sini',srcNote:'Diperiksa dengan sumber seperti RKI · DNQP · AWMF · WHO',
+authCreate:'Buat akun kamu',authCreateX:'Planner kamu dilindungi kata sandi dan dienkripsi di perangkat ini.',signInT:'Masuk',signInX:'Masukkan kata sandi untuk membuka planner kamu.',email:'Email',pw:'Kata sandi',pw2:'Ulangi kata sandi',show:'Tampilkan kata sandi',
+strength:['Terlalu lemah','Lemah','Cukup','Kuat','Sangat kuat'],pwRule:'Minimal 10 karakter, berisi huruf dan angka.',create:'Buat akun',signIn:'Masuk',wrong:'Email atau kata sandi salah.',locked:n=>`Terlalu banyak percobaan. Coba lagi dalam ${n} detik.`,
+mismatch:'Kata sandi tidak sama.',weakPw:'Pilih kata sandi yang lebih kuat.',badEmail:'Masukkan alamat email yang benar.',needOk:'Centang dulu catatan penyimpanan.',forgot:'Lupa kata sandi?',
+forgotX:'Di aplikasi lengkap kamu akan menerima link reset lewat email. Di prototipe ini data hanya dienkripsi dengan kata sandimu, jadi tidak bisa dibuka tanpanya. Kamu bisa menghapus data di perangkat ini dan mulai lagi.',
+erase:'Hapus data perangkat ini',eraseSure:'Ketuk lagi untuk menghapus semua data',consent:'Saya setuju data planner saya disimpan terenkripsi di perangkat ini.',secT:'Akun & keamanan',autolock:'Kunci otomatis setelah',never:'Tidak pernah',lockNow:'Kunci sekarang',
+changePw:'Ganti kata sandi',curPw:'Kata sandi saat ini',newPw:'Kata sandi baru',pwChanged:'Kata sandi sudah diganti.',encNote:'Data kamu dienkripsi dengan AES-256. Kuncinya dibuat dari kata sandimu (PBKDF2, 310.000 putaran) dan tidak pernah disimpan. Tanpa kata sandimu, tidak ada yang bisa membacanya.',
+noCrypto:'Browser ini tidak bisa mengenkripsi data. Gunakan browser terbaru lewat https.',working:'Sebentar…'}};
+for(const k in X)Object.assign(L[k],X[k]);
+
+
+const Y={
+en:{personal:'Personal',goals:'Goals',focus:'Focus timer',study:'Study timetable',clients:'Clients & invoices',family:'Family',search:'Search',quick:'Quick add',
+moodsN:['Happy','Calm','Grateful','Motivated','Energetic','Tired','Stressed','Anxious','Sad','Irritated','Lonely','Unwell'],moodHint:'Choose all that fit today.',moodNote:'What is behind it?',
+rolesT:'What describes you?',rolesHint:'Choose all that fit. Your home screen adapts, and every section stays available.',roles:{student:'Student / trainee',employee:'Employee',shift:'Shift worker / healthcare',free:'Freelancer / business',parent:'Parent / household',other:'Something else'},forYou:'For you',
+inDays:n=>n===0?'today':n===1?'tomorrow':`in ${n} days`,qTarget:'Add to',qTargets:['To-do today','Grocery list','Brain dump','Expense this month'],added:'Added.',
+searchPh:'Search tasks, notes, journal…',noRes:'No results.',
+focusStart:'Start',focusPause:'Pause',focusReset:'Reset',focusWork:'Focus',focusBreak:'Break',focusLen:'Focus (min)',breakLen:'Break (min)',sessions:n=>`${n} focus sessions today`,focusMin:'Focus minutes today',
+goalsHint:'Move the slider to update progress.',deadline:'Deadline',progress:'Progress',
+ttT:'Weekly timetable',ttHint:'Add classes, lectures or training days for each weekday.',subject:'Subject or class',time:'Time',grades:'Grades',
+invoices:'Invoices',clientList:'Clients',paidOpen:'Tick an invoice when it is paid.',open:'Open',paid:'Paid',
+famMembers:'Family members',famActs:'Activities & appointments',famTodo:'Family to-dos',school:'School & daycare dates',
+pInfo:'Personal information',pInfoPh:'Name, birthday, address, phone…',emerg:'Emergency contacts',emergPh:'Name · relation · phone',impInfo:'Important information',impPh:'Insurance, doctor, documents…',lifePri:'Personal priorities',
+backupT:'Backup',copyBk:'Copy backup',copied:'Backup copied. Keep it somewhere safe.',restorePh:'Paste a backup here to restore it',restoreBtn:'Restore',restored:'Backup restored.',badBk:'This is not a valid backup.',topMood:'Most common mood',
+dTitle:'PFLEGIORA Design',dLead:'PFLEGIORA Design creates calm, beautiful planning tools for real life. The Life System is our first collection: one planner and one app for every part of your life, whoever you are.',
+dVision:'A clear, calm life system for everyone: for study, work, shifts, family and everything in between.',
+dMission:[['Design that calms','Editorial, minimal layouts that make planning feel good, not stressful.'],['Made for everyone','Students, employees, shift workers, freelancers and parents: one system that adapts to you.'],['Honest and private','Your data belongs to you and is protected by your password.'],['Clarity from learning','The same clarity as our nursing lessons: understand, plan, apply.']],
+lTitle:'PFLEGIORA Learning',lLead:'PFLEGIORA is not only a planner. It is also a bilingual learning platform for nursing care (Pflege), in German and Indonesian.',fullInfo:'Full information and all lessons',twoBrands:'One brand, two worlds',draftD:'Vision and mission of PFLEGIORA Design are a draft for the owner to approve.',goLearn:'Go to PFLEGIORA Learning'},
+de:{personal:'Persönliches',goals:'Ziele',focus:'Fokus-Timer',study:'Stundenplan',clients:'Kunden & Rechnungen',family:'Familie',search:'Suche',quick:'Schnell hinzufügen',
+moodsN:['Fröhlich','Ruhig','Dankbar','Motiviert','Voller Energie','Müde','Gestresst','Ängstlich','Traurig','Gereizt','Einsam','Unwohl'],moodHint:'Wähle alles, was heute passt.',moodNote:'Was steckt dahinter?',
+rolesT:'Was beschreibt dich?',rolesHint:'Wähle alles, was passt. Der Startbildschirm passt sich an, alle Bereiche bleiben verfügbar.',roles:{student:'Schule / Studium / Ausbildung',employee:'Angestellt',shift:'Schichtdienst / Pflege',free:'Selbstständig',parent:'Eltern / Haushalt',other:'Etwas anderes'},forYou:'Für dich',
+inDays:n=>n===0?'heute':n===1?'morgen':`in ${n} Tagen`,qTarget:'Hinzufügen zu',qTargets:['Aufgaben heute','Einkaufsliste','Brain Dump','Ausgabe diesen Monat'],added:'Hinzugefügt.',
+searchPh:'Aufgaben, Notizen, Journal durchsuchen…',noRes:'Keine Treffer.',
+focusStart:'Start',focusPause:'Pause',focusReset:'Zurücksetzen',focusWork:'Fokus',focusBreak:'Pause',focusLen:'Fokus (Min.)',breakLen:'Pause (Min.)',sessions:n=>`${n} Fokuseinheiten heute`,focusMin:'Fokusminuten heute',
+goalsHint:'Schieberegler bewegen, um den Fortschritt zu ändern.',deadline:'Frist',progress:'Fortschritt',
+ttT:'Wochenstundenplan',ttHint:'Kurse, Vorlesungen oder Schultage pro Wochentag eintragen.',subject:'Fach oder Kurs',time:'Uhrzeit',grades:'Noten',
+invoices:'Rechnungen',clientList:'Kunden',paidOpen:'Rechnung abhaken, wenn sie bezahlt ist.',open:'Offen',paid:'Bezahlt',
+famMembers:'Familienmitglieder',famActs:'Aktivitäten & Termine',famTodo:'Familienaufgaben',school:'Schul- & Kita-Termine',
+pInfo:'Persönliche Angaben',pInfoPh:'Name, Geburtstag, Adresse, Telefon…',emerg:'Notfallkontakte',emergPh:'Name · Beziehung · Telefon',impInfo:'Wichtige Informationen',impPh:'Versicherung, Hausarzt, Dokumente…',lifePri:'Persönliche Prioritäten',
+backupT:'Sicherung',copyBk:'Sicherung kopieren',copied:'Sicherung kopiert. Bitte sicher aufbewahren.',restorePh:'Sicherung hier einfügen, um sie wiederherzustellen',restoreBtn:'Wiederherstellen',restored:'Sicherung wiederhergestellt.',badBk:'Das ist keine gültige Sicherung.',topMood:'Häufigste Stimmung',
+dTitle:'PFLEGIORA Design',dLead:'PFLEGIORA Design gestaltet ruhige, schöne Planungswerkzeuge für das echte Leben. The Life System ist unsere erste Kollektion: ein Planer und eine App für jeden Lebensbereich, egal wer du bist.',
+dVision:'Ein klares, ruhiges Lebenssystem für alle: für Lernen, Arbeit, Schichten, Familie und alles dazwischen.',
+dMission:[['Design, das beruhigt','Redaktionelle, minimalistische Layouts, die Planen angenehm machen.'],['Für alle gemacht','Schüler, Studierende, Angestellte, Schichtarbeitende, Selbstständige und Eltern: ein System, das sich dir anpasst.'],['Ehrlich und privat','Deine Daten gehören dir und sind durch dein Passwort geschützt.'],['Klarheit aus dem Lernen','Die gleiche Klarheit wie in unseren Pflege-Lektionen: verstehen, planen, anwenden.']],
+lTitle:'PFLEGIORA Lernen',lLead:'PFLEGIORA ist nicht nur ein Planer. PFLEGIORA ist auch eine zweisprachige Lernplattform für die Pflege, auf Deutsch und Indonesisch.',fullInfo:'Alle Infos und Lektionen',twoBrands:'Eine Marke, zwei Welten',draftD:'Vision und Mission von PFLEGIORA Design sind ein Entwurf, Freigabe ausstehend.',goLearn:'Zu PFLEGIORA Lernen'},
+id:{personal:'Data pribadi',goals:'Target',focus:'Timer fokus',study:'Jadwal belajar',clients:'Klien & invoice',family:'Keluarga',search:'Cari',quick:'Tambah cepat',
+moodsN:['Senang','Tenang','Bersyukur','Termotivasi','Bersemangat','Capek','Stres','Cemas','Sedih','Kesal','Kesepian','Kurang sehat'],moodHint:'Pilih semua yang kamu rasakan hari ini.',moodNote:'Apa yang ada di baliknya?',
+rolesT:'Apa yang menggambarkan kamu?',rolesHint:'Pilih semua yang cocok. Beranda akan menyesuaikan, dan semua bagian tetap tersedia.',roles:{student:'Pelajar / mahasiswa / Azubi',employee:'Karyawan',shift:'Pekerja shift / tenaga kesehatan',free:'Freelancer / pebisnis',parent:'Orang tua / rumah tangga',other:'Lainnya'},forYou:'Untuk kamu',
+inDays:n=>n===0?'hari ini':n===1?'besok':`${n} hari lagi`,qTarget:'Tambahkan ke',qTargets:['Tugas hari ini','Daftar belanja','Brain dump','Pengeluaran bulan ini'],added:'Sudah ditambahkan.',
+searchPh:'Cari tugas, catatan, jurnal…',noRes:'Tidak ada hasil.',
+focusStart:'Mulai',focusPause:'Jeda',focusReset:'Ulang',focusWork:'Fokus',focusBreak:'Istirahat',focusLen:'Fokus (menit)',breakLen:'Istirahat (menit)',sessions:n=>`${n} sesi fokus hari ini`,focusMin:'Menit fokus hari ini',
+goalsHint:'Geser slider untuk memperbarui progres.',deadline:'Tenggat',progress:'Progres',
+ttT:'Jadwal mingguan',ttHint:'Tambahkan kelas, kuliah, atau hari sekolah untuk setiap hari.',subject:'Mata pelajaran / kuliah',time:'Jam',grades:'Nilai',
+invoices:'Invoice',clientList:'Klien',paidOpen:'Centang invoice jika sudah dibayar.',open:'Belum dibayar',paid:'Sudah dibayar',
+famMembers:'Anggota keluarga',famActs:'Kegiatan & janji',famTodo:'Tugas keluarga',school:'Tanggal sekolah & penitipan anak',
+pInfo:'Data pribadi',pInfoPh:'Nama, tanggal lahir, alamat, telepon…',emerg:'Kontak darurat',emergPh:'Nama · hubungan · telepon',impInfo:'Info penting',impPh:'Asuransi, dokter, dokumen…',lifePri:'Prioritas pribadi',
+backupT:'Cadangan',copyBk:'Salin cadangan',copied:'Cadangan disalin. Simpan di tempat aman.',restorePh:'Tempel cadangan di sini untuk memulihkan',restoreBtn:'Pulihkan',restored:'Cadangan dipulihkan.',badBk:'Ini bukan cadangan yang valid.',topMood:'Mood paling sering',
+dTitle:'PFLEGIORA Design',dLead:'PFLEGIORA Design membuat alat perencanaan yang tenang dan indah untuk kehidupan nyata. The Life System adalah koleksi pertama kami: satu planner dan satu aplikasi untuk setiap bagian hidupmu, siapa pun kamu.',
+dVision:'Sistem hidup yang jelas dan tenang untuk semua orang: untuk belajar, bekerja, shift, keluarga, dan semua di antaranya.',
+dMission:[['Desain yang menenangkan','Tata letak editorial dan minimalis yang membuat merencanakan terasa menyenangkan, bukan membebani.'],['Dibuat untuk semua','Pelajar, mahasiswa, karyawan, pekerja shift, freelancer, dan orang tua: satu sistem yang menyesuaikan diri denganmu.'],['Jujur dan privat','Datamu milikmu dan dilindungi kata sandimu.'],['Kejelasan dari belajar','Kejelasan yang sama seperti materi keperawatan kami: pahami, rencanakan, terapkan.']],
+lTitle:'PFLEGIORA Belajar',lLead:'PFLEGIORA bukan hanya planner. PFLEGIORA juga platform belajar keperawatan (Pflege) dalam dua bahasa, Jerman dan Indonesia.',fullInfo:'Info lengkap dan semua materi',twoBrands:'Satu merek, dua dunia',draftD:'Visi dan misi PFLEGIORA Design masih draf, menunggu persetujuan pemilik.',goLearn:'Ke PFLEGIORA Belajar'}};
+for(const k in Y)Object.assign(L[k],Y[k]);
+
+
+const Z={
+en:{signOut:'Sign out',lockNow:'Sign out',trusted:'Trusted device: stay signed in',trustedHint:'Only on your own device. On shared devices you are signed out after a while without activity.',trustT:'This device',trustOn:'Trusted (stay signed in)',trustOff:'Shared (auto sign-out)',autolock:'Sign out automatically after',
+helpT:'Help & support',helpX:'Questions, problems or ideas? Write to us, we are happy to help.',
+bgs:{ivory:'Ivory',white:'White',sand:'Sand',mist:'Mist',sage:'Sage'},customCol:'Your own colour',darkBgT:'Dark mode background',darkBgs:{charcoal:'Charcoal',black:'Black',night:'Night blue'},
+fontT:'Font style',fonts:{classic:['Classic','Cormorant + Inter'],modern:['Modern','Inter'],elegant:['Elegant','Playfair + Inter'],warm:['Warm','Lora + Nunito'],easy:['Easy reading','Atkinson Hyperlegible']},sizeT:'Text size',sizes:{s:'Small',m:'Medium',l:'Large'},
+soundT:'Timer sound',sounds:{bell:'Bell',chime:'Chime',soft:'Soft',digital:'Digital',birds:'Birds',off:'Off'},volume:'Volume',testSnd:'Play sound',vibrate:'Vibrate',notify:'Allow notifications',presets:'Quick lengths',fDoneW:'Focus session done. Time for a break.',fDoneB:'Break is over. Ready to focus?',
+care:'Nursing toolkit',careLead:'Made for nurses, carers and everyone in shift work.',rotT:'Shift rotation',rotHint:'Build your pattern, choose a start date, and the calendar fills itself.',rotStart:'Start date',rotDays:'Days to fill',rotApply:'Fill shift calendar',rotClear:'Clear pattern',rotDone:n=>`${n} days filled.`,
+contractT:'Hours vs contract',contract:'Contract hours per week',diff:'Difference this month',certT:'Trainings & certificates',certPh:'e.g. CPR / BLS refresher',certHint:'Add the renewal date so it shows on your home screen.',
+anerkT:'Recognition checklist (Anerkennung)',anerkLoad:'Load example steps',anerkNote:'Example steps. Requirements differ by federal state, so check with your authority.',
+anerkSteps:['Language certificate (B1 or B2, depending on the state)','Collect documents: diploma, transcript, references, passport','Certified German translations','Submit the recognition application to the responsible authority','Receive the notice (e.g. Defizitbescheid)','Adaptation course or knowledge exam (Kenntnisprüfung)','Receive the professional licence (Berufsurkunde)'],
+snoteT:'Shift notes',snoteWarn:'For your own notes only. Never enter patient names or patient data.',learnMore:'Learn Pflege with PFLEGIORA'},
+de:{signOut:'Abmelden',lockNow:'Abmelden',trusted:'Vertrauenswürdiges Gerät: angemeldet bleiben',trustedHint:'Nur auf deinem eigenen Gerät. Auf geteilten Geräten wirst du nach einer Weile ohne Aktivität abgemeldet.',trustT:'Dieses Gerät',trustOn:'Vertrauenswürdig (angemeldet bleiben)',trustOff:'Geteilt (automatisch abmelden)',autolock:'Automatisch abmelden nach',
+helpT:'Hilfe & Support',helpX:'Fragen, Probleme oder Ideen? Schreib uns, wir helfen gern.',
+bgs:{ivory:'Elfenbein',white:'Weiß',sand:'Sand',mist:'Nebel',sage:'Salbei'},customCol:'Eigene Farbe',darkBgT:'Hintergrund im Dunkelmodus',darkBgs:{charcoal:'Anthrazit',black:'Schwarz',night:'Nachtblau'},
+fontT:'Schriftstil',fonts:{classic:['Klassisch','Cormorant + Inter'],modern:['Modern','Inter'],elegant:['Elegant','Playfair + Inter'],warm:['Warm','Lora + Nunito'],easy:['Leicht lesbar','Atkinson Hyperlegible']},sizeT:'Textgröße',sizes:{s:'Klein',m:'Mittel',l:'Groß'},
+soundT:'Timer-Ton',sounds:{bell:'Glocke',chime:'Klangspiel',soft:'Sanft',digital:'Digital',birds:'Vögel',off:'Aus'},volume:'Lautstärke',testSnd:'Ton abspielen',vibrate:'Vibration',notify:'Mitteilungen erlauben',presets:'Schnellauswahl',fDoneW:'Fokuseinheit geschafft. Zeit für eine Pause.',fDoneB:'Pause vorbei. Bereit für den Fokus?',
+care:'Pflege-Toolkit',careLead:'Für Pflegekräfte, Betreuende und alle im Schichtdienst.',rotT:'Schichtrhythmus',rotHint:'Muster zusammenstellen, Startdatum wählen, und der Kalender füllt sich von selbst.',rotStart:'Startdatum',rotDays:'Tage füllen',rotApply:'Schichtkalender füllen',rotClear:'Muster leeren',rotDone:n=>`${n} Tage eingetragen.`,
+contractT:'Stunden vs. Vertrag',contract:'Vertragsstunden pro Woche',diff:'Differenz diesen Monat',certT:'Fortbildungen & Nachweise',certPh:'z. B. Reanimationsschulung',certHint:'Mit Ablaufdatum eintragen, dann erscheint es auf dem Startbildschirm.',
+anerkT:'Checkliste Anerkennung',anerkLoad:'Beispielschritte laden',anerkNote:'Beispielschritte. Die Anforderungen unterscheiden sich je nach Bundesland, bitte bei der zuständigen Stelle prüfen.',
+anerkSteps:['Sprachzertifikat (B1 oder B2, je nach Bundesland)','Unterlagen sammeln: Diplom, Fächer- und Stundennachweis, Arbeitszeugnisse, Pass','Beglaubigte Übersetzungen ins Deutsche','Antrag auf Anerkennung bei der zuständigen Behörde stellen','Bescheid erhalten (z. B. Defizitbescheid)','Anpassungslehrgang oder Kenntnisprüfung','Berufsurkunde erhalten'],
+snoteT:'Schichtnotizen',snoteWarn:'Nur für deine eigenen Notizen. Niemals Patientennamen oder Patientendaten eintragen.',learnMore:'Pflege lernen mit PFLEGIORA'},
+id:{signOut:'Keluar',lockNow:'Keluar',trusted:'Perangkat tepercaya: tetap masuk',trustedHint:'Hanya untuk perangkat milikmu sendiri. Di perangkat bersama, kamu otomatis keluar setelah beberapa waktu tidak aktif.',trustT:'Perangkat ini',trustOn:'Tepercaya (tetap masuk)',trustOff:'Bersama (keluar otomatis)',autolock:'Keluar otomatis setelah',
+helpT:'Bantuan & layanan',helpX:'Ada pertanyaan, masalah, atau ide? Tulis ke kami, kami senang membantu.',
+bgs:{ivory:'Gading',white:'Putih',sand:'Pasir',mist:'Kabut',sage:'Sage'},customCol:'Warna pilihanmu',darkBgT:'Latar mode gelap',darkBgs:{charcoal:'Arang',black:'Hitam',night:'Biru malam'},
+fontT:'Gaya font',fonts:{classic:['Klasik','Cormorant + Inter'],modern:['Modern','Inter'],elegant:['Elegan','Playfair + Inter'],warm:['Hangat','Lora + Nunito'],easy:['Mudah dibaca','Atkinson Hyperlegible']},sizeT:'Ukuran teks',sizes:{s:'Kecil',m:'Sedang',l:'Besar'},
+soundT:'Suara timer',sounds:{bell:'Lonceng',chime:'Denting',soft:'Lembut',digital:'Digital',birds:'Burung',off:'Mati'},volume:'Volume',testSnd:'Putar suara',vibrate:'Getar',notify:'Izinkan notifikasi',presets:'Durasi cepat',fDoneW:'Sesi fokus selesai. Waktunya istirahat.',fDoneB:'Istirahat selesai. Siap fokus lagi?',
+care:'Toolkit perawat',careLead:'Dibuat untuk perawat, pendamping, dan semua yang bekerja shift.',rotT:'Pola shift',rotHint:'Susun polamu, pilih tanggal mulai, dan kalender shift terisi sendiri.',rotStart:'Tanggal mulai',rotDays:'Jumlah hari',rotApply:'Isi kalender shift',rotClear:'Hapus pola',rotDone:n=>`${n} hari terisi.`,
+contractT:'Jam kerja vs kontrak',contract:'Jam kontrak per minggu',diff:'Selisih bulan ini',certT:'Pelatihan & sertifikat',certPh:'mis. pelatihan resusitasi (BLS)',certHint:'Isi tanggal perpanjangan supaya muncul di beranda.',
+anerkT:'Checklist Anerkennung',anerkLoad:'Muat contoh langkah',anerkNote:'Contoh langkah. Syaratnya berbeda di tiap negara bagian, jadi cek ke instansi yang berwenang.',
+anerkSteps:['Sertifikat bahasa (B1 atau B2, tergantung negara bagian)','Kumpulkan dokumen: ijazah, transkrip, surat keterangan kerja, paspor','Terjemahan tersumpah ke bahasa Jerman','Ajukan permohonan Anerkennung ke instansi yang berwenang','Terima surat keputusan (mis. Defizitbescheid)','Anpassungslehrgang atau Kenntnisprüfung','Terima Berufsurkunde'],
+snoteT:'Catatan shift',snoteWarn:'Hanya untuk catatan pribadimu. Jangan pernah menulis nama atau data pasien.',learnMore:'Belajar Pflege bersama PFLEGIORA'}};
+for(const k in Z)Object.assign(L[k],Z[k]);
+
+/* ---------- colours ---------- */
+const BG={ivory:['#F4EFE6','#FCFAF5','#E2DACD','#EDE7DC'],white:['#F6F6F4','#FFFFFF','#E4E4E0','#EFEFEC'],sand:['#EAE2D6','#F6F1EA','#D8CCBC','#E2D8CA'],mist:['#ECEFF2','#FAFBFC','#D9E0E6','#E3E8EC'],sage:['#ECEFE6','#F8F9F4','#D8DDCD','#E3E7DA']};
+const DARKS={charcoal:['#1d1c1a','#262421','#3a3631','#2e2b27'],black:['#0f0f0f','#1a1a1a','#2e2e2e','#232323'],night:['#141a23','#1c2430','#313b4b','#252e3c']};
+const FONTS={classic:['"Cormorant Garamond",Georgia,serif','Inter,system-ui,sans-serif'],modern:['Inter,system-ui,sans-serif','Inter,system-ui,sans-serif'],elegant:['"Playfair Display",Georgia,serif','Inter,system-ui,sans-serif'],warm:['Lora,Georgia,serif','Nunito,system-ui,sans-serif'],easy:['"Atkinson Hyperlegible",system-ui,sans-serif','"Atkinson Hyperlegible",system-ui,sans-serif']};
+const FS={s:'15px',m:'16px',l:'18px'};
+const DARK=['#1d1c1a','#262421','#3a3631','#2e2b27'];
+const ACC={olive:['Olive','#646B4C','#B3BB98'],sage:['Sage','#5F7A66','#A9BFAE'],taupe:['Taupe','#7A6E63','#C9B8A8'],clay:['Clay','#9A6A5B','#D7AE98'],mist:['Mist','#4F6A80','#A5B9CA'],plum:['Plum','#6E5A6E','#C4ADC4'],ochre:['Ochre','#866A2E','#D6B97E'],teal:['Teal','#2F6B66','#8FC2BC'],navy:['Navy','#34475F','#9DB2CC'],forest:['Forest','#46593F','#A4B894'],terracotta:['Terracotta','#A0573E','#E0A48C'],charcoal:['Charcoal','#2F2D2A','#E6DFD3']};
+const isDark=()=>S.mode==='dark'||(S.mode==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);
+const applyLook=()=>{const r=document.documentElement.style,d=isDark(),b=d?(DARKS[S.dbg]||DARKS.charcoal):BG[S.bg]||BG.ivory,a=S.acc==='custom'?['',S.accC,`color-mix(in srgb, ${S.accC} 55%, #ffffff)`]:ACC[S.acc]||ACC.olive,fo=FONTS[S.font]||FONTS.classic;r.setProperty('--fh',fo[0]);r.setProperty('--fb',fo[1]);r.setProperty('--fs',FS[S.fs]||'16px');
+[['--bg',b[0]],['--paper',b[1]],['--rule',b[2]],['--soft',b[3]],['--ink',d?'#EDE7DC':'#2F2D2A'],['--mut',d?'#B9AEA2':'#6F655C'],['--acc',d?a[2]:a[1]],['--onacc',d?'#1d1c1a':'#FCFAF5']].forEach(([k,v])=>r.setProperty(k,v));
+r.setProperty('color-scheme',d?'dark':'light');
+document.querySelectorAll('svg.logo').forEach(s=>s.innerHTML=d?ICON('#EDE7DC','#1d1c1a','#A7AE97'):ICON('#2F2D2A','#F4EFE6','#7C7F5E'))};
+
+/* ---------- state ---------- */
+const blank={name:'',lang:'',mode:'auto',bg:'ivory',acc:'olive',wk:0,autolock:15,snd:'bell',vol:.6,vib:true,font:'classic',fs:'m',dbg:'charcoal',accC:'#646B4C',rot:[],roles:[],fw:25,fb:5,focus:{},L:{},days:{},habits:[],hlog:{},shifts:{},nospend:{},f:{},onb:false};
+const KA='ls27-auth-v4',KD='ls27-data-v4';
+const fresh=()=>JSON.parse(JSON.stringify(blank));
+let S=fresh(),KEY=null,AUTH=null;
+try{AUTH=JSON.parse(localStorage.getItem(KA)||'null')}catch(e){}
+if(AUTH&&AUTH.prefs)Object.assign(S,AUTH.prefs);
+if(!S.lang){const n=(navigator.language||'en').slice(0,2);S.lang=L[n]?n:'en'}
+const CR=window.crypto&&crypto.subtle;
+const te=new TextEncoder(),tdc=new TextDecoder();
+const b64=u=>{let x='';for(const c of new Uint8Array(u))x+=String.fromCharCode(c);return btoa(x)};
+const ub=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0));
+const ITER=310000;
+const derive=async(pw,salt,iter)=>{const b=await CR.importKey('raw',te.encode(pw),'PBKDF2',false,['deriveKey']);return CR.deriveKey({name:'PBKDF2',salt,iterations:iter,hash:'SHA-256'},b,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])};
+const seal=async(key,o)=>{const iv=crypto.getRandomValues(new Uint8Array(12));const ct=await CR.encrypt({name:'AES-GCM',iv},key,te.encode(JSON.stringify(o)));return{iv:b64(iv),ct:b64(ct)}};
+const unseal=async(key,b)=>JSON.parse(tdc.decode(await CR.decrypt({name:'AES-GCM',iv:ub(b.iv)},key,ub(b.ct))));
+const saveAuth=()=>{if(!AUTH)return;AUTH.prefs={lang:S.lang,mode:S.mode,bg:S.bg,acc:S.acc,accC:S.accC,dbg:S.dbg,font:S.font,fs:S.fs,name:S.name};try{localStorage.setItem(KA,JSON.stringify(AUTH))}catch(e){}};
+const idb=(mode,fn)=>new Promise((res,rej)=>{try{const o=indexedDB.open('ls27',1);o.onupgradeneeded=()=>o.result.createObjectStore('k');o.onerror=()=>rej(o.error);o.onsuccess=()=>{const tx=o.result.transaction('k',mode),st=tx.objectStore('k'),r=fn(st);tx.oncomplete=()=>res(r&&r.result);tx.onerror=()=>rej(tx.error)}}catch(e){rej(e)}});
+const idbGet=k=>idb('readonly',st=>st.get(k)),idbPut=(k,v)=>idb('readwrite',st=>st.put(v,k)),idbDel=k=>idb('readwrite',st=>st.delete(k));
+const keyStore=()=>{(AUTH&&AUTH.trusted&&KEY?idbPut('k',KEY):idbDel('k')).catch(()=>{})};
+let sq=Promise.resolve();
+const save=()=>{saveAuth();if(!KEY)return;const k=KEY,o=JSON.parse(JSON.stringify(S));sq=sq.then(async()=>{try{localStorage.setItem(KD,JSON.stringify(await seal(k,o)))}catch(e){}})};
+let bkMsg='',authMsg='',busy=false,forgotOpen=false,eraseArm=false,pwMsg='';
+const pwScore=p=>{let n=0;if(p.length>=10)n++;if(p.length>=14)n++;if(/[a-z]/.test(p)&&/[A-Z]/.test(p))n++;if(/\d/.test(p))n++;if(/[^A-Za-z0-9]/.test(p))n++;return Math.min(4,n)};
+const pwOk=p=>p.length>=10&&/[A-Za-z]/.test(p)&&/\d/.test(p)&&pwScore(p)>=3;
+const t=(k,...a)=>{const v=L[S.lang][k]??L.en[k];return typeof v==='function'?v(...a):v};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+
+/* dates */
+const p2=n=>String(n).padStart(2,'0');
+const ds=d=>`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`;
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const addD=(s,n)=>{const d=pd(s);d.setDate(d.getDate()+n);return ds(d)};
+const TODAY=ds(new Date());
+let cur=TODAY;
+const wkStart=s=>{const d=pd(s),off=S.wk?d.getDay():(d.getDay()+6)%7;d.setDate(d.getDate()-off);return ds(d)};
+const wdNames=()=>{const w=t('wd');return S.wk?[w[6],...w.slice(0,6)]:w};
+const fmt=(s,o)=>pd(s).toLocaleDateString(t('loc'),o);
+const ym=s=>s.slice(0,7);
+const monthName=k=>fmt(k+'-01',{month:'long',year:'numeric'});
+
+/* data helpers */
+const OLDM=[8,5,1,0,4];
+const D=s=>{const x=S.days[s]||(S.days[s]={pri:['','',''],todo:[],appt:[],water:0,moods:[],moodNote:'',blocks:{},meals:['','',''],grat:'',refl:'',journal:'',sleep:'',ex:''});if(!x.moods){x.moods=typeof x.mood==='number'&&x.mood>=0?[OLDM[x.mood]]:[];delete x.mood}if(x.moodNote===undefined)x.moodNote='';return x};
+const getL=k=>{const p=k.split('|');if(p[0]==='d')return D(p[1])[p[2]];return S.L[k]||(S.L[k]=[])};
+const getF=k=>S.f[k]??'';
+const sum=a=>a.reduce((x,e)=>x+(+e.a||0),0);
+const money=n=>'€'+(Math.round(n*100)/100).toLocaleString(t('loc'),{minimumFractionDigits:0,maximumFractionDigits:2});
+
+/* seed sample content on first start */
+const SEED={
+en:{pri:['Finish project outline','Call the landlord','30 min walk'],todo:['Pay electricity bill','Buy groceries','Book dentist appointment'],hab:['Drink 2 L water','Move 30 min','Read 10 pages','Sleep before 23:00'],fix:[['Rent',720],['Phone',20],['Insurance',45]],vr:[['Groceries',265],['Transport',89],['Eating out',58]],inc:[['Salary',2400]],subs:[['Music streaming',11],['Cloud storage',3]],goals:['Save €3,000','Run a 10 km race','Finish German B2 course'],clean:['Kitchen','Bathroom','Vacuum','Laundry'],groc:['Oat milk','Eggs','Spinach','Rice']},
+de:{pri:['Projektgliederung fertigstellen','Vermieter anrufen','30 Min. spazieren'],todo:['Stromrechnung bezahlen','Einkaufen','Zahnarzttermin buchen'],hab:['2 L Wasser trinken','30 Min. Bewegung','10 Seiten lesen','Vor 23 Uhr schlafen'],fix:[['Miete',720],['Handy',20],['Versicherung',45]],vr:[['Lebensmittel',265],['Fahrtkosten',89],['Essen gehen',58]],inc:[['Gehalt',2400]],subs:[['Musik-Streaming',11],['Cloud-Speicher',3]],goals:['3.000 € sparen','10-km-Lauf schaffen','Deutschkurs B2 abschließen'],clean:['Küche','Bad','Staubsaugen','Wäsche'],groc:['Hafermilch','Eier','Spinat','Reis']},
+id:{pri:['Selesaikan kerangka proyek','Telepon pemilik apartemen','Jalan kaki 30 menit'],todo:['Bayar tagihan listrik','Belanja mingguan','Buat janji dokter gigi'],hab:['Minum 2 L air','Bergerak 30 menit','Baca 10 halaman','Tidur sebelum 23.00'],fix:[['Sewa',720],['Telepon',20],['Asuransi',45]],vr:[['Belanja dapur',265],['Transportasi',89],['Makan di luar',58]],inc:[['Gaji',2400]],subs:[['Streaming musik',11],['Penyimpanan cloud',3]],goals:['Menabung €3.000','Lari 10 km','Lulus kursus bahasa Jerman B2'],clean:['Dapur','Kamar mandi','Menyedot debu','Cuci baju'],groc:['Susu oat','Telur','Bayam','Beras']}};
+const seed=()=>{const z=SEED[S.lang]||SEED.en,d=D(TODAY);d.pri=[...z.pri];d.todo=z.todo.map((x,i)=>({t:x,d:i===1}));d.water=5;d.moods=[1,3];
+S.habits=[...z.hab];const w=wkStart(TODAY);for(let i=0;i<7;i++){const k=addD(w,i);if(k>TODAY)break;S.hlog[k]={0:1,1:i%2,2:1,3:i%3?1:0}}
+const m=ym(TODAY);S.L['fix|'+m]=z.fix.map(([t,a])=>({t,a}));S.L['var|'+m]=z.vr.map(([t,a])=>({t,a}));S.L['inc|'+m]=z.inc.map(([t,a])=>({t,a}));S.L.subs=z.subs.map(([t,a])=>({t,a}));
+S.L.agoals=z.goals.map(t=>({t,d:false}));S.L.clean=z.clean.map(t=>({t,d:false}));S.L.grocery=z.groc.map(t=>({t,d:false}));
+S.f['budget|'+m]=1800;S.f.savGoal=3000;S.f.savSaved=850;S.f.efGoal=5000;S.f.efSaved=1200;
+const pat=['M','M','A','A','O','N','N','N','O','O'],first=pd(m+'-01');for(let i=0;i<31;i++){const d=new Date(first);d.setDate(i+1);if(ym(ds(d))!==m)break;S.shifts[ds(d)]=pat[i%10]}};
+
+/* ---------- components ---------- */
+const list=(k,o={})=>{const a=getL(k);return `<div>${a.map((e,i)=>`<div class="row">${o.check===false?'':`<button class="check ${e.d?'on':''}" data-lc="${k}#${i}" aria-label="✓"></button>`}${e.tm?`<span class="dt" style="width:48px;flex:none">${esc(e.tm)}</span>`:''}<span class="tx ${e.d?'done':''}">${esc(e.t)}</span>${e.dt?`<span class="dt">${esc(fmt(e.dt,{day:'numeric',month:'short'}))}</span>`:''}${o.amt?`<span class="amt">${o.unit==='h'?esc(e.a)+' h':money(e.a)}</span>`:''}<button class="x" data-ld="${k}#${i}" aria-label="×">×</button></div>`).join('')}</div>
+<form class="add" data-la="${k}"><input type="text" name="t" placeholder="${esc(o.ph||t('addPh'))}" aria-label="${esc(o.ph||t('addPh'))}">${o.amt?`<input type="number" name="a" step="0.01" placeholder="${o.unit==='h'?'h':t('amount')}" aria-label="${t('amount')}">`:''}${o.time?`<input type="time" name="tm" aria-label="${t('time')}" style="flex:0 1 120px">`:''}${o.date?`<input type="date" name="dt" aria-label="${t('date')}">`:''}<button class="btn">${t('add')}</button></form>`};
+const card=(title,body,extra='')=>`<div class="card"${extra}><h3>${title}</h3>${body}</div>`;
+const field=(k,ph='',tall)=>`<textarea data-f="${k}" placeholder="${esc(ph)}" ${tall?'style="min-height:260px"':''}>${esc(getF(k))}</textarea>`;
+const dfield=(s,n,ph='')=>`<textarea data-d="${s}#${n}" placeholder="${esc(ph)}">${esc(D(s)[n])}</textarea>`;
+const bar=p=>`<div class="bar"><i style="width:${Math.max(0,Math.min(100,p))}%"></i></div>`;
+const dnav=(label)=>`<div class="dnav"><button class="ghost" data-step="-1" aria-label="${t('prev')}">‹</button><button class="ghost" data-go-today>${t('todayBtn')}</button><button class="ghost" data-step="1" aria-label="${t('next')}">›</button></div>`;
+
+/* stats */
+const SH={M:[0,8],A:[1,8],N:[2,10],O:[3,0],V:[4,0]};
+const shn=k=>t('sh')[SH[k][0]];
+const shiftStats=m=>{let h=0;const c={M:0,A:0,N:0,O:0,V:0};for(const k in S.shifts)if(k.startsWith(m)&&S.shifts[k]){c[S.shifts[k]]++;h+=SH[S.shifts[k]][1]}return{h,c}};
+const habWeekPct=s=>{const w=wkStart(s);let n=0,a=0;for(let i=0;i<7;i++){const k=addD(w,i);S.habits.forEach((_,j)=>{a++;if(S.hlog[k]?.[j])n++})}return a?Math.round(n/a*100):0};
+const habMonth=m=>{let n=0;for(const k in S.hlog)if(k.startsWith(m))n+=Object.values(S.hlog[k]).filter(Boolean).length;return n};
+const fin=m=>{const inc=sum(getL('inc|'+m)),out=sum(getL('fix|'+m))+sum(getL('var|'+m))+sum(getL('subs'));return{inc,out,bal:inc-out,varS:sum(getL('var|'+m))}};
+
+/* ---------- views ---------- */
+const greet=()=>{const h=new Date().getHours();return h<11?t('morning'):h<17?t('afternoon'):t('evening')};
+const V={};
+V.dashboard=()=>{const d=D(TODAY),m=ym(TODAY),f=fin(m),st=shiftStats(m),open=d.todo.filter(x=>!x.d).length,hp=habWeekPct(TODAY);
+const up=[...getL('idates'),...getL('exam'),...getL('assign'),...getL('travel'),...getL('famact'),...getL('school'),...getL('goals'),...getL('cert'),...getL('invoices').filter(e=>!e.d)].filter(e=>e.dt&&e.dt>=TODAY).sort((a,b)=>a.dt<b.dt?-1:1).slice(0,5);
+const fy=[...new Set((S.roles.length?S.roles:['other']).flatMap(r=>ROLEMAP[r]||[]))].slice(0,6);
+return `<div class="top"><div><p class="label">${esc(fmt(TODAY,{weekday:'long',day:'numeric',month:'long',year:'numeric'}))}</p><h1>${esc(greet())}${S.name?', '+esc(S.name):''}.</h1><p class="sub">${t('tagline')}</p></div></div>
+<h3>${t('forYou')}</h3><div class="tiles" style="margin-bottom:18px">${fy.map(k=>`<a class="tile" href="#${k}" style="background:var(--tint);border-color:transparent"><b>${t(k)}</b></a>`).join('')}</div>
+<div class="grid">
+<a class="card" href="#today" style="text-decoration:none"><p class="label">${t('pri')}</p>${d.pri.map(p=>`<div class="row">${esc(p||'—')}</div>`).join('')}<p class="label" style="margin-top:8px">${t('openTodos',open)} · ${t('waterOf',d.water)}</p></a>
+<a class="card" href="#finance" style="text-decoration:none"><p class="label">${t('balance')}</p><div class="big">${money(f.bal)}</div>${bar(f.inc?f.out/f.inc*100:0)}<p class="label">${t('income')} ${money(f.inc)} · ${t('spent')} ${money(f.out)}</p></a>
+<a class="card" href="#wellbeing" style="text-decoration:none"><p class="label">${t('habWeek')}</p><div class="big">${hp}%</div>${bar(hp)}<p class="label">${S.habits.length} ${t('habit').toLowerCase()}</p></a>
+<a class="card" href="#shifts" style="text-decoration:none"><p class="label">${t('hoursMonth')}</p><div class="big">${st.h} h</div><p class="label">${['M','A','N','O'].map(k=>`${st.c[k]} ${shn(k)}`).join(' · ')}</p></a>
+</div>
+<div class="g2" style="margin-top:18px">${card(t('nextUp'),up.length?up.map(e=>`<div class="row"><span class="tx">${esc(e.t)}</span><span class="dt">${esc(fmt(e.dt,{day:'numeric',month:'short'}))} · ${t('inDays',Math.round((pd(e.dt)-pd(TODAY))/864e5))}</span></div>`).join(''):`<p class="label">${t('nothing')}</p>`)}
+</div>
+<h2>${t('allSec')}</h2><div class="tiles">${SECS.map((k,i)=>`<a class="tile" href="#${k}"><span>${p2(i+1)}</span><b>${t(k)}</b></a>`).join('')}</div>`};
+
+V.today=()=>{const d=D(cur),hrs=[];for(let h=6;h<=22;h++)hrs.push(p2(h)+':00');
+return `<div class="top"><div><p class="label">${cur===TODAY?t('today'):''}</p><h1>${esc(fmt(cur,{weekday:'long',day:'numeric',month:'long'}))}</h1></div>${dnav()}</div>
+<div class="grid">
+${card(t('top3'),d.pri.map((p,i)=>`<div class="row"><span class="label">${i+1}</span><input type="text" data-d="${cur}#pri#${i}" value="${esc(p)}" aria-label="${t('top3')} ${i+1}"></div>`).join(''))}
+${card(t('todo'),list('d|'+cur+'|todo'))}
+${card(t('appts'),list('d|'+cur+'|appt',{check:false,ph:'09:30 …'}))}
+${card(t('water'),`<div class="drops">${Array.from({length:8},(_,i)=>`<button class="drop ${i<d.water?'on':''}" data-water="${i}" aria-label="${i+1}"></button>`).join('')}</div><p class="label" style="margin-top:8px">${t('waterOf',d.water)}</p>
+`)}
+${card(t('mood'),`<p class="label" style="margin-bottom:10px">${t('moodHint')}</p><div class="pills">${t('moodsN').map((m,i)=>`<button class="${d.moods.includes(i)?'on':''}" data-mood="${i}" aria-pressed="${d.moods.includes(i)}">${m}</button>`).join('')}</div><p class="label" style="margin:14px 0 6px">${t('moodNote')}</p><input type="text" data-d="${cur}#moodNote" value="${esc(d.moodNote)}" aria-label="${t('moodNote')}">`)}
+${card(t('schedule'),`<div class="blocks">${hrs.map(h=>`<div class="row"><span class="dt">${h}</span><input type="text" data-d="${cur}#blocks#${h}" value="${esc(d.blocks[h])}" aria-label="${h}"></div>`).join('')}</div>`)}
+${card(t('meals'),t('mealN').map((m,i)=>`<p class="label" style="margin-top:${i?10:0}px">${m}</p><input type="text" data-d="${cur}#meals#${i}" value="${esc(d.meals[i])}" aria-label="${m}">`).join('')+`<div class="g2" style="gap:10px;margin-top:14px;grid-template-columns:1fr 1fr"><div><p class="label">${t('sleep')}</p><input type="number" data-d="${cur}#sleep" value="${esc(d.sleep)}"></div><div><p class="label">${t('exercise')}</p><input type="number" data-d="${cur}#ex" value="${esc(d.ex)}"></div></div>`)}
+${card(t('grat'),dfield(cur,'grat'))}
+${card(t('refl'),dfield(cur,'refl'))}
+</div>`};
+
+V.week=()=>{const w=wkStart(cur),days=[...Array(7)].map((_,i)=>addD(w,i)),wn=wdNames();
+return `<div class="top"><div><p class="label">${t('week')}</p><h1>${esc(fmt(w,{day:'numeric',month:'short'}))} – ${esc(fmt(days[6],{day:'numeric',month:'short',year:'numeric'}))}</h1></div>${dnav()}</div>
+<div class="g2">${card(t('wpri'),list('wpri|'+w))}${card(t('wreview'),field('wrev|'+w))}</div>
+<div class="week" style="margin-top:18px">${days.map((s,i)=>{const d=D(s),sh=S.shifts[s];return `<div class="card" ${s===TODAY?'style="border-color:var(--acc)"':''}><div style="display:flex;justify-content:space-between;align-items:baseline"><a href="#today" data-open="${s}" style="text-decoration:none"><h3>${wn[i]} ${pd(s).getDate()}</h3></a>${sh?`<span class="label">${shn(sh)}</span>`:''}</div>${list('d|'+s+'|todo')}${d.appt.length?`<p class="label" style="margin-top:8px">${d.appt.map(a=>esc(a.t)).join(' · ')}</p>`:''}</div>`}).join('')}</div>
+<h2>${t('habits')}</h2>${habitTable(w)}`};
+
+const habitTable=w=>{const days=[...Array(7)].map((_,i)=>addD(w,i)),wn=wdNames();
+return `<div class="card scroll"><table class="tbl"><thead><tr><th>${t('habit')}</th>${wn.map(x=>`<th>${x}</th>`).join('')}<th></th></tr></thead><tbody>
+${S.habits.map((h,j)=>`<tr><td>${esc(h)}</td>${days.map(k=>`<td><button class="check ${S.hlog[k]?.[j]?'on':''}" data-hab="${k}#${j}" aria-label="${esc(h)} ${k}"></button></td>`).join('')}<td class="pct">${days.filter(k=>S.hlog[k]?.[j]).length}/7</td></tr>`).join('')}
+</tbody></table><form class="add" data-hadd><input type="text" name="t" placeholder="${t('newHabit')}" aria-label="${t('newHabit')}"><button class="btn">${t('add')}</button></form></div>`};
+
+const monthGrid=(m,cell)=>{const f=pd(m+'-01'),n=new Date(f.getFullYear(),f.getMonth()+1,0).getDate(),off=S.wk?f.getDay():(f.getDay()+6)%7;let h=wdNames().map(x=>`<div class="dh">${x}</div>`).join('');for(let i=0;i<off;i++)h+='<div></div>';for(let i=1;i<=n;i++)h+=cell(`${m}-${p2(i)}`,i);return `<div class="cal">${h}</div>`};
+
+V.month=()=>{const m=ym(cur),evs=s=>[...getL('idates'),...getL('exam'),...getL('assign'),...getL('travel')].filter(e=>e.dt===s);
+return `<div class="top"><div><p class="label">${t('month')}</p><h1>${esc(monthName(m))}</h1><p class="sub">${t('tapDay')}</p></div>${dnav()}</div>
+<div class="card">${monthGrid(m,(s,i)=>{const d=S.days[s],sh=S.shifts[s],e=evs(s),open=d?d.todo.filter(x=>!x.d).length:0;return `<a class="day ${s===TODAY?'today':''} s-${sh||''}" href="#today" data-open="${s}" style="text-decoration:none"><span>${i}</span>${sh?`<em>${shn(sh)}</em>`:''}${e.length?`<em style="background:var(--tint)">${esc(e[0].t)}</em>`:''}${open?`<small>${open} ✓</small>`:''}</a>`})}</div>
+<div class="grid" style="margin-top:18px">${card(t('mgoals'),list('mgoal|'+m))}${card(t('mpri'),list('mpri|'+m))}${card(t('mnotes'),field('mnote|'+m))}</div>`};
+
+V.year=()=>{const ev=new Set([...getL('idates'),...getL('exam'),...getL('travel')].map(e=>e.dt));
+return `<div class="top"><div><p class="label">THE LIFE SYSTEM</p><h1>${t('year')}</h1></div></div>
+<div class="mini">${[...Array(12)].map((_,i)=>{const m=`2027-${p2(i+1)}`,f=pd(m+'-01'),n=new Date(2027,i+1,0).getDate(),off=S.wk?f.getDay():(f.getDay()+6)%7;let c='';for(let j=0;j<off;j++)c+='<span></span>';for(let j=1;j<=n;j++){const s=`${m}-${p2(j)}`;c+=`<span class="${ev.has(s)?'ev':''}">${j}</span>`}return `<a href="#month" data-open="${m}-01"><b>${esc(fmt(m+'-01',{month:'long'}))}</b><div class="cal">${wdNames().map(x=>`<span class="label">${x[0]}</span>`).join('')}${c}</div></a>`}).join('')}</div>
+<div class="grid" style="margin-top:18px">${card(t('agoals'),list('agoals'))}${card(t('idates'),list('idates',{check:false,date:true}))}${card(t('projects'),list('yproj'))}${card(t('bucket'),list('bucket'))}${card(t('vision'),field('vision'))}</div>`};
+
+V.shifts=()=>{const m=ym(cur),st=shiftStats(m),ot=getL('ot|'+m);
+return `<div class="top"><div><p class="label">${t('shifts')}</p><h1>${esc(monthName(m))}</h1><p class="sub">${t('shiftHint')}</p></div>${dnav()}</div>
+<div class="g2" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
+<div class="card" style="grid-column:1/-1">${monthGrid(m,(s,i)=>{const sh=S.shifts[s]||'';return `<button class="day s-${sh} ${s===TODAY?'today':''}" data-shift="${s}" aria-label="${i} ${sh?shn(sh):''}"><span>${i}</span>${sh?`<em>${shn(sh)}</em>`:''}</button>`})}</div>
+<div class="card"><p class="label">${t('planned')}</p><div class="big">${st.h} h</div>${Object.keys(SH).map(k=>`<div class="row"><span class="tx">${shn(k)}</span><b>${st.c[k]}</b></div>`).join('')}<p class="label" style="margin-top:8px">${t('shNote')}</p></div>
+<div class="card"><h3>${t('overtime')}</h3><p class="label">${t('otTotal')}</p><div class="big">${sum(ot)} h</div>${list('ot|'+m,{check:false,amt:true,unit:'h',date:true,ph:t('overtime')})}</div>
+</div>`};
+
+V.finance=()=>{const m=ym(cur),f=fin(m),b=+getF('budget|'+m)||0,sg=+getF('savGoal')||0,ss=+getF('savSaved')||0,eg=+getF('efGoal')||0,es=+getF('efSaved')||0,debt=sum(getL('debt'));
+const days=new Date(pd(m+'-01').getFullYear(),pd(m+'-01').getMonth()+1,0).getDate(),ns=S.nospend[m]||{};
+return `<div class="top"><div><p class="label">${t('finance')}</p><h1>${esc(monthName(m))}</h1><p class="sub">${t('autoCalc')}</p></div>${dnav()}</div>
+<div class="grid">
+<div class="card"><p class="label">${t('balance')}</p><div class="big">${money(f.bal)}</div>${bar(f.inc?f.out/f.inc*100:0)}<p class="label">${t('income')} ${money(f.inc)} · ${t('spent')} ${money(f.out)}</p></div>
+<div class="card"><p class="label">${t('variable')}: ${t('goal')}</p><input type="number" data-f="budget|${m}" value="${esc(getF('budget|'+m))}" aria-label="budget"><p class="label" style="margin-top:10px">${t('left')}</p><div class="big">${money(b-f.varS)}</div>${bar(b?f.varS/b*100:0)}</div>
+<div class="card"><p class="label">${t('savings')}</p><div class="big">${money(ss)}</div>${bar(sg?ss/sg*100:0)}<div class="g2" style="gap:8px;grid-template-columns:1fr 1fr"><input type="number" data-f="savSaved" value="${ss}" aria-label="${t('saved')}"><input type="number" data-f="savGoal" value="${sg}" aria-label="${t('goal')}"></div><p class="label">${t('saved')} / ${t('goal')}</p>
+<p class="label" style="margin-top:14px">${t('efund')}</p><div class="big" style="font-size:32px">${money(es)}</div>${bar(eg?es/eg*100:0)}<div class="g2" style="gap:8px;grid-template-columns:1fr 1fr"><input type="number" data-f="efSaved" value="${es}" aria-label="${t('saved')}"><input type="number" data-f="efGoal" value="${eg}" aria-label="${t('goal')}"></div></div>
+</div>
+<div class="grid" style="margin-top:18px">
+${card(`${t('income')} · ${money(f.inc)}`,list('inc|'+m,{check:false,amt:true}))}
+${card(`${t('fixed')} · ${money(sum(getL('fix|'+m)))}`,list('fix|'+m,{amt:true}))}
+${card(`${t('variable')} · ${money(f.varS)}`,list('var|'+m,{check:false,amt:true}))}
+${card(`${t('subs')} · ${money(sum(getL('subs')))}`,list('subs',{check:false,amt:true}))}
+${card(`${t('debt')} · ${money(debt)}`,list('debt',{check:false,amt:true}))}
+${card(`${t('nospend')} · ${Object.values(ns).filter(Boolean).length}/${days}`,`<div class="nsg">${[...Array(days)].map((_,i)=>`<button class="${ns[i+1]?'on':''}" data-ns="${m}#${i+1}">${i+1}</button>`).join('')}</div>`)}
+</div>`};
+
+V.wellbeing=()=>{const w=wkStart(cur),days=[...Array(7)].map((_,i)=>addD(w,i)),wn=wdNames(),sl=days.map(s=>+D(s).sleep||0).filter(Boolean),ex=days.reduce((a,s)=>a+(+D(s).ex||0),0);
+return `<div class="top"><div><p class="label">${t('wellbeing')}</p><h1>${esc(fmt(w,{day:'numeric',month:'short'}))} – ${esc(fmt(days[6],{day:'numeric',month:'short'}))}</h1></div>${dnav()}</div>
+<div class="grid"><div class="card"><p class="label">${t('habWeek')}</p><div class="big">${habWeekPct(cur)}%</div>${bar(habWeekPct(cur))}</div>
+<div class="card"><p class="label">${t('avgSleep')}</p><div class="big">${sl.length?(sl.reduce((a,b)=>a+b,0)/sl.length).toFixed(1):'–'} h</div></div>
+<div class="card"><p class="label">${t('totalEx')}</p><div class="big">${ex} min</div></div></div>
+<h2>${t('habits')}</h2>${habitTable(w)}
+<h2>${t('moodWeek')}</h2><div class="card scroll"><table class="tbl"><thead><tr><th></th>${wn.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>
+<tr><td>${t('mood')}</td>${days.map(s=>`<td><span style="font-size:12px">${D(s).moods.length?esc(D(s).moods.map(i=>t('moodsN')[i]).join(', ')):'–'}</span></td>`).join('')}</tr>
+<tr><td>${t('sleep')}</td>${days.map(s=>`<td><input type="number" data-d="${s}#sleep" value="${esc(D(s).sleep)}" aria-label="${t('sleep')} ${s}"></td>`).join('')}</tr>
+<tr><td>${t('exercise')}</td>${days.map(s=>`<td><input type="number" data-d="${s}#ex" value="${esc(D(s).ex)}" aria-label="${t('exercise')} ${s}"></td>`).join('')}</tr>
+<tr><td>${t('water')}</td>${days.map(s=>`<td>${D(s).water}/8</td>`).join('')}</tr></tbody></table></div>
+<div class="grid" style="margin-top:18px">${card(t('selfcare'),list('selfcare'))}${card(t('routines'),list('routines'))}</div>`};
+
+V.work=()=>`<div class="top"><div><p class="label">${t('work')}</p><h1>${t('work')}</h1></div></div>
+<div class="grid">${card(t('wproj'),list('wproj'))}${card(t('tasks'),list('wtasks'))}${card(t('assign'),list('assign',{date:true}))}${card(t('exams'),list('exam',{date:true}))}${card(t('reading'),list('reading'))}${card(t('learn'),list('learn'))}${card(t('skills'),list('skills'))}</div>`;
+
+V.home=()=>{const wn=t('wd');return `<div class="top"><div><p class="label">${t('home')}</p><h1>${t('home')}</h1></div></div>
+<div class="grid">${card(t('clean'),list('clean'))}${card(t('grocery'),list('grocery'))}
+${card(t('mealplan'),wn.map((d,i)=>`<div class="row"><span class="dt" style="width:40px">${d}</span><input type="text" data-f="meal|${i}" value="${esc(getF('meal|'+i))}" aria-label="${d}"></div>`).join(''))}
+${card(t('errands'),list('errands'))}${card(t('maint'),list('maint',{date:true}))}${card(t('travel'),list('travel',{date:true}))}${card(t('houseinfo'),field('houseinfo'))}</div>`};
+
+V.journal=()=>`<div class="top"><div><p class="label">${t('journal')}</p><h1>${esc(fmt(cur,{weekday:'long',day:'numeric',month:'long'}))}</h1></div>${dnav()}</div>
+<div class="g2"><div class="card"><h3>${t('entry')}</h3><textarea data-d="${cur}#journal" style="min-height:260px" placeholder="${t('write')}">${esc(D(cur).journal)}</textarea></div>${card(t('brain'),field('brain','',1))}</div>
+<div class="grid" style="margin-top:18px">${card(t('achieve'),list('achieve',{check:false}))}${card(t('lessons'),list('lessons',{check:false}))}${card(t('future'),list('future'))}</div>`;
+
+V.notes=()=>`<div class="top"><div><h1>${t('notes')}</h1></div></div><div class="card">${field('notes',t('notesPh'),1)}</div>`;
+
+const topMood=m=>{const c={};for(const k in S.days)if(k.startsWith(m))(S.days[k].moods||[]).forEach(i=>c[i]=(c[i]||0)+1);const b=Object.entries(c).sort((a,b)=>b[1]-a[1])[0];return b?esc(t('moodsN')[b[0]]):'–'};
+V.review=()=>{const m=ym(cur),f=fin(m),st=shiftStats(m),jd=Object.keys(S.days).filter(k=>k.startsWith(m)&&S.days[k].journal).length,td=Object.keys(S.days).filter(k=>k.startsWith(m)).reduce((a,k)=>a+S.days[k].todo.filter(x=>x.d).length,0);
+const stat=(l,v)=>`<div class="card"><p class="label">${l}</p><div class="big" style="font-size:34px">${v}</div></div>`;
+return `<div class="top"><div><p class="label">${t('review')}</p><h1>${esc(monthName(m))}</h1></div>${dnav()}</div>
+<h3>${t('monthStats')}</h3><div class="tiles" style="grid-template-columns:repeat(auto-fill,minmax(170px,1fr))">${stat(t('habitsDone'),habMonth(m))}${stat(t('todo')+' ✓',td)}${stat(t('balance'),money(f.bal))}${stat(t('planned'),st.h+' h')}${stat(t('journalDays'),jd)}${stat(t('topMood'),topMood(m))}</div>
+<div class="grid" style="margin-top:18px">${card(t('revWins'),field('rw|'+m))}${card(t('revChall'),field('rc|'+m))}${card(t('revLess'),field('rl|'+m))}${card(t('revNext'),field('rn|'+m))}</div>
+<h2>${t('yearRev')}</h2><div class="grid">${card(t('yrAcc'),field('ya'))}${card(t('yrUnf'),field('yu'))}${card(t('yrFut'),field('yf'))}${card(t('yrFinal'),field('yz'))}</div>`};
+
+const igIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>';
+const ttIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.6 2.4 4.4 5 4.6"/></svg>';
+const WEB='https://pflegiora.de',YT='https://www.youtube.com/@pflegiora';
+const ytIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg>';
+const webIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>';
+V.about=()=>`<div class="hero"><svg viewBox="0 0 100 100" class="icon">${ICON('var(--onacc)','var(--acc)','var(--onacc)')}</svg><p style="letter-spacing:.32em;font-size:13px">PFLEGIORA</p><h1>${t('aboutT')}</h1><p class="quote" style="max-width:720px">${t('twoBrands')}: ${t('dTitle')} · ${t('lTitle')}</p>
+<div class="pills"><a href="#about-design" class="ghost" style="display:inline-flex;align-items:center;background:var(--paper);color:var(--ink);text-decoration:none">${t('dTitle')}</a><a href="#about-learn" class="ghost" style="display:inline-flex;align-items:center;background:var(--paper);color:var(--ink);text-decoration:none">${t('lTitle')}</a></div></div>
+<section id="about-design"><h2>${t('dTitle')} · The Life System</h2>
+<div class="card"><p class="quote">${t('dLead')}</p></div>
+<div class="g2" style="margin-top:18px"><div class="card" style="background:var(--tint)"><p class="label">${t('visionT')}</p><p class="quote" style="font-size:27px;margin-top:8px">${t('dVision')}</p></div>
+<div class="card"><p class="label">${t('missionT')}</p>${t('dMission').map((m,i)=>`<div class="row"><span class="big" style="font-size:26px;width:28px">${i+1}</span><span class="tx"><b style="font-weight:600">${m[0]}</b><br><span class="label">${m[1]}</span></span></div>`).join('')}</div></div>
+<div class="card" style="margin-top:18px"><h3>${t('lsT')}</h3><p>${t('lsX')}</p><p class="quote" style="margin-top:12px">One system. Every part of life.</p></div>
+<p class="note" style="margin-top:10px">${t('draftD')}</p></section>
+<section id="about-learn"><h2>${t('lTitle')} · Pflege lernen</h2>
+<div class="card" style="background:var(--acc);color:var(--onacc);border-color:var(--acc)"><p class="quote">${t('lLead')}</p><p style="margin-top:10px">${t('learnX')}</p></div>
+<div class="g2" style="margin-top:18px"><div class="card" style="background:var(--tint)"><p class="label">${t('visionT')}</p><p class="quote" style="font-size:27px;margin-top:8px">${t('visionX')}</p></div>
+<div class="card"><p class="label">${t('missionT')}</p>${t('mission').map((m,i)=>`<div class="row"><span class="big" style="font-size:26px;width:28px">${i+1}</span><span class="tx"><b style="font-weight:600">${m[0]}</b>${m[1]?`<br><span class="label">${m[1]}</span>`:''}</span></div>`).join('')}</div></div>
+<div class="g2" style="margin-top:18px"><div class="card"><h3>${t('forWhoT')}</h3><p>${t('forWho')}</p>
+<div class="tiles" style="margin-top:14px;grid-template-columns:repeat(auto-fill,minmax(170px,1fr))">${t('offers').map(o=>`<div class="tile" style="background:var(--bg)"><b style="font-size:19px">${o[0]}</b><span>${o[1]}</span></div>`).join('')}</div></div>
+<div class="card"><h3>${t('whereT')}</h3><p>${t('whereX')}</p><p class="label" style="margin-top:12px">${t('fullInfo')}</p>
+<div class="links" style="margin-top:10px;flex-direction:column;align-items:stretch"><a href="${WEB}" target="_blank" rel="noopener">${webIcon} pflegiora.de</a><a href="${IG}" target="_blank" rel="noopener">${igIcon} Instagram @pflegiora</a><a href="${TT}" target="_blank" rel="noopener">${ttIcon} TikTok @pflegiora</a><a href="${YT}" target="_blank" rel="noopener">${ytIcon} YouTube Pflegiora · ${t('yt')}</a></div>
+<p class="label" style="margin-top:10px">pflegiora.de · instagram.com/pflegiora · tiktok.com/@pflegiora</p></div></div>
+<p class="quote" style="margin-top:28px;text-align:center">Lernen · Verstehen · Anwenden</p><p class="label" style="text-align:center;margin-top:6px">${t('srcNote')}</p></section>
+<section id="about-help"><h2>${t('helpT')}</h2><div class="card">${helpBox()}</div></section>`;
+
+V.settings=()=>{const sw=(k,o,on,bgc,acc)=>`<button class="${on?'on':''}" data-set="${k}" data-v="${o}" aria-label="${o}"><i style="background:${bgc};${acc?`box-shadow:inset 0 -14px 0 ${acc}`:''}"></i><span>${esc(k==='acc'?ACC[o][0]:t('bgs')[o])}</span></button>`;
+return `<div class="top"><div><h1>${t('settings')}</h1></div></div>
+<div class="card set">
+<div><p class="label">${t('setName')}</p><input type="text" id="nameIn" value="${esc(S.name)}" placeholder="Eka" aria-label="${t('setName')}"><p class="label" style="margin-top:6px">${t('setNameHint')}</p></div>
+<div><p class="label">${t('setLang')}</p><div class="pills">${[['en','English'],['de','Deutsch'],['id','Bahasa Indonesia']].map(([k,n])=>`<button class="${S.lang===k?'on':''}" data-set="lang" data-v="${k}">${n}</button>`).join('')}</div></div>
+<div><p class="label">${t('setMode')}</p><div class="pills">${['auto','light','dark'].map((k,i)=>`<button class="${S.mode===k?'on':''}" data-set="mode" data-v="${k}">${t('modes')[i]}</button>`).join('')}</div></div>
+<div><p class="label">${t('setBg')}</p><div class="sw">${Object.keys(BG).map(k=>sw('bg',k,S.bg===k,BG[k][1])).join('')}</div></div>
+<div><p class="label">${t('setAcc')}</p><div class="sw">${Object.keys(ACC).map(k=>sw('acc',k,S.acc===k,ACC[k][isDark()?2:1])).join('')}<label class="${S.acc==='custom'?'on':''}" style="border:1px solid ${S.acc==='custom'?'var(--ink)':'var(--rule)'};border-radius:12px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;color:var(--mut);cursor:pointer"><input type="color" id="accC" value="${esc(S.accC)}" style="width:40px;height:40px;border:0;padding:0;background:none;border-radius:50%"><span>${t('customCol')}</span></label></div></div>
+<div><p class="label">${t('darkBgT')}</p><div class="sw">${Object.keys(DARKS).map(k=>`<button class="${S.dbg===k?'on':''}" data-set="dbg" data-v="${k}"><i style="background:${DARKS[k][1]}"></i><span>${t('darkBgs')[k]}</span></button>`).join('')}</div></div>
+<div><p class="label">${t('fontT')}</p><div class="fontcard">${Object.keys(FONTS).map(k=>`<button class="${S.font===k?'on':''}" data-set="font" data-v="${k}"><b style="font-family:${FONTS[k][0].replace(/"/g,"'")}">${t('fonts')[k][0]}</b><span style="font-family:${FONTS[k][1].replace(/"/g,"'")}">${t('fonts')[k][1]} · Aa 123</span></button>`).join('')}</div></div>
+<div><p class="label">${t('sizeT')}</p><div class="pills">${Object.keys(FS).map(k=>`<button class="${S.fs===k?'on':''}" data-set="fs" data-v="${k}">${t('sizes')[k]}</button>`).join('')}</div></div>
+<div><p class="label">${t('rolesT')}</p><div class="pills">${Object.entries(t('roles')).map(([k,n])=>`<button class="${S.roles.includes(k)?'on':''}" data-role="${k}" aria-pressed="${S.roles.includes(k)}">${n}</button>`).join('')}</div></div>
+<div><p class="label">${t('setWeek')}</p><div class="pills">${t('wkOpt').map((n,i)=>`<button class="${S.wk===i?'on':''}" data-set="wk" data-v="${i}">${n}</button>`).join('')}</div></div>
+</div>
+<h2>${t('secT')}</h2><div class="card set">
+<div><p class="label">${t('email')}</p><p>${esc(AUTH?.email)}</p></div>
+<div><p class="label">${t('trustT')}</p><div class="pills"><button class="${AUTH?.trusted?'on':''}" data-trust="1">${t('trustOn')}</button><button class="${AUTH?.trusted?'':'on'}" data-trust="0">${t('trustOff')}</button></div><p class="label" style="margin-top:6px">${t('trustedHint')}</p></div>
+${AUTH?.trusted?'':`<div><p class="label">${t('autolock')}</p><div class="pills">${[5,15,30,60].map(n=>`<button class="${S.autolock===n?'on':''}" data-set="autolock" data-v="${n}">${n} min</button>`).join('')}</div></div>`}
+<form id="pwForm" class="set" style="gap:10px"><p class="label" style="margin:0">${t('changePw')}</p><input type="password" name="cur" autocomplete="current-password" placeholder="${t('curPw')}" aria-label="${t('curPw')}"><input type="password" name="nw" autocomplete="new-password" placeholder="${t('newPw')}" aria-label="${t('newPw')}"><p class="label" style="margin:0">${t('pwRule')}</p><div><button class="btn">${t('changePw')}</button></div>${pwMsg?`<p role="alert">${esc(pwMsg)}</p>`:''}</form>
+<p class="label">${t('encNote')}</p>
+<div><p class="label">${t('backupT')}</p><button class="ghost" id="bkCopy">${t('copyBk')}</button><textarea id="bkIn" placeholder="${t('restorePh')}" style="margin-top:10px;min-height:80px;font:14px Inter,sans-serif"></textarea><button class="ghost" id="bkGo" style="margin-top:8px">${t('restoreBtn')}</button>${bkMsg?`<p role="status" style="margin-top:8px">${esc(bkMsg)}</p>`:''}</div>
+<div><p class="label">${t('helpT')}</p>${helpBox()}</div>
+<div class="pills"><button class="btn" id="lockNow">${t('signOut')}</button><button class="ghost" id="erase">${eraseArm?t('eraseSure'):t('erase')}</button></div>
+</div>`};
+
+const onboarding=()=>`<div class="onb"><svg viewBox="0 0 100 100" class="logo" style="width:56px;height:56px"></svg><p class="label" style="letter-spacing:.32em">PFLEGIORA</p><h1>${t('onbT')}</h1><p class="sub" style="color:var(--mut)">${t('onbX')}</p>
+<div><p class="label">${t('setLang')}</p><div class="pills">${[['en','English'],['de','Deutsch'],['id','Bahasa Indonesia']].map(([k,n])=>`<button class="${S.lang===k?'on':''}" data-set="lang" data-v="${k}">${n}</button>`).join('')}</div></div>
+<div><p class="label">${t('setMode')}</p><div class="pills">${['auto','light','dark'].map((k,i)=>`<button class="${S.mode===k?'on':''}" data-set="mode" data-v="${k}">${t('modes')[i]}</button>`).join('')}</div></div>
+<div><p class="label">${t('setAcc')}</p><div class="sw">${Object.keys(ACC).map(k=>`<button class="${S.acc===k?'on':''}" data-set="acc" data-v="${k}"><i style="background:${ACC[k][isDark()?2:1]}"></i><span>${ACC[k][0]}</span></button>`).join('')}</div></div>
+<div><p class="label">${t('rolesT')}</p><p class="label" style="margin-bottom:8px">${t('rolesHint')}</p><div class="pills">${Object.entries(t('roles')).map(([k,n])=>`<button class="${S.roles.includes(k)?'on':''}" data-role="${k}" aria-pressed="${S.roles.includes(k)}">${n}</button>`).join('')}</div></div>
+<button class="btn" id="onbGo" style="min-height:52px">${t('start')}</button></div>`;
+
+
+const authView=()=>{const up=!AUTH,lockS=AUTH&&AUTH.until>Date.now()?Math.ceil((AUTH.until-Date.now())/1000):0;
+return `<div class="onb"><svg viewBox="0 0 100 100" class="logo" style="width:56px;height:56px"></svg><p class="label" style="letter-spacing:.32em">PFLEGIORA · THE LIFE SYSTEM</p>
+<div class="pills">${[['en','EN'],['de','DE'],['id','ID']].map(([k,n])=>`<button class="${S.lang===k?'on':''}" data-set="lang" data-v="${k}" aria-label="${k}">${n}</button>`).join('')}</div>
+<h1>${up?t('authCreate'):S.name?esc(t('welcomeBack',S.name)):t('signInT')}</h1><p style="color:var(--mut)">${up?t('authCreateX'):t('signInX')}</p>
+<form id="authForm" class="set" style="gap:12px" novalidate>
+${up?`<input type="text" name="nm" autocomplete="given-name" placeholder="${t('onbName')}" aria-label="${t('onbName')}">`:''}
+<input type="email" name="em" autocomplete="${up?'email':'username'}" placeholder="${t('email')}" aria-label="${t('email')}" value="${esc(up?'':AUTH.email)}" style="width:100%;background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:9px 12px;min-height:44px;font-size:16px">
+<input type="password" name="pw" id="aPw" autocomplete="${up?'new-password':'current-password'}" placeholder="${t('pw')}" aria-label="${t('pw')}" style="width:100%;background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:9px 12px;min-height:44px;font-size:16px">
+${up?`<div><div class="bar"><i id="pwBar" style="width:0%"></i></div><p class="label" id="pwTxt">${t('pwRule')}</p></div>
+<input type="password" name="pw2" autocomplete="new-password" placeholder="${t('pw2')}" aria-label="${t('pw2')}" style="width:100%;background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:9px 12px;min-height:44px;font-size:16px">`:''}
+<label class="label" style="display:flex;gap:10px;align-items:center"><input type="checkbox" id="pwShow" style="width:20px;height:20px"> ${t('show')}</label>
+${up?`<label class="label" style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" name="ok" style="width:20px;height:20px;flex:none"> ${t('consent')}</label>`:''}
+<label class="label" style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" name="trust" ${!AUTH||AUTH.trusted!==false?'checked':''} style="width:20px;height:20px;flex:none"> <span><b style="color:var(--ink);font-weight:500">${t('trusted')}</b><br>${t('trustedHint')}</span></label>
+<p role="alert" style="color:var(--acc);font-weight:500;min-height:1.5em">${esc(lockS?t('locked',lockS):busy?t('working'):authMsg)}</p>
+<button class="btn" style="min-height:52px" ${busy?'disabled':''}>${up?t('create'):t('signIn')}</button>
+</form>
+${up?'':`<button class="ghost" id="forgot">${t('forgot')}</button>${forgotOpen?`<div class="card"><p>${t('forgotX')}</p><button class="ghost" id="erase" style="margin-top:12px">${eraseArm?t('eraseSure'):t('erase')}</button></div>`:''}`}
+</div>`};
+const lock=()=>{KEY=null;idbDel('k').catch(()=>{});const p=AUTH&&AUTH.prefs||{};S=fresh();Object.assign(S,p);authMsg='';forgotOpen=false;eraseArm=false;pwMsg='';document.getElementById('sheet').classList.remove('open');render()};
+const doAuth=async f=>{const g=n=>(f.elements.namedItem(n)?.value||'');
+if(!CR){authMsg=t('noCrypto');render();return}
+if(busy)return;
+if(!AUTH){const em=g('em').trim().toLowerCase(),pw=g('pw');
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){authMsg=t('badEmail');render();return}
+if(!pwOk(pw)){authMsg=t('weakPw');render();return}
+if(pw!==g('pw2')){authMsg=t('mismatch');render();return}
+if(!f.elements.namedItem('ok').checked){authMsg=t('needOk');render();return}
+busy=true;authMsg='';render();
+const salt=crypto.getRandomValues(new Uint8Array(16));KEY=await derive(pw,salt,ITER);
+AUTH={email:em,salt:b64(salt),iter:ITER,fails:0,until:0,trusted:!!f.elements.namedItem('trust')?.checked};keyStore();S.name=g('nm').trim();
+try{const old=JSON.parse(localStorage.getItem('ls27-app-v3')||'null');if(old&&old.onb){const keep={name:S.name||old.name,lang:S.lang,mode:S.mode,acc:S.acc,bg:S.bg};Object.assign(S,old,keep);localStorage.removeItem('ls27-app-v3')}}catch(e){}
+busy=false;save();location.hash='dashboard';render();if(S.onb)splash(true);return}
+if(AUTH.until>Date.now()){render();return}
+const em=g('em').trim().toLowerCase(),pw=g('pw');busy=true;authMsg='';render();
+let ok=false;try{const k=await derive(pw,ub(AUTH.salt),AUTH.iter);const blob=JSON.parse(localStorage.getItem(KD)||'null');if(em===AUTH.email&&blob){const data=await unseal(k,blob);S=Object.assign(fresh(),data);KEY=k;ok=true}}catch(e){}
+busy=false;
+if(ok){AUTH.trusted=!!f.elements.namedItem('trust')?.checked;keyStore();AUTH.fails=0;AUTH.until=0;save();location.hash='dashboard';render();scrollTo(0,0);splash(false)}
+else{AUTH.fails=(AUTH.fails||0)+1;if(AUTH.fails>=5)AUTH.until=Date.now()+30000*2**(AUTH.fails-5);authMsg=t('wrong');saveAuth();render();if(AUTH.until>Date.now())setTimeout(render,AUTH.until-Date.now()+50)}};
+const changePw=async f=>{const cur=f.elements.namedItem('cur').value,nw=f.elements.namedItem('nw').value;
+if(!pwOk(nw)){pwMsg=t('weakPw');render();return}
+try{const k=await derive(cur,ub(AUTH.salt),AUTH.iter);await unseal(k,JSON.parse(localStorage.getItem(KD)));const salt=crypto.getRandomValues(new Uint8Array(16));KEY=await derive(nw,salt,ITER);AUTH.salt=b64(salt);AUTH.iter=ITER;keyStore();await sq;save();await sq;pwMsg=t('pwChanged')}catch(e){pwMsg=t('wrong')}render()};
+
+
+const MAIL='info@pflegiora.de';
+const helpBox=()=>`<p>${t('helpX')}</p><div class="links" style="margin-top:10px"><a href="mailto:${MAIL}?subject=The%20Life%20System">✉ ${MAIL}</a></div><p class="label" style="margin-top:6px">${MAIL}</p>`;
+const ROLEMAP={student:['study','focus','work','goals'],employee:['week','work','focus','finance'],shift:['care','shifts','wellbeing','focus'],free:['clients','finance','focus','goals'],parent:['family','home','week','finance'],other:['today','goals','journal','finance']};
+V.personal=()=>`<div class="top"><div><h1>${t('personal')}</h1></div></div>
+<div class="grid">${card(t('pInfo'),field('pinfo',t('pInfoPh')))}${card(t('emerg'),list('emerg',{check:false,ph:t('emergPh')}))}${card(t('impInfo'),field('impinfo',t('impPh')))}${card(t('lifePri'),list('lifepri'))}</div>`;
+V.goals=()=>{const g=getL('goals');return `<div class="top"><div><h1>${t('goals')}</h1><p class="sub">${t('goalsHint')}</p></div></div>
+<div class="card">${g.map((e,i)=>{const p=+e.p||0;return `<div class="row" style="flex-wrap:wrap"><span class="tx" style="min-width:160px"><b style="font-weight:600">${esc(e.t)}</b>${e.dt?`<br><span class="label">${t('deadline')}: ${esc(fmt(e.dt,{day:'numeric',month:'short',year:'numeric'}))}</span>`:''}</span><input type="range" min="0" max="100" step="5" value="${p}" data-gp="${i}" aria-label="${t('progress')}" style="flex:1 1 160px;accent-color:var(--acc)"><b class="pct" id="gp${i}" style="width:44px;text-align:right">${p}%</b><button class="x" data-ld="goals#${i}" aria-label="×">×</button></div>`}).join('')}
+<form class="add" data-la="goals"><input type="text" name="t" placeholder="${t('addPh')}" aria-label="${t('goals')}"><input type="date" name="dt" aria-label="${t('deadline')}"><button class="btn">${t('add')}</button></form></div>
+<div class="grid" style="margin-top:18px">${card(t('agoals'),list('agoals'))}${card(t('learn'),list('learn'))}</div>`};
+const F={mode:'w',left:null,run:false,iv:null,end:0};
+const fTot=()=>(F.mode==='w'?S.fw:S.fb)*60;
+const fLeft=()=>F.run?Math.max(0,Math.ceil((F.end-Date.now())/1000)):(F.left??fTot());
+const fClock=()=>{const l=fLeft();return p2(Math.floor(l/60))+':'+p2(l%60)};
+let AC=null;
+const audio=()=>{try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume()}catch(e){AC=null}return AC};
+const tone=(f,t0,dur,type,vol)=>{const a=AC,o=a.createOscillator(),g=a.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(Math.max(vol,.0002),t0+.015);g.gain.exponentialRampToValueAtTime(.0001,t0+dur);o.connect(g).connect(a.destination);o.start(t0);o.stop(t0+dur+.05)};
+const SOUNDS={bell:(n,v)=>{for(let i=0;i<3;i++){tone(880,n+i*1.1,1.6,'sine',v);tone(1320,n+i*1.1,1.2,'sine',v*.4);tone(2640,n+i*1.1,.6,'sine',v*.15)}},
+chime:(n,v)=>[659,784,988,1319].forEach((f,i)=>tone(f,n+i*.28,1.2,'triangle',v*.8)),
+soft:(n,v)=>[523,659,784].forEach((f,i)=>tone(f,n+i*.45,1.8,'sine',v*.7)),
+digital:(n,v)=>{for(let i=0;i<4;i++)for(let j=0;j<2;j++)tone(1046,n+i*.5+j*.14,.1,'square',v*.3)},
+birds:(n,v)=>{for(let i=0;i<6;i++){const a=AC,o=a.createOscillator(),g=a.createGain(),t0=n+i*.3+(i%2)*.05;o.type='sine';o.frequency.setValueAtTime(2300,t0);o.frequency.exponentialRampToValueAtTime(3600,t0+.11);g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(Math.max(v*.35,.0002),t0+.02);g.gain.exponentialRampToValueAtTime(.0001,t0+.17);o.connect(g).connect(a.destination);o.start(t0);o.stop(t0+.2)}}};
+const playSound=k=>{if(!SOUNDS[k])return;const a=audio();if(!a)return;SOUNDS[k](a.currentTime+.05,+S.vol)};
+const fPaint=()=>{const c=document.getElementById('fclock');if(!c)return;c.textContent=fClock();document.getElementById('fring').style.background=`conic-gradient(var(--acc) ${(1-fLeft()/fTot())*360}deg,var(--soft) 0)`;document.getElementById('fmode').textContent=F.mode==='w'?t('focusWork'):t('focusBreak');const st=document.getElementById('fstat');if(st)st.textContent=t('sessions',(S.focus[TODAY]||{}).n||0);const g=document.getElementById('fGo');if(g)g.textContent=F.run?t('focusPause'):t('focusStart')};
+const fDone=()=>{const w=F.mode==='w';if(w){const o=S.focus[TODAY]||(S.focus[TODAY]={n:0,m:0});o.n++;o.m+=S.fw;save()}
+playSound(S.snd);try{if(S.vib&&navigator.vibrate)navigator.vibrate([300,150,300])}catch(e){}
+try{if(document.hidden&&window.Notification&&Notification.permission==='granted')new Notification('The Life System',{body:w?t('fDoneW'):t('fDoneB'),icon:'icons/icon-192.png'})}catch(e){}
+F.run=false;clearInterval(F.iv);F.mode=w?'b':'w';F.left=null};
+const fTick=()=>{if(F.run&&fLeft()<=0)fDone();fPaint()};
+V.focus=()=>{const o=S.focus[TODAY]||{n:0,m:0};return `<div class="top"><div><h1>${t('focus')}</h1><p class="sub" id="fstat">${t('sessions',o.n)}</p></div></div>
+<div class="g2"><div class="card" style="display:grid;place-items:center;gap:18px;padding:30px 20px">
+<div id="fring" style="width:min(260px,70vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--acc) ${(1-fLeft()/fTot())*360}deg,var(--soft) 0)"><div style="width:84%;aspect-ratio:1;border-radius:50%;background:var(--paper);display:grid;place-items:center;text-align:center"><div><p class="label" id="fmode">${F.mode==='w'?t('focusWork'):t('focusBreak')}</p><div class="big" id="fclock" style="font-size:56px">${fClock()}</div></div></div></div>
+<div class="pills"><button class="btn" id="fGo">${F.run?t('focusPause'):t('focusStart')}</button><button class="ghost" id="fReset">${t('focusReset')}</button></div>
+<div style="text-align:center"><p class="label" style="margin-bottom:6px">${t('presets')}</p><div class="pills" style="justify-content:center">${[5,15,25,45,60,90].map(m=>`<button class="${S.fw===m?'on':''}" data-fp="${m}">${m} min</button>`).join('')}</div></div></div>
+<div class="card"><p class="label">${t('focusMin')}</p><div class="big">${o.m} min</div><div class="g2" style="gap:10px;grid-template-columns:1fr 1fr;margin-top:16px"><div><p class="label">${t('focusLen')}</p><input type="number" min="1" max="180" id="fw" value="${S.fw}"></div><div><p class="label">${t('breakLen')}</p><input type="number" min="1" max="60" id="fb" value="${S.fb}"></div></div>
+<h3 style="margin-top:20px">${t('soundT')}</h3><div class="pills">${Object.keys(t('sounds')).map(k=>`<button class="${S.snd===k?'on':''}" data-set="snd" data-v="${k}">${t('sounds')[k]}</button>`).join('')}</div>
+<p class="label" style="margin:14px 0 6px">${t('volume')}</p><input type="range" id="vol" min="0" max="1" step="0.05" value="${S.vol}" aria-label="${t('volume')}" style="width:100%;accent-color:var(--acc)">
+<div class="pills" style="margin-top:12px"><button id="sndTest">▶ ${t('testSnd')}</button><button class="${S.vib?'on':''}" data-vib>${t('vibrate')}</button><button id="notifOn">${t('notify')}</button></div>
+<h3 style="margin-top:20px">${t('tasks')}</h3>${list('d|'+TODAY+'|todo')}</div></div>`};
+V.study=()=>{const wn=t('wd');return `<div class="top"><div><h1>${t('study')}</h1><p class="sub">${t('ttHint')}</p></div></div>
+<div class="week">${wn.map((d,i)=>`<div class="card"><h3>${d}</h3>${list('tt|'+i,{check:false,time:true,ph:t('subject')})}</div>`).join('')}</div>
+<div class="grid" style="margin-top:18px">${card(t('assign'),list('assign',{date:true}))}${card(t('exams'),list('exam',{date:true}))}${card(t('grades'),list('grades',{check:false,ph:t('subject')+' · 1,7'}))}${card(t('reading'),list('reading'))}</div>`};
+V.clients=()=>{const inv=getL('invoices'),op=sum(inv.filter(e=>!e.d)),pa=sum(inv.filter(e=>e.d));return `<div class="top"><div><h1>${t('clients')}</h1><p class="sub">${t('paidOpen')}</p></div></div>
+<div class="grid"><div class="card"><p class="label">${t('open')}</p><div class="big">${money(op)}</div></div><div class="card"><p class="label">${t('paid')}</p><div class="big">${money(pa)}</div>${bar(op+pa?pa/(op+pa)*100:0)}</div></div>
+<div class="g2" style="margin-top:18px">${card(t('invoices'),list('invoices',{amt:true,date:true}))}${card(t('clientList'),list('clients',{check:false}))}</div>
+<div class="grid" style="margin-top:18px">${card(t('wproj'),list('wproj'))}${card(t('tasks'),list('wtasks'))}</div>`};
+V.family=()=>`<div class="top"><div><h1>${t('family')}</h1></div></div>
+<div class="grid">${card(t('famMembers'),list('fam',{check:false}))}${card(t('famActs'),list('famact',{check:false,date:true,time:true}))}${card(t('famTodo'),list('famtodo'))}${card(t('school'),list('school',{check:false,date:true}))}${card(t('mealplan'),t('wd').map((d,i)=>`<div class="row"><span class="dt" style="width:40px">${d}</span><input type="text" data-f="meal|${i}" value="${esc(getF('meal|'+i))}" aria-label="${d}"></div>`).join(''))}${card(t('grocery'),list('grocery'))}</div>`;
+const LV={agoals:'year',idates:'year',yproj:'year',bucket:'year',mgoal:'month',mpri:'month',wpri:'week',ot:'shifts',inc:'finance',fix:'finance',var:'finance',subs:'finance',debt:'finance',selfcare:'wellbeing',routines:'wellbeing',wproj:'work',wtasks:'work',assign:'work',exam:'work',reading:'work',learn:'work',skills:'work',clean:'home',grocery:'home',errands:'home',maint:'home',travel:'home',achieve:'journal',lessons:'journal',future:'journal',goals:'goals',tt:'study',grades:'study',clients:'clients',invoices:'clients',fam:'family',famact:'family',famtodo:'family',school:'family',emerg:'personal',lifepri:'personal',cert:'care',anerk:'care'};
+const FV={vision:'year',mnote:'month',wrev:'week',brain:'journal',notes:'notes',rw:'review',rc:'review',rl:'review',rn:'review',ya:'review',yu:'review',yf:'review',yz:'review',houseinfo:'home',meal:'home',pinfo:'personal',impinfo:'personal'};
+let sQ='';
+const searchRes=q=>{q=q.trim().toLowerCase();if(q.length<2)return '';const r=[];
+for(const k in S.L){const v=LV[k.split('|')[0]];if(!v)continue;S.L[k].forEach(e=>{if(String(e.t).toLowerCase().includes(q))r.push([e.t,v,null])})}
+for(const k in S.f){const v=FV[k.split('|')[0]];if(v&&String(S.f[k]).toLowerCase().includes(q))r.push([String(S.f[k]).slice(0,120),v,null])}
+for(const s in S.days){const d=S.days[s];[...d.todo,...d.appt].forEach(e=>{if(String(e.t).toLowerCase().includes(q))r.push([e.t,'today',s])});['journal','grat','refl'].forEach(n=>{if(String(d[n]||'').toLowerCase().includes(q))r.push([d[n].slice(0,120),n==='journal'?'journal':'today',s])})}
+return r.length?r.slice(0,60).map(([x,v,s])=>`<a class="row" href="#${v}" ${s?`data-open="${s}"`:''} style="text-decoration:none"><span class="tx">${esc(x)}</span><span class="dt">${t(v)}${s?' · '+esc(fmt(s,{day:'numeric',month:'short'})):''}</span></a>`).join(''):`<p class="label">${t('noRes')}</p>`};
+V.search=()=>`<div class="top"><div><h1>${t('search')}</h1></div></div><div class="card"><input type="search" id="searchIn" value="${esc(sQ)}" placeholder="${t('searchPh')}" aria-label="${t('search')}" style="width:100%;background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:9px 12px;min-height:48px;font-size:17px"><div id="sres" style="margin-top:12px">${searchRes(sQ)}</div></div>`;
+let qMsg='';
+const quickSheet=()=>`<h3>${t('quick')}</h3><form id="qForm" class="set" style="gap:12px;margin-top:10px"><input type="text" name="t" placeholder="${t('addPh')}" aria-label="${t('addPh')}" style="width:100%;background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:9px 12px;min-height:44px;font-size:16px"><p class="label" style="margin:0">${t('qTarget')}</p><select name="to" aria-label="${t('qTarget')}">${t('qTargets').map((x,i)=>`<option value="${i}">${x}</option>`).join('')}</select><input type="number" name="a" step="0.01" placeholder="${t('amount')} (€)" aria-label="${t('amount')}"><button class="btn">${t('add')}</button><p role="status" class="label" style="margin:0">${esc(qMsg)}</p></form><button class="ghost" id="closeMenu" style="margin-top:12px;width:100%">${t('close')}</button>`;
+
+let rotMsg='';
+V.care=()=>{const m=ym(cur),st=shiftStats(m),c=+getF('contract')||0,wk=new Date(+m.slice(0,4),+m.slice(5,7),0).getDate()/7,target=Math.round(c*wk),ot=sum(getL('ot|'+m));
+return `<div class="top"><div><p class="label">${t('careLead')}</p><h1>${t('care')}</h1></div></div>
+<div class="g2"><div class="card"><h3>${t('rotT')}</h3><p class="label">${t('rotHint')}</p>
+<div class="pills" style="margin:12px 0">${S.rot.length?S.rot.map(k=>`<span class="day s-${k}" style="display:inline-flex;min-height:0;padding:0;border:0;background:none"><em>${shn(k)}</em></span>`).join(''):'<span class="label">—</span>'}</div>
+<div class="pills">${Object.keys(SH).map(k=>`<button data-rot="${k}">+ ${shn(k)}</button>`).join('')}<button class="ghost" id="rotClear">${t('rotClear')}</button></div>
+<div class="g2" style="gap:10px;grid-template-columns:1fr 1fr;margin-top:12px"><div><p class="label">${t('rotStart')}</p><input type="date" id="rotStart" value="${TODAY}"></div><div><p class="label">${t('rotDays')}</p><select id="rotDays">${[28,31,56,91,182,365].map(n=>`<option ${n===31?'selected':''}>${n}</option>`).join('')}</select></div></div>
+<div class="pills" style="margin-top:12px"><button class="btn" id="rotApply">${t('rotApply')}</button><a class="ghost" href="#shifts" style="display:inline-flex;align-items:center;text-decoration:none">${t('shifts')} →</a></div>${rotMsg?`<p role="status" style="margin-top:8px">${esc(rotMsg)}</p>`:''}</div>
+<div class="card"><h3>${t('contractT')} · ${esc(monthName(m))}</h3><p class="label">${t('contract')}</p><input type="number" data-f="contract" value="${esc(getF('contract'))}" min="0" step="0.5">
+<div class="grid" style="margin-top:14px;grid-template-columns:1fr 1fr 1fr;gap:10px"><div><p class="label">${t('planned')}</p><div class="big" style="font-size:30px">${st.h} h</div></div><div><p class="label">${t('overtime')}</p><div class="big" style="font-size:30px">${ot} h</div></div><div><p class="label">${t('diff')}</p><div class="big" style="font-size:30px">${c?(st.h+ot-target>0?'+':'')+(st.h+ot-target)+' h':'–'}</div></div></div>
+<p class="label" style="margin-top:8px">${t('shNote')}</p></div></div>
+<div class="grid" style="margin-top:18px">${card(t('certT'),`<p class="label" style="margin-bottom:6px">${t('certHint')}</p>`+list('cert',{date:true,ph:t('certPh')}))}
+${card(t('anerkT'),`<p class="warn">${t('anerkNote')}</p>`+list('anerk')+`<button class="ghost" id="anerkLoad" style="margin-top:10px">${t('anerkLoad')}</button>`)}
+${card(t('snoteT'),`<p class="warn">${t('snoteWarn')}</p><textarea data-d="${cur}#snote" placeholder="…">${esc(D(cur).snote||'')}</textarea>`)}
+<a class="card" href="#about-learn" style="text-decoration:none;background:var(--tint)"><p class="label">PFLEGIORA</p><h3 style="margin-top:6px">${t('learnMore')}</h3><p>${t('lLead')}</p></a></div>`};
+
+/* ---------- shell ---------- */
+const SECS=['today','week','month','year','goals','focus','care','shifts','finance','wellbeing','work','study','clients','home','family','personal','journal','notes','review'];
+const GROUPS=[['g_plan',['today','week','month','year','goals','focus']],['g_life',['care','shifts','finance','wellbeing','work','study','clients','home','family','personal']],['g_reflect',['journal','notes','review']]];
+const bIco={dashboard:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',today:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>',month:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/>',menu:'<path d="M4 7h16M4 12h16M4 17h16"/>',about:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.4"/>',quick:'<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',search:'<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',settings:'<path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/>'};
+const shell=h=>{
+document.getElementById('side').innerHTML=`<a class="brand" href="#dashboard" style="text-decoration:none;padding:0;min-height:0;display:flex"><svg viewBox="0 0 100 100" class="logo"></svg><small>PFLEGIORA</small><b>The Life System</b></a>
+<button class="btn" id="openQuick" style="margin:0 10px 8px;width:calc(100% - 20px)">+ ${t('add')}</button><a href="#search" ${h==='search'?'aria-current="page"':''}>${t('search')}</a><a href="#dashboard" ${h==='dashboard'?'aria-current="page"':''}>${t('dashboard')}</a>${GROUPS.map(([g,ks])=>`<p class="grp">${t(g)}</p>${ks.map(k=>`<a href="#${k}" ${h===k?'aria-current="page"':''}>${t(k)}</a>`).join('')}`).join('')}<div class="sidefoot"><a href="#settings" ${h==='settings'?'aria-current="page"':''}>${t('settings')}</a><a href="#about" ${h==='about'?'aria-current="page"':''}>ⓘ ${t('about')}</a></div><button class="ghost" data-lock style="margin:10px 4px 0;width:calc(100% - 8px)">${t('signOut')}</button>`;
+document.getElementById('bottom').innerHTML=['dashboard','today','quick','menu','settings','about'].map(k=>k==='menu'||k==='quick'?`<button id="${k==='menu'?'openMenu':'openQuick'}"><svg viewBox="0 0 24 24">${bIco[k]}</svg>${k==='quick'?'+':t('menu')}</button>`:`<a href="#${k}" ${h===k?'aria-current="page"':''}><svg viewBox="0 0 24 24">${bIco[k]}</svg>${t(k)}</a>`).join('');
+document.getElementById('sheet').innerHTML=`<h3>${t('menu')}</h3><a class="tile" href="#search" style="min-height:52px;margin-top:10px"><b style="font-size:18px">${t('search')}</b></a>${GROUPS.map(([g,ks])=>`<p class="label" style="margin-top:12px">${t(g)}</p><div class="tiles" style="margin:6px 0 0">${ks.map(k=>`<a class="tile" href="#${k}" style="min-height:60px"><b style="font-size:18px">${t(k)}</b></a>`).join('')}</div>`).join('')}<button class="ghost" data-lock style="margin-top:18px;width:100%">${t('lockNow')}</button><button class="btn" id="closeMenu" style="margin-top:18px;width:100%">${t('close')}</button>`};
+
+const v=document.getElementById('view');
+const render=()=>{document.documentElement.lang=S.lang;
+const gate=!AUTH||!KEY?'auth':!S.onb?'onb':'';if(gate){document.querySelector('.app').style.gridTemplateColumns='minmax(0,1fr)';document.getElementById('side').style.display='none';document.getElementById('bottom').style.display='none';v.innerHTML=gate==='auth'?authView():onboarding();applyLook();return}
+document.querySelector('.app').style.gridTemplateColumns='';document.getElementById('side').style.display='';document.getElementById('bottom').style.display='';
+let h=location.hash.slice(1);if(h.startsWith('about-'))h='about';if(!V[h])h='dashboard';
+shell(h);v.innerHTML=V[h]()+`<p class="note">${t('proto')}</p>`;applyLook()};
+const rerender=()=>{save();render()};
+const stepView=()=>location.hash.slice(1)||'dashboard';
+
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{
+const o=e.target.closest('[data-open]');if(o){cur=o.dataset.open;}
+const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if(d.set){let val=d.v;if(d.set==='wk'||d.set==='autolock')val=+val;S[d.set]=val;rerender();return}
+if('lock' in d||b.id==='lockNow'){lock();return}
+if(b.id==='forgot'){forgotOpen=!forgotOpen;eraseArm=false;render();return}
+if(b.id==='erase'){if(!eraseArm){eraseArm=true;render();return}try{[KA,KD,'ls27-app-v3'].forEach(k=>localStorage.removeItem(k))}catch(x){}idbDel('k').catch(()=>{});AUTH=null;KEY=null;const lg=S.lang;S=fresh();S.lang=lg;eraseArm=false;forgotOpen=false;authMsg='';cur=TODAY;location.hash='';render();return}
+if(b.id==='onbGo'){scrollTo(0,0);S.onb=true;seed();save();location.hash='dashboard';render();splash(true);return}
+if(b.id==='openMenu'){shell(location.hash.slice(1)||'dashboard');document.getElementById('sheet').classList.add('open');return}
+if(b.id==='openQuick'){qMsg='';const sh=document.getElementById('sheet');sh.innerHTML=quickSheet();sh.classList.add('open');sh.querySelector('input').focus();return}
+if(d.role){const r=S.roles,p=r.indexOf(d.role);p<0?r.push(d.role):r.splice(p,1);rerender();return}
+if(b.id==='fGo'){clearInterval(F.iv);if(!F.run){audio();F.end=Date.now()+fLeft()*1000;F.run=true;F.iv=setInterval(fTick,500)}else{F.left=fLeft();F.run=false}fPaint();return}
+if(d.fp){S.fw=+d.fp;if(!F.run&&F.mode==='w')F.left=null;rerender();return}
+if(b.id==='sndTest'){playSound(S.snd==='off'?'bell':S.snd);return}
+if('vib' in d){S.vib=!S.vib;rerender();return}
+if(b.id==='notifOn'){try{Notification.requestPermission().then(()=>render())}catch(e){}return}
+if(d.trust!==undefined){AUTH.trusted=d.trust==='1';keyStore();saveAuth();render();return}
+if(d.rot){S.rot.push(d.rot);rerender();return}
+if(b.id==='rotClear'){S.rot=[];rotMsg='';rerender();return}
+if(b.id==='rotApply'){const st=document.getElementById('rotStart').value,n=+document.getElementById('rotDays').value||28;if(st&&S.rot.length){for(let i=0;i<n;i++)S.shifts[addD(st,i)]=S.rot[i%S.rot.length];rotMsg=t('rotDone',n);rerender()}return}
+if(b.id==='anerkLoad'){const a=getL('anerk');t('anerkSteps').forEach(x=>{if(!a.some(e=>e.t===x))a.push({t:x,d:false})});rerender();return}
+if(b.id==='fReset'){F.run=false;clearInterval(F.iv);F.mode='w';F.left=null;render();return}
+if(b.id==='bkCopy'){const txt=JSON.stringify(S);(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>{bkMsg=t('copied');render()}).catch(()=>{const ta=document.getElementById('bkIn');ta.value=txt;ta.select();bkMsg=t('copied')});return}
+if(b.id==='bkGo'){try{const o=JSON.parse(document.getElementById('bkIn').value);if(!o||typeof o.days!=='object'||typeof o.L!=='object')throw 0;S=Object.assign(fresh(),o);bkMsg=t('restored');rerender()}catch(x){bkMsg=t('badBk');render()}return}
+if(b.id==='closeMenu'){document.getElementById('sheet').classList.remove('open');render();return}
+if(d.lc){const[k,i]=d.lc.split('#');const a=getL(k);a[i].d=!a[i].d;rerender()}
+else if(d.ld){const[k,i]=d.ld.split('#');getL(k).splice(i,1);rerender()}
+else if(d.water){const n=+d.water+1,x=D(cur);x.water=x.water===n?n-1:n;rerender()}
+else if(d.mood!==undefined){const x=D(cur),i=+d.mood,p=x.moods.indexOf(i);p<0?x.moods.push(i):x.moods.splice(p,1);rerender()}
+else if(d.hab){const[k,j]=d.hab.split('#');const l=S.hlog[k]||(S.hlog[k]={});l[j]=l[j]?0:1;rerender()}
+else if(d.shift){const o=['M','A','N','O','V',''],c=S.shifts[d.shift]||'';S.shifts[d.shift]=o[(o.indexOf(c)+1)%o.length];rerender()}
+else if(d.ns){const[m,i]=d.ns.split('#');const n=S.nospend[m]||(S.nospend[m]={});n[i]=n[i]?0:1;rerender()}
+else if(d.step){const h=stepView(),n=+d.step;if(['month','finance','shifts','review'].includes(h)){const x=pd(cur);x.setDate(1);x.setMonth(x.getMonth()+n);cur=ds(x)}else cur=addD(cur,['week','wellbeing'].includes(h)?7*n:n);render()}
+else if('goToday' in d){cur=TODAY;render()}
+});
+document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='authForm'){doAuth(e.target);return}if(e.target.id==='pwForm'){changePw(e.target);return}if(e.target.id==='qForm'){const f=e.target,g=n=>f.elements.namedItem(n).value,tx=g('t').trim(),to=+g('to');if(!tx)return;if(to===0)D(TODAY).todo.push({t:tx,d:false});else if(to===1)getL('grocery').push({t:tx,d:false});else if(to===2)S.f.brain=(S.f.brain?S.f.brain+'\n':'')+tx;else{const a=parseFloat(g('a'));if(!(a>=0))return;getL('var|'+ym(TODAY)).push({t:tx,a})}save();qMsg=t('added');f.reset();f.querySelector('[role=status]').textContent=qMsg;return}const f=e.target,q=n=>f.elements.namedItem(n),tv=(q('t')?.value||'').trim();if(!tv)return;
+if('hadd' in f.dataset){S.habits.push(tv);rerender();return}
+const k=f.dataset.la;if(!k)return;const it={t:tv,d:false};if(q('a')){const a=parseFloat(q('a').value);if(!(a>=0))return;it.a=a}if(q('dt')&&q('dt').value)it.dt=q('dt').value;if(q('tm')&&q('tm').value)it.tm=q('tm').value;getL(k).push(it);if(k.startsWith('tt|'))getL(k).sort((a,b)=>(a.tm||'')<(b.tm||'')?-1:1);rerender();
+const nf=document.querySelector(`form[data-la="${CSS.escape(k)}"] input[name=t]`);if(nf)nf.focus()});
+const setDay=(p,val)=>{const[s,n,i]=p.split('#'),x=D(s);if(i!==undefined)x[n][i]=val;else x[n]=val};
+v.addEventListener('input',e=>{const x=e.target;
+if(x.dataset.f!==undefined){S.f[x.dataset.f]=x.value;save()}
+else if(x.dataset.d){setDay(x.dataset.d,x.value);save()}
+else if(x.id==='nameIn'){S.name=x.value.trim();save()}
+else if(x.dataset.gp!==undefined){const g=getL('goals')[x.dataset.gp];g.p=+x.value;document.getElementById('gp'+x.dataset.gp).textContent=x.value+'%';save()}
+else if(x.id==='vol'){S.vol=+x.value;save()}
+else if(x.id==='accC'){S.accC=x.value;S.acc='custom';save();applyLook()}
+else if(x.id==='searchIn'){sQ=x.value;document.getElementById('sres').innerHTML=searchRes(sQ)}
+else if(x.id==='aPw'&&!AUTH){const sc=pwScore(x.value),bb=document.getElementById('pwBar');if(bb){bb.style.width=(x.value?(sc+1)*20:0)+'%';document.getElementById('pwTxt').textContent=x.value?t('strength')[sc]+' · '+t('pwRule'):t('pwRule')}}
+else if(x.id==='pwShow'){v.querySelectorAll('input[type=password],input[data-pw]').forEach(i=>{i.dataset.pw=1;i.type=x.checked?'text':'password'})}});
+v.addEventListener('change',e=>{const x=e.target;if(x.id==='accC'){render();return}if(x.id==='fw'||x.id==='fb'){S[x.id]=Math.max(1,Math.min(120,+x.value||25));if(!F.run)F.left=null;save();render();return}if(x.type==='number'||x.id==='nameIn')render()});
+addEventListener('hashchange',()=>{if(location.hash.startsWith('#about-')){const el=document.getElementById(location.hash.slice(1));if(el){el.scrollIntoView({behavior:'smooth'});return}}document.getElementById('sheet').classList.remove('open');resetArm=false;render();scrollTo(0,0)});
+matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',()=>S.mode==='auto'&&render());
+
+const splash=first=>{if(!S.name)return;const s=document.getElementById('splash');document.getElementById('splash-t').textContent=first?t('welcome',S.name):t('welcomeBack',S.name);applyLook();s.classList.remove('hide');setTimeout(()=>s.classList.add('hide'),1400)};
+let last=Date.now();['pointerdown','keydown'].forEach(ev=>addEventListener(ev,()=>{last=Date.now()},true));
+setInterval(()=>{if(KEY&&AUTH&&!AUTH.trusted&&S.autolock&&Date.now()-last>S.autolock*60000)lock()},10000);
+(async()=>{let ok=false;if(AUTH&&AUTH.trusted&&CR){try{const k=await idbGet('k'),blob=JSON.parse(localStorage.getItem(KD)||'null');if(k&&blob){S=Object.assign(fresh(),await unseal(k,blob));KEY=k;ok=true}}catch(e){}}if(ok&&!location.hash)location.hash='dashboard';render();if(ok)splash(false)})();
+}
+</script>
+<script>if("serviceWorker" in navigator&&location.protocol!=="file:")addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
+</body>
+</html>

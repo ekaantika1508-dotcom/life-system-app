@@ -1,0 +1,19 @@
+{
+  "name": "The Life System 2027 by PFLEGIORA",
+  "short_name": "Life System",
+  "description": "One system. Every part of life. Planner for study, work, shifts, money, wellbeing, home and family.",
+  "id": "./",
+  "start_url": "./#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F4EFE6",
+  "theme_color": "#F4EFE6",
+  "lang": "en",
+  "categories": ["productivity", "lifestyle", "education"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
