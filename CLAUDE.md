@@ -18,6 +18,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Every user-facing string exists in 11 languages: en (British spelling), de, id, es, fr, it, pt, tr, zh, ja, ko. Gender-neutral wording.
 - Each release: bump `APPV` in `index.html` and `CACHE` in `sw.js` (same version), add a short "what's new" entry.
 - Support contact: info@pflegiora.de.
+- Keep PFLEGIORA info in sync: whenever brand info, worlds, formats or channels change anywhere (Lernen, hub, guide, ecosystem), update "Über uns" (V.about) in the same release. Video formats: Mikro-Lektion, Skill Lab, Fun Fact & Quiz (Instagram + TikTok); Ora: Fallbeispiel, Komplette Lektion (YouTube).
 
 ## Checks
 - `tests/smoke.mjs` runs on every push (GitHub Actions "App check"): every main view in every language at phone and desktop size, no console errors, no "undefined".
