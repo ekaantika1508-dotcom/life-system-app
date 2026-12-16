@@ -30,3 +30,6 @@ Folder ini adalah aplikasinya, siap di-upload. Tidak perlu build atau instalasi 
 - Versi ini menyimpan data terenkripsi di perangkat pengguna (tanpa server). Login berlaku per perangkat.
 - Akun online (login dari banyak perangkat, reset kata sandi lewat email, cek pembelian) butuh server auth, lihat dokumen konsep.
 - Kalau aplikasi diperbarui, naikkan versi `CACHE` di `sw.js` supaya pengguna menerima versi baru.
+
+## Schriften / Fonts
+Alle Schriften liegen in `fonts/` mit Lizenzdatei: SIL Open Font License 1.1 (Cormorant Garamond, Inter, Caveat, Nunito, Lora, Playfair Display, Atkinson Hyperlegible, Pacifico, Shadows Into Light, Bebas Neue, Fredoka) und Apache 2.0 (Permanent Marker). Kommerzielle Nutzung erlaubt.
