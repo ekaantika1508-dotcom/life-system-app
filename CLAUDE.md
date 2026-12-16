@@ -1,0 +1,23 @@
+# The Life System app by PFLEGIORA: rules for AI helpers
+
+Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (root).
+
+## Never
+- Never set a Custom domain in GitHub Pages (pflegiora.de belongs to the website).
+- Never add fake payments, fake sync or fake licence checks. Shop items stay "Coming soon" until a real server exists.
+- Never copy third-party artwork, stickers or fonts. Fonts must be SIL OFL or similar, with the licence file in `fonts/`.
+- Never commit test hooks (`_test.html`).
+
+## Structure
+- Three worlds: PFLEGIORA Design (Journal, Planner, Scrapbook), PFLEGIORA Lernen (nursing; shown automatically for nursing/healthcare/medical roles, switchable in Settings), PFLEGIORA App (settings, backup, guide, about).
+- Scrapbook style: trendy, colourful, elegant college look. Never childish/kindergarten.
+- Journal: classic and calm. Planner: all-in-one and essential.
+
+## Code
+- One inline script wrapped in a block `{ }`. Add new code as a block just before `/* ---------- events ---------- */`; new CSS before `/* v2.3 */`.
+- Every user-facing string exists in 11 languages: en (British spelling), de, id, es, fr, it, pt, tr, zh, ja, ko. Gender-neutral wording.
+- Each release: bump `APPV` in `index.html` and `CACHE` in `sw.js` (same version), add a short "what's new" entry.
+- Support contact: info@pflegiora.de.
+
+## Checks
+- `tests/smoke.mjs` runs on every push (GitHub Actions "App check"): every main view in every language at phone and desktop size, no console errors, no "undefined".
