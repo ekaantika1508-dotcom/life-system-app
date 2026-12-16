@@ -465,6 +465,34 @@ a.card:hover,.eco-link:hover,.storebn:hover{box-shadow:0 10px 26px rgba(47,45,42
 .crstage.pen .crsvg{cursor:crosshair;touch-action:none}
 .crur{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:14px}.crur b{font-size:20px;font-weight:600;line-height:1}
 @media (max-width:640px){.crur span{display:none}.crur{min-width:46px;justify-content:center}}
+/* v2.6 pet acts + floating timer */
+.petsvg .pball,.petsvg .pht,.petsvg .pnt{opacity:0}
+.st-idle:not(.act-walk) .pwalk{left:calc(50% - 30px)}
+.st-idle.act-hop .pwalk,.st-idle.act-look .pwalk,.st-idle.act-ball .pwalk,.st-idle.act-dance .pwalk,.st-idle.act-love .pwalk{animation:none}
+.st-idle.act-hop .pflip{animation:phop .7s cubic-bezier(.3,0,.5,1) infinite}
+.st-idle.act-look .pflip{animation:pflip 2.4s steps(1) infinite}
+.st-idle.act-look .petsvg .pfa,.st-idle.act-look .petsvg .pfb,.st-idle.act-love .petsvg .pfa,.st-idle.act-love .petsvg .pfb{animation:none}
+.st-idle.act-look .petsvg .pfb,.st-idle.act-love .petsvg .pfb{opacity:0}
+.act-ball .petsvg .pball{opacity:1;animation:pbounce .6s cubic-bezier(.3,0,.6,1) infinite}
+.st-idle.act-ball .pflip{animation:phop .6s cubic-bezier(.3,0,.5,1) infinite}
+.st-idle.act-dance .pflip{animation:pdance 1s steps(2) infinite}.act-dance .petsvg .pnt{opacity:1;animation:pfloat 1.4s ease-out infinite}
+.act-love .petsvg .pht{opacity:1;animation:pfloat 1.6s ease-out infinite}
+.st-brk.act-ball .petsvg .peo{opacity:1}.st-brk.act-ball .petsvg .pes,.st-brk.act-ball .petsvg .pz{opacity:0;animation:none}.st-brk.act-ball .pflip{animation:phop .6s cubic-bezier(.3,0,.5,1) infinite}
+@keyframes phop{0%,100%{transform:translateY(0)}45%{transform:translateY(-7px)}}
+@keyframes pbounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes pdance{0%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes pfloat{0%{transform:translateY(2px);opacity:0}25%{opacity:1}100%{transform:translateY(-5px);opacity:0}}
+#ftimer{position:fixed;right:16px;top:14px;z-index:60;display:none;align-items:center;gap:4px;background:#1F1E1C;color:#fff;border-radius:999px;padding:5px 6px 5px 5px;box-shadow:0 10px 28px rgba(0,0,0,.25);animation:ftin .35s cubic-bezier(.2,.9,.3,1.2)}
+#ftimer.on{display:flex}
+#ftimer .ftgo{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;padding-right:4px}
+#ftimer .ftpet{width:38px;height:38px;border-radius:50%;background:conic-gradient(#F6C445 var(--pg,0deg),rgba(255,255,255,.14) 0);display:grid;place-items:center;color:#fff}
+#ftimer .ftpet .petsvg{width:30px;height:31px;background:#2c2b28;border-radius:50%;padding:2px}
+#ftimer .ftt{display:flex;flex-direction:column;line-height:1.05}#ftimer .ftc{font:600 17px/1.1 Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.02em}#ftimer .ftm{font-size:11px;opacity:.7}
+#ftimer .ftb{width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;display:grid;place-items:center;padding:0}
+@media (max-width:900px){#ftimer{top:auto;bottom:calc(84px + env(safe-area-inset-bottom));right:12px}}
+@keyframes ftin{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){#ftimer{animation:none}}
+@media print{#ftimer{display:none!important}}
 /* v2.3 */
 .mtop{background:var(--bg)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:0 1px 0 var(--rule)}
 .bottom a span,.bottom button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
@@ -2596,7 +2624,7 @@ if(x.id==='crText'||x.id==='crFs'||x.id==='crOp'){render();return}
 if(x.id==='crPhoto'&&x.files&&x.files.length){const pg=page();for(const f of x.files){try{const r=await fileToPhoto(f),id=uid();await phStore(id,r.url);const w=pg.w*.55,h=w*r.h/r.w;addEl({type:'photo',ph:id,fr:'polaroid',w,h:h*1.12,r:(Math.random()*8-4)|0})}catch(e){showToast(t('photoErr'))}}x.value='';return}});
 
 /* ----- v2.0: shift details, class timetable, app updates ----- */
-const APPV='2.5.0';
+const APPV='2.6.0';
 const SHDEF={M:['06:00','14:30'],A:['13:30','22:00'],N:['21:00','07:30']};
 const shTimes=k=>(S.shT&&S.shT[k])||SHDEF[k]||['',''];
 const hrsOf=(a,b,br)=>{if(!a||!b)return null;const[ah,am]=a.split(':').map(Number),[bh,bm]=b.split(':').map(Number);let m=(bh*60+bm)-(ah*60+am);if(m<=0)m+=1440;m-=(+br||0);return Math.max(0,Math.round(m/6)/10)};
@@ -2997,7 +3025,7 @@ const blush=px(6,ey+2,C.e)+px(16,ey+2,C.e);return {open,shut,mouth,blush}};
 const gridSVG=G=>{let s='';for(let y=0;y<PXH;y++)for(let x=0;x<PXW;x++)if(G[y][x])s+=`<rect x="${x}" y="${y}" width="1.02" height="1.02" fill="${G[y][x]}"/>`;return s};
 const PETCACHE={};
 const petSVG=k=>{if(PETCACHE[k])return PETCACHE[k];const f=petFace(k);const book='<g class="pbook"><rect x="6" y="16" width="10" height="5" fill="#646B4C"/><rect x="6.6" y="16.4" width="4.2" height="4.2" fill="#FCFAF5"/><rect x="11.2" y="16.4" width="4.2" height="4.2" fill="#FCFAF5"/><rect x="10.8" y="16" width=".4" height="5" fill="#3A2E2A"/></g>';
-return PETCACHE[k]=`<svg viewBox="0 0 ${PXW} ${PXH+1}" class="petsvg" shape-rendering="crispEdges" aria-hidden="true"><ellipse cx="11" cy="${PXH}" rx="6" ry=".8" fill="#000" opacity=".12"/><g class="pf pfa">${gridSVG(petGrid(k,0))}</g><g class="pf pfb">${gridSVG(petGrid(k,1))}</g><g class="peo">${f.open}</g><g class="pes">${f.shut}</g>${f.mouth}${f.blush}${book}<g class="pz" fill="#6F655C"><rect x="18" y="3" width="2" height=".6"/><rect x="19.4" y="3.6" width=".6" height=".6"/><rect x="18.8" y="4.2" width=".6" height=".6"/><rect x="18" y="4.8" width="2" height=".6"/></g></svg>`};
+return PETCACHE[k]=`<svg viewBox="0 0 ${PXW} ${PXH+1}" class="petsvg" shape-rendering="crispEdges" aria-hidden="true"><ellipse cx="11" cy="${PXH}" rx="6" ry=".8" fill="#000" opacity=".12"/><g class="pf pfa">${gridSVG(petGrid(k,0))}</g><g class="pf pfb">${gridSVG(petGrid(k,1))}</g><g class="peo">${f.open}</g><g class="pes">${f.shut}</g>${f.mouth}${f.blush}${book}<g class="pball"><rect x="17.5" y="18" width="2" height="3" fill="#F07A2B"/><rect x="17" y="18.5" width="3" height="2" fill="#F07A2B"/><rect x="17.6" y="18.5" width=".8" height=".8" fill="#fff"/></g><g class="pht" fill="#FF5C8A"><rect x="16" y="2" width="1.5" height="1"/><rect x="18" y="2" width="1.5" height="1"/><rect x="15.6" y="3" width="4.3" height="1.2"/><rect x="16.2" y="4.2" width="3.1" height="1"/><rect x="17" y="5.2" width="1.5" height="1"/></g><g class="pnt" fill="#3A7BD5"><rect x="3" y="3" width=".9" height="4"/><rect x="3" y="3" width="2.6" height=".9"/><rect x="1.8" y="6.2" width="2" height="1.6"/></g><g class="pz" fill="#6F655C"><rect x="18" y="3" width="2" height=".6"/><rect x="19.4" y="3.6" width=".6" height=".6"/><rect x="18.8" y="4.2" width=".6" height=".6"/><rect x="18" y="4.8" width="2" height=".6"/></g></svg>`};
 
 /* ===== v2.4: realistic scrapbook (original artwork) ===== */
 const RG=(id,a,b,x2,y2)=>`<linearGradient id="${id}" x1="0" y1="0" x2="${x2??0}" y2="${y2??1}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
@@ -3133,6 +3161,90 @@ for(const k in V25L){const v=V25L[k];Object.assign(L[k],{penT:v[0],penPen:v[1],p
 /* v2.5: delete / duplicate right on the selected item */
 document.addEventListener('pointerdown',ev=>{const h=ev.target.closest&&ev.target.closest('[data-seldel],[data-seldup]');if(!h)return;ev.preventDefault();ev.stopImmediatePropagation();const pg=page(),e=selEl();if(!pg||!e)return;snap();
  if(h.dataset.seldel){pg.els=pg.els.filter(x=>x!==e);CRS.sel=null;showToast(t('deleted')||'')}else{const c=JSON.parse(JSON.stringify(e));c.id=uid();c.x=Math.min(pg.w-c.w,c.x+pg.w*.04);c.y=Math.min(pg.h-c.h,c.y+pg.w*.04);c.lk=false;pg.els.push(c);CRS.sel=c.id}touchP();render()},true);
+/* v2.6: pet activities + floating timer bubble */
+const PACTS=['walk','hop','look','ball','dance','love','walk'];
+setInterval(()=>{for(const el of document.querySelectorAll('#buddy,#ftimer .ftpet')){const st=el.classList.contains('st-run')?'run':el.classList.contains('st-brk')?'brk':'idle';el.classList.forEach(c=>{if(c.startsWith('act-'))el.classList.remove(c)});
+ const pool=st==='idle'?PACTS:st==='brk'?['nap','nap','ball','love']:['read','read','read','love'];el.classList.add('act-'+pool[Math.floor(Math.random()*pool.length)])}},7000);
+const ftShow=()=>{try{return !!KEY&&(F.run||(F.left!==null&&F.left<fTot()))&&!location.hash.startsWith('#focus')}catch(e){return false}};
+const ftEl=()=>{let el=document.getElementById('ftimer');if(!el){el=document.createElement('div');el.id='ftimer';el.setAttribute('role','timer');el.innerHTML='<a class="ftgo" href="#focus"><span class="ftpet"></span><span class="ftt"><b class="ftc"></b><small class="ftm"></small></span></a><button class="ftb" type="button"></button>';document.body.appendChild(el)}return el};
+let FTK='';
+const ftPaint=()=>{const show=ftShow();const el=document.getElementById('ftimer');if(!show){if(el)el.classList.remove('on');return}const f=ftEl();f.classList.add('on');const st=F.run?(F.mode==='w'?'run':'brk'):'idle',k=S.buddy===undefined?'cat':S.buddy;const key=st+'|'+k+'|'+S.lang;const pet=f.querySelector('.ftpet');
+ if(FTK!==key){FTK=key;pet.className='ftpet st-'+st;pet.innerHTML=k&&BUD[k]?petSVG(k):'<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 9v4l3 2M9 2h6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';f.querySelector('.ftm').textContent=F.mode==='w'?t('focusWork'):t('focusBreak');const b=f.querySelector('.ftb');b.setAttribute('aria-label',F.run?t('focusPause'):t('focusStart'));b.innerHTML=F.run?'<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><rect x="5" y="4" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="11.5" y="4" width="3.5" height="12" rx="1" fill="currentColor"/></svg>':'<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M6 4l10 6-10 6z" fill="currentColor"/></svg>'}
+ f.querySelector('.ftc').textContent=fClock();f.style.setProperty('--pg',((1-fLeft()/fTot())*360)+'deg')};
+setInterval(()=>{if(F.run&&fLeft()<=0&&!document.getElementById('fclock'))fTick();ftPaint()},500);
+window.addEventListener('hashchange',()=>setTimeout(ftPaint,50));
+document.addEventListener('click',ev=>{const b=ev.target.closest('#ftimer .ftb');if(!b)return;ev.preventDefault();clearInterval(F.iv);
+ if(F.run){F.left=fLeft();F.run=false;if(MUS.auto)musStop()}else{audio();F.end=Date.now()+fLeft()*1000;F.run=true;F.iv=setInterval(fTick,500);if(S.mauto&&F.mode==='w'&&!MUS.on){musStart(S.mtrk||'piano');MUS.auto=true}}FTK='';ftPaint()},true);
+const G26={
+en:[['Three worlds','Home shows the three worlds: PFLEGIORA Lernen for nursing studies, PFLEGIORA Design for Journal, Planner and Scrapbook, and App for your account and settings. Tap a world to open it.'],
+['Finding your way','On a phone, use the bar at the bottom: Home, Lernen, Planner, Scrapbook and More. More opens every area. On a computer, the menu is on the left. Home always brings you back.'],
+['Plan your day','In the Planner, open Today for priorities, time blocks, to-dos, water and mood. Use ‹ and › to move between days, weeks and months, and tap + to add something fast. Everything saves automatically.'],
+['Journal and Scrapbook','Journal is calm and simple for writing. In Scrapbook, start from a template, then add photos, stickers, washi tape, text and the pen. Tap an item to move it: the red × deletes it, the second button copies it. ↶ and ↷ undo and redo. Save as image when you are done.'],
+['Learn Pflege','PFLEGIORA Lernen has short lessons, flashcards, a quiz, the translator, your own subjects and nursing tools: vital signs, drip and dose calculators and the DNQP standards. Video buttons open Instagram, TikTok or YouTube.'],
+['Focus timer and study buddy','Pick a little pet. It walks and plays while you wait, reads with you during focus and naps in the break. Music can start with the timer. If you leave the timer page, a small timer bubble with your pet stays on screen: tap it to go back, or use its button to pause.']],
+de:[['Drei Welten','Die Startseite zeigt drei Welten: PFLEGIORA Lernen für die Pflegeausbildung, PFLEGIORA Design mit Journal, Planer und Scrapbook, und App für Konto und Einstellungen. Tippe auf eine Welt, um sie zu öffnen.'],
+['So findest du dich zurecht','Auf dem Handy nutzt du die Leiste unten: Start, Lernen, Planer, Scrapbook und „Mehr“. „Mehr“ öffnet alle Bereiche. Am Computer ist das Menü links. Über „Start“ kommst du immer zurück.'],
+['Plane deinen Tag','Im Planer öffnest du „Heute“ für Prioritäten, Zeitblöcke, Aufgaben, Wasser und Stimmung. Mit ‹ und › wechselst du zwischen Tagen, Wochen und Monaten, mit + fügst du schnell etwas hinzu. Alles wird automatisch gespeichert.'],
+['Journal und Scrapbook','Das Journal ist ruhig und schlicht zum Schreiben. Im Scrapbook startest du mit einer Vorlage und fügst Fotos, Sticker, Washi-Tape, Text und den Stift hinzu. Tippe ein Element an, um es zu verschieben: Das rote × löscht es, der zweite Knopf kopiert es. ↶ und ↷ machen rückgängig und wiederholen. Zum Schluss als Bild speichern.'],
+['Pflege lernen','PFLEGIORA Lernen bietet kurze Lektionen, Karteikarten, ein Quiz, den Übersetzer, eigene Fächer und Pflege-Tools: Vitalwerte, Tropf- und Dosisrechner und die DNQP-Expertenstandards. Die Video-Knöpfe öffnen Instagram, TikTok oder YouTube.'],
+['Fokus-Timer und Lernbuddy','Wähle ein kleines Tier. Es läuft und spielt, während du wartest, liest mit dir beim Fokus und macht in der Pause ein Nickerchen. Musik kann mit dem Timer starten. Verlässt du die Timer-Seite, bleibt eine kleine Timer-Blase mit deinem Tier sichtbar: Tippe darauf, um zurückzukehren, oder pausiere mit ihrem Knopf.']],
+id:[['Tiga dunia','Beranda menampilkan tiga dunia: PFLEGIORA Lernen untuk belajar keperawatan, PFLEGIORA Design untuk Journal, Planner, dan Scrapbook, serta App untuk akun dan pengaturan. Ketuk salah satu untuk membukanya.'],
+['Cara berpindah halaman','Di HP, pakai bilah di bawah: Beranda, Lernen, Planner, Scrapbook, dan Lainnya. “Lainnya” membuka semua area. Di komputer, menunya ada di kiri. Beranda selalu membawamu kembali.'],
+['Rencanakan harimu','Di Planner, buka Hari ini untuk prioritas, blok waktu, to-do, minum air, dan suasana hati. Pakai ‹ dan › untuk pindah hari, minggu, dan bulan, lalu ketuk + untuk menambah sesuatu dengan cepat. Semua tersimpan otomatis.'],
+['Journal dan Scrapbook','Journal tenang dan sederhana untuk menulis. Di Scrapbook, mulai dari template, lalu tambahkan foto, stiker, washi tape, teks, dan pena. Ketuk item untuk memindahkannya: tanda × merah menghapusnya, tombol kedua menyalinnya. ↶ dan ↷ untuk urungkan dan ulangi. Simpan sebagai gambar kalau sudah selesai.'],
+['Belajar Pflege','PFLEGIORA Lernen berisi pelajaran singkat, kartu hafalan, kuis, penerjemah, mata pelajaranmu sendiri, dan alat keperawatan: tanda vital, kalkulator tetesan infus dan dosis, serta standar DNQP. Tombol video membuka Instagram, TikTok, atau YouTube.'],
+['Timer fokus dan teman belajar','Pilih hewan kecil. Ia jalan-jalan dan bermain saat menunggu, ikut membaca saat fokus, dan tidur saat istirahat. Musik bisa mulai bersama timer. Kalau kamu keluar dari halaman timer, gelembung timer kecil dengan hewanmu tetap tampil: ketuk untuk kembali, atau jeda dengan tombolnya.']],
+es:[['Tres mundos','Inicio muestra tres mundos: PFLEGIORA Lernen para estudiar enfermería, PFLEGIORA Design con Diario, Agenda y Scrapbook, y App para tu cuenta y los ajustes. Toca un mundo para abrirlo.'],
+['Cómo moverte','En el móvil, usa la barra inferior: Inicio, Lernen, Agenda, Scrapbook y Más. «Más» abre todas las áreas. En el ordenador, el menú está a la izquierda. Inicio siempre te lleva de vuelta.'],
+['Planifica tu día','En la Agenda, abre Hoy para prioridades, bloques de tiempo, tareas, agua y estado de ánimo. Usa ‹ y › para cambiar de día, semana y mes, y toca + para añadir algo rápido. Todo se guarda automáticamente.'],
+['Diario y Scrapbook','El Diario es tranquilo y sencillo para escribir. En Scrapbook, empieza con una plantilla y añade fotos, pegatinas, cinta washi, texto y el lápiz. Toca un elemento para moverlo: la × roja lo borra y el segundo botón lo copia. ↶ y ↷ deshacen y rehacen. Al terminar, guárdalo como imagen.'],
+['Aprende Pflege','PFLEGIORA Lernen tiene lecciones breves, tarjetas, un cuestionario, el traductor, tus propias asignaturas y herramientas de enfermería: constantes vitales, calculadoras de goteo y dosis y los estándares DNQP. Los botones de vídeo abren Instagram, TikTok o YouTube.'],
+['Temporizador y mascota de estudio','Elige una mascota. Pasea y juega mientras esperas, lee contigo durante el enfoque y duerme en el descanso. La música puede empezar con el temporizador. Si sales de la página del temporizador, una pequeña burbuja con tu mascota sigue en pantalla: tócala para volver o páusala con su botón.']],
+fr:[['Trois univers','L’accueil présente trois univers : PFLEGIORA Lernen pour les études de soins, PFLEGIORA Design avec Journal, Agenda et Scrapbook, et App pour votre compte et les réglages. Touchez un univers pour l’ouvrir.'],
+['Se repérer','Sur téléphone, utilisez la barre du bas : Accueil, Lernen, Agenda, Scrapbook et Plus. « Plus » ouvre toutes les rubriques. Sur ordinateur, le menu est à gauche. L’accueil vous ramène toujours au départ.'],
+['Planifiez votre journée','Dans l’Agenda, ouvrez Aujourd’hui pour les priorités, les créneaux, les tâches, l’eau et l’humeur. Utilisez ‹ et › pour changer de jour, de semaine et de mois, et touchez + pour ajouter vite un élément. Tout est enregistré automatiquement.'],
+['Journal et Scrapbook','Le Journal est calme et simple pour écrire. Dans Scrapbook, partez d’un modèle puis ajoutez photos, stickers, masking tape, texte et stylo. Touchez un élément pour le déplacer : le × rouge le supprime, le second bouton le copie. ↶ et ↷ annulent et rétablissent. Enregistrez en image à la fin.'],
+['Apprendre les soins','PFLEGIORA Lernen propose de courtes leçons, des cartes mémoire, un quiz, le traducteur, vos propres matières et des outils de soins : constantes vitales, calculs de débit et de dose et les standards DNQP. Les boutons vidéo ouvrent Instagram, TikTok ou YouTube.'],
+['Minuteur et compagnon d’étude','Choisissez un petit animal. Il se promène et joue pendant l’attente, lit avec vous durant la concentration et fait la sieste à la pause. La musique peut démarrer avec le minuteur. Si vous quittez la page du minuteur, une petite bulle avec votre animal reste à l’écran : touchez-la pour revenir ou mettez en pause avec son bouton.']],
+it:[['Tre mondi','La home mostra tre mondi: PFLEGIORA Lernen per lo studio infermieristico, PFLEGIORA Design con Diario, Planner e Scrapbook, e App per account e impostazioni. Tocca un mondo per aprirlo.'],
+['Come muoverti','Sul telefono usa la barra in basso: Home, Lernen, Planner, Scrapbook e Altro. «Altro» apre tutte le aree. Sul computer il menu è a sinistra. Home ti riporta sempre all’inizio.'],
+['Pianifica la giornata','Nel Planner apri Oggi per priorità, blocchi di tempo, cose da fare, acqua e umore. Usa ‹ e › per passare tra giorni, settimane e mesi, e tocca + per aggiungere qualcosa al volo. Tutto si salva da solo.'],
+['Diario e Scrapbook','Il Diario è calmo e semplice per scrivere. Nello Scrapbook parti da un modello, poi aggiungi foto, sticker, washi tape, testo e penna. Tocca un elemento per spostarlo: la × rossa lo elimina, il secondo pulsante lo copia. ↶ e ↷ annullano e ripristinano. Alla fine salvalo come immagine.'],
+['Impara la Pflege','PFLEGIORA Lernen offre brevi lezioni, flashcard, un quiz, il traduttore, materie personali e strumenti infermieristici: parametri vitali, calcolo di gocciolamento e dose e gli standard DNQP. I pulsanti video aprono Instagram, TikTok o YouTube.'],
+['Timer e mascotte di studio','Scegli un piccolo animale. Passeggia e gioca mentre aspetti, legge con te durante la concentrazione e dorme nella pausa. La musica può partire con il timer. Se esci dalla pagina del timer, una piccola bolla con il tuo animale resta sullo schermo: toccala per tornare o metti in pausa con il suo pulsante.']],
+pt:[['Três mundos','O Início mostra três mundos: PFLEGIORA Lernen para estudar enfermagem, PFLEGIORA Design com Diário, Agenda e Scrapbook, e App para a sua conta e definições. Toque num mundo para o abrir.'],
+['Como se orientar','No telemóvel, use a barra em baixo: Início, Lernen, Agenda, Scrapbook e Mais. «Mais» abre todas as áreas. No computador, o menu está à esquerda. O Início leva-o sempre de volta.'],
+['Planeie o seu dia','Na Agenda, abra Hoje para prioridades, blocos de tempo, tarefas, água e humor. Use ‹ e › para mudar de dia, semana e mês, e toque em + para adicionar algo depressa. Tudo é guardado automaticamente.'],
+['Diário e Scrapbook','O Diário é calmo e simples para escrever. No Scrapbook, comece com um modelo e adicione fotos, autocolantes, fita washi, texto e a caneta. Toque num elemento para o mover: o × vermelho apaga-o, o segundo botão copia-o. ↶ e ↷ anulam e refazem. No fim, guarde como imagem.'],
+['Aprender Pflege','O PFLEGIORA Lernen tem lições curtas, cartões, um quiz, o tradutor, disciplinas próprias e ferramentas de enfermagem: sinais vitais, cálculo de gotejamento e de dose e os padrões DNQP. Os botões de vídeo abrem o Instagram, o TikTok ou o YouTube.'],
+['Temporizador e mascote de estudo','Escolha um pequeno animal. Passeia e brinca enquanto espera, lê consigo durante o foco e dorme na pausa. A música pode começar com o temporizador. Se sair da página do temporizador, uma pequena bolha com o seu animal fica no ecrã: toque nela para voltar ou faça pausa com o botão.']],
+tr:[['Üç dünya','Ana sayfada üç dünya var: hemşirelik eğitimi için PFLEGIORA Lernen, Günlük, Planlayıcı ve Scrapbook ile PFLEGIORA Design, hesabın ve ayarların için App. Açmak için bir dünyaya dokun.'],
+['Yolunu bul','Telefonda alttaki çubuğu kullan: Ana sayfa, Lernen, Planlayıcı, Scrapbook ve Daha fazla. “Daha fazla” tüm alanları açar. Bilgisayarda menü soldadır. Ana sayfa seni her zaman başa döndürür.'],
+['Gününü planla','Planlayıcıda öncelikler, zaman blokları, yapılacaklar, su ve ruh hâli için Bugün’ü aç. Günler, haftalar ve aylar arasında ‹ ve › ile geç, hızlıca bir şey eklemek için + simgesine dokun. Her şey otomatik kaydedilir.'],
+['Günlük ve Scrapbook','Günlük, yazmak için sakin ve sadedir. Scrapbook’ta bir şablonla başla, sonra fotoğraf, çıkartma, washi bant, metin ve kalem ekle. Taşımak için bir öğeye dokun: kırmızı × onu siler, ikinci düğme kopyalar. ↶ ve ↷ geri alır ve yineler. Bitince resim olarak kaydet.'],
+['Pflege öğren','PFLEGIORA Lernen’de kısa dersler, kartlar, test, çevirmen, kendi derslerin ve bakım araçları var: yaşam bulguları, damla ve doz hesaplayıcıları ve DNQP standartları. Video düğmeleri Instagram, TikTok veya YouTube’u açar.'],
+['Odak zamanlayıcısı ve çalışma arkadaşı','Küçük bir hayvan seç. Beklerken yürür ve oynar, odaklanırken seninle kitap okur, molada uyur. Müzik zamanlayıcıyla başlayabilir. Zamanlayıcı sayfasından çıkarsan hayvanınla küçük bir zamanlayıcı balonu ekranda kalır: geri dönmek için ona dokun ya da düğmesiyle duraklat.']],
+zh:[['三个世界','主页展示三个世界：用于护理学习的 PFLEGIORA Lernen、包含日记、计划本和剪贴手帐的 PFLEGIORA Design，以及管理账户和设置的 App。点按一个世界即可打开。'],
+['如何导航','在手机上使用底部栏：主页、Lernen、计划本、剪贴手帐和更多。“更多”可打开所有区域。在电脑上，菜单位于左侧。点“主页”随时返回。'],
+['规划你的一天','在计划本中打开“今天”，填写重点、时间块、待办、喝水和心情。用 ‹ 和 › 切换日、周、月，点 + 可快速添加。所有内容自动保存。'],
+['日记与剪贴手帐','日记安静简洁，适合书写。在剪贴手帐中从模板开始，再添加照片、贴纸、和纸胶带、文字和画笔。点按元素即可移动：红色 × 删除，第二个按钮复制。↶ 和 ↷ 用于撤销和重做。完成后保存为图片。'],
+['学习护理','PFLEGIORA Lernen 提供短课程、记忆卡、测验、翻译、自定义科目和护理工具：生命体征、滴速与剂量计算器以及 DNQP 标准。视频按钮会打开 Instagram、TikTok 或 YouTube。'],
+['专注计时器和学习伙伴','选一只小动物。等待时它会散步玩耍，专注时陪你看书，休息时打个盹。音乐可以随计时器开始。离开计时器页面后，带着小动物的计时气泡会留在屏幕上：点它返回，或用按钮暂停。']],
+ja:[['3つのワールド','ホームには3つのワールドがあります。看護の学習用の PFLEGIORA Lernen、ジャーナル・プランナー・スクラップブックの PFLEGIORA Design、アカウントと設定の App です。タップして開きます。'],
+['画面の移動','スマホでは下のバー（ホーム、Lernen、プランナー、スクラップブック、もっと見る）を使います。「もっと見る」からすべてのエリアを開けます。パソコンではメニューは左側です。ホームでいつでも戻れます。'],
+['1日を計画する','プランナーで「今日」を開き、優先事項、タイムブロック、ToDo、水分、気分を記録します。‹ と › で日・週・月を移動し、+ ですばやく追加できます。すべて自動で保存されます。'],
+['ジャーナルとスクラップブック','ジャーナルは落ち着いたシンプルな書く場所です。スクラップブックではテンプレートから始めて、写真、ステッカー、マスキングテープ、テキスト、ペンを追加します。アイテムをタップすると移動でき、赤い × で削除、2つ目のボタンで複製します。↶ と ↷ で元に戻す・やり直し。最後に画像として保存します。'],
+['看護を学ぶ','PFLEGIORA Lernen には短いレッスン、単語カード、クイズ、翻訳、自分の科目、看護ツール（バイタルサイン、点滴・薬用量の計算、DNQP スタンダード）があります。動画ボタンは Instagram、TikTok、YouTube を開きます。'],
+['集中タイマーと勉強のおとも','小さな動物を選びましょう。待っている間は歩いたり遊んだりし、集中中は一緒に本を読み、休憩中はお昼寝します。音楽をタイマーと一緒に始めることもできます。タイマー画面を離れても、動物つきの小さなタイマーバブルが表示されます。タップで戻り、ボタンで一時停止できます。']],
+ko:[['세 개의 월드','홈에는 세 개의 월드가 있어요. 간호 공부를 위한 PFLEGIORA Lernen, 저널·플래너·스크랩북이 있는 PFLEGIORA Design, 계정과 설정을 위한 App이에요. 월드를 탭하면 열려요.'],
+['이동 방법','휴대폰에서는 아래 바를 사용하세요: 홈, Lernen, 플래너, 스크랩북, 더 보기. ‘더 보기’에서 모든 영역을 열 수 있어요. 컴퓨터에서는 메뉴가 왼쪽에 있어요. 홈을 누르면 언제든 처음으로 돌아가요.'],
+['하루 계획하기','플래너에서 ‘오늘’을 열어 우선순위, 시간 블록, 할 일, 물 마시기, 기분을 기록하세요. ‹ 와 › 로 날짜, 주, 월을 이동하고, + 로 빠르게 추가할 수 있어요. 모든 내용은 자동으로 저장돼요.'],
+['저널과 스크랩북','저널은 차분하고 단순하게 글을 쓰는 곳이에요. 스크랩북에서는 템플릿으로 시작해 사진, 스티커, 마스킹 테이프, 텍스트, 펜을 추가하세요. 항목을 탭하면 옮길 수 있고, 빨간 × 는 삭제, 두 번째 버튼은 복제예요. ↶ 와 ↷ 로 실행 취소와 다시 실행을 해요. 다 끝나면 이미지로 저장하세요.'],
+['간호 배우기','PFLEGIORA Lernen에는 짧은 레슨, 단어 카드, 퀴즈, 번역기, 나만의 과목, 간호 도구(활력징후, 수액 속도·용량 계산기, DNQP 표준)가 있어요. 영상 버튼은 Instagram, TikTok 또는 YouTube를 열어요.'],
+['집중 타이머와 공부 친구','작은 동물을 골라 보세요. 기다리는 동안 산책하고 놀다가, 집중할 때는 함께 책을 읽고, 쉬는 시간에는 낮잠을 자요. 음악을 타이머와 함께 시작할 수도 있어요. 타이머 화면을 나가도 동물이 있는 작은 타이머 버블이 화면에 남아요. 탭하면 돌아가고, 버튼으로 일시정지할 수 있어요.']]};
+for(const k in G26){const old=L[k].gSteps||L.en.gSteps;L[k].gIntro=G26[k][0];L[k].gSteps=[...G26[k].slice(1),old[4],old[6],old[7],old[8]]}
+NLAB.dashboard='ovT';
+{const OV={en:'Planner overview',de:'Planer-Übersicht',id:'Ringkasan planner',es:'Resumen de la agenda',fr:'Vue d’ensemble de l’agenda',it:'Panoramica del planner',pt:'Resumo da agenda',tr:'Planlayıcı özeti',zh:'计划本总览',ja:'プランナーの概要',ko:'플래너 개요'};for(const k in OV)L[k].ovT=OV[k]}
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{
 const o=e.target.closest('[data-open]');if(o){cur=o.dataset.open;}
