@@ -2629,7 +2629,7 @@ if(x.id==='crText'||x.id==='crFs'||x.id==='crOp'){render();return}
 if(x.id==='crPhoto'&&x.files&&x.files.length){const pg=page();for(const f of x.files){try{const r=await fileToPhoto(f),id=uid();await phStore(id,r.url);const w=pg.w*.55,h=w*r.h/r.w;addEl({type:'photo',ph:id,fr:'polaroid',w,h:h*1.12,r:(Math.random()*8-4)|0})}catch(e){showToast(t('photoErr'))}}x.value='';return}});
 
 /* ----- v2.0: shift details, class timetable, app updates ----- */
-const APPV='2.7.0';
+const APPV='2.7.1';
 const SHDEF={M:['06:00','14:30'],A:['13:30','22:00'],N:['21:00','07:30']};
 const shTimes=k=>(S.shT&&S.shT[k])||SHDEF[k]||['',''];
 const hrsOf=(a,b,br)=>{if(!a||!b)return null;const[ah,am]=a.split(':').map(Number),[bh,bm]=b.split(':').map(Number);let m=(bh*60+bm)-(ah*60+am);if(m<=0)m+=1440;m-=(+br||0);return Math.max(0,Math.round(m/6)/10)};
@@ -3252,6 +3252,19 @@ NLAB.dashboard='ovT';
 {const OV={en:'Planner overview',de:'Planer-Übersicht',id:'Ringkasan planner',es:'Resumen de la agenda',fr:'Vue d’ensemble de l’agenda',it:'Panoramica del planner',pt:'Resumo da agenda',tr:'Planlayıcı özeti',zh:'计划本总览',ja:'プランナーの概要',ko:'플래너 개요'};for(const k in OV)L[k].ovT=OV[k]}
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-crstart],[data-crnew]');if(!b||innerWidth>900)return;setTimeout(()=>{if(CRS.panel){CRS.panel=null;render()}},0)});
 document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('.crtray button');if(!b||b.id==='crTrayX'||innerWidth>900||CRS.panel==='pen'||CRS.panel==='bg')return;setTimeout(()=>{if(CRS.panel){CRS.panel=null;render()}},0)});
+/* v2.7.1: YouTube = complete lessons + Ora animations of case examples */
+{const YT={en:['Complete lessons: whole topics explained in full.','Ora explains case examples (Fallbeispiele) as animations.','Videos: Mikro-Lektion and Skill Lab on Instagram and TikTok, complete lessons and Ora’s animated case examples on YouTube'],
+de:['Komplette Lektionen: ganze Themen ausführlich erklärt.','Ora erklärt Fallbeispiele als Animation.','Videos: Mikro-Lektion und Skill Lab auf Instagram und TikTok, komplette Lektionen und Oras animierte Fallbeispiele auf YouTube'],
+id:['Pelajaran lengkap: satu topik dijelaskan secara utuh.','Ora membahas contoh kasus (Fallbeispiel) dalam bentuk animasi.','Video: Mikro-Lektion dan Skill Lab di Instagram dan TikTok, pelajaran lengkap dan animasi Ora tentang Fallbeispiel di YouTube'],
+es:['Lecciones completas: temas enteros explicados a fondo.','Ora explica casos prácticos (Fallbeispiele) en animación.','Vídeos: Mikro-Lektion y Skill Lab en Instagram y TikTok, lecciones completas y casos prácticos animados de Ora en YouTube'],
+fr:['Leçons complètes : des sujets entiers expliqués en détail.','Ora explique des cas cliniques (Fallbeispiele) en animation.','Vidéos : Mikro-Lektion et Skill Lab sur Instagram et TikTok, leçons complètes et cas cliniques animés par Ora sur YouTube'],
+it:['Lezioni complete: interi argomenti spiegati a fondo.','Ora spiega casi clinici (Fallbeispiele) in animazione.','Video: Mikro-Lektion e Skill Lab su Instagram e TikTok, lezioni complete e casi clinici animati di Ora su YouTube'],
+pt:['Lições completas: temas inteiros explicados a fundo.','A Ora explica casos práticos (Fallbeispiele) em animação.','Vídeos: Mikro-Lektion e Skill Lab no Instagram e no TikTok, lições completas e casos práticos animados da Ora no YouTube'],
+tr:['Tam dersler: konuların tamamı ayrıntılı anlatılır.','Ora vaka örneklerini (Fallbeispiele) animasyonla anlatır.','Videolar: Instagram ve TikTok’ta Mikro-Lektion ve Skill Lab, YouTube’da tam dersler ve Ora’nın animasyonlu vaka örnekleri'],
+zh:['完整课程：完整讲解一个主题。','Ora 用动画讲解护理案例（Fallbeispiel）。','视频：Instagram 和 TikTok 上的 Mikro-Lektion 与 Skill Lab，YouTube 上的完整课程和 Ora 动画案例'],
+ja:['完全版レッスン：ひとつのテーマをしっかり解説。','Ora が事例（Fallbeispiel）をアニメで解説。','動画：Instagram と TikTok で Mikro-Lektion と Skill Lab、YouTube で完全版レッスンと Ora のアニメ事例'],
+ko:['전체 강의: 한 주제를 처음부터 끝까지 설명해요.','Ora가 간호 사례(Fallbeispiel)를 애니메이션으로 설명해요.','영상: Instagram과 TikTok의 Mikro-Lektion과 Skill Lab, YouTube의 전체 강의와 Ora 애니메이션 사례']};
+for(const k in YT){const v=YT[k],o=VIDL[k];L[k].vidFmt=[L[k].vidFmt[0],L[k].vidFmt[1],['Komplette Lektion',v[0]],['Ora: Fallbeispiel',v[1]]];if(Array.isArray(L[k].f_learning))L[k].f_learning=L[k].f_learning.map(x=>x===o[7]?v[2]:x)}}
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{
 const o=e.target.closest('[data-open]');if(o){cur=o.dataset.open;}
