@@ -493,6 +493,11 @@ a.card:hover,.eco-link:hover,.storebn:hover{box-shadow:0 10px 26px rgba(47,45,42
 @keyframes ftin{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){#ftimer{animation:none}}
 @media print{#ftimer{display:none!important}}
+/* v2.6 scrapbook toolbar on top */
+.crdock{position:sticky;top:10px;z-index:20;margin:0 auto 12px}
+@media (max-width:900px){.crdock{top:calc(64px + env(safe-area-inset-top));width:auto;margin:0 -6px 10px}
+.crtray{position:fixed;left:10px;right:10px;bottom:calc(84px + env(safe-area-inset-bottom));max-height:36vh;z-index:30;background:rgba(255,255,255,.9)}
+.crtray.tray-pen{max-height:30vh}}
 /* v2.3 */
 .mtop{background:var(--bg)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:0 1px 0 var(--rule)}
 .bottom a span,.bottom button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
@@ -2624,7 +2629,7 @@ if(x.id==='crText'||x.id==='crFs'||x.id==='crOp'){render();return}
 if(x.id==='crPhoto'&&x.files&&x.files.length){const pg=page();for(const f of x.files){try{const r=await fileToPhoto(f),id=uid();await phStore(id,r.url);const w=pg.w*.55,h=w*r.h/r.w;addEl({type:'photo',ph:id,fr:'polaroid',w,h:h*1.12,r:(Math.random()*8-4)|0})}catch(e){showToast(t('photoErr'))}}x.value='';return}});
 
 /* ----- v2.0: shift details, class timetable, app updates ----- */
-const APPV='2.6.0';
+const APPV='2.7.0';
 const SHDEF={M:['06:00','14:30'],A:['13:30','22:00'],N:['21:00','07:30']};
 const shTimes=k=>(S.shT&&S.shT[k])||SHDEF[k]||['',''];
 const hrsOf=(a,b,br)=>{if(!a||!b)return null;const[ah,am]=a.split(':').map(Number),[bh,bm]=b.split(':').map(Number);let m=(bh*60+bm)-(ah*60+am);if(m<=0)m+=1440;m-=(+br||0);return Math.max(0,Math.round(m/6)/10)};
@@ -2785,8 +2790,8 @@ if(k==='photo')return `<label class="dkb">${inner}<input type="file" id="crPhoto
 const trayTitle=k=>({pen:t('penT'),sticker:t('addSticker'),tape:t('addTape'),shape:t('addShape'),bg:t('bgT')})[k]||'';
 V.canvas=()=>{const id=location.hash.split('/')[1];if(id&&CRS.pid!==id){CRS.pid=id;CRS.pg=0;CRS.sel=null;CRS.undo=[];CRS.redo=[]}const p=proj();if(!p)return V.creative();const pg=page(),e=selEl(),sty=curStyle();
 return `<div class="crtop"><a class="pill" href="#creative">‹ ${t('crTitle')}</a><b class="crtitle">${esc(p.name)}</b><span class="label">${t('pageN',CRS.pg+1,p.pages.length)}</span><span class="sp"></span>${CRS.clip?`<button class="crmini" data-ctx="paste">${t('ctxPaste')}</button>`:''}<button class="crmini crur" id="crUndo" ${CRS.undo.length?'':'disabled'} aria-label="${t('undo')}"><b aria-hidden="true">↶</b><span>${t('undo')}</span></button><button class="crmini crur" id="crRedo" ${CRS.redo.length?'':'disabled'} aria-label="${t('redo')}"><b aria-hidden="true">↷</b><span>${t('redo')}</span></button><button class="btn" id="crExport">${t('exportPng')}</button></div>
-<div class="crstage ${CRS.panel?'haspanel':''} ${CRS.panel==='pen'?'pen':''}"><div id="crwrap" class="crwrap book" style="--ar:${pg.w/pg.h}">${pageSVG(pg)}</div>${CRS.panel?`<aside class="crtray"><div class="crtrayh"><b>${trayTitle(CRS.panel)}</b><button id="crTrayX" aria-label="${t('close')}">×</button></div>${crPanel(CRS.panel,sty,pg)}</aside>`:''}</div>
 <div class="crdock" role="toolbar" aria-label="${t('crTitle')}">${DOCK.map(dockBtn).join('')}</div>
+<div class="crstage ${CRS.panel?'haspanel':''} ${CRS.panel==='pen'?'pen':''}"><div id="crwrap" class="crwrap book" style="--ar:${pg.w/pg.h}">${pageSVG(pg)}</div>${CRS.panel?`<aside class="crtray tray-${CRS.panel}"><div class="crtrayh"><b>${trayTitle(CRS.panel)}</b><button id="crTrayX" aria-label="${t('close')}">×</button></div>${crPanel(CRS.panel,sty,pg)}</aside>`:''}</div>
 <div class="crpages"><button id="crPrev" ${CRS.pg>0?'':'disabled'} aria-label="${t('prev')}">‹</button><button id="crNext" ${CRS.pg<p.pages.length-1?'':'disabled'} aria-label="${t('next')}">›</button><button id="crAddPage">${t('addPage')}</button><button id="crDupPage">${t('dupPage')}</button>${p.pages.length>1?`<button id="crDelPage">${CRS.armDel==='pg'?t('delSure'):t('delPage')}</button>`:''}<button id="crTpl">${t('saveTpl')}</button></div>
 ${e?crInspector(e,sty):`<p class="label" style="margin-top:12px">${t('tapHint2')}</p>`}
 ${crData().templates.length?`<div class="card" style="margin-top:16px"><h3>${t('tplT')}</h3><div class="pills" style="margin-top:8px">${crData().templates.map((tp,i)=>`<button data-tpl="${i}">${esc(tp.name)}</button>`).join('')}</div></div>`:''}`};
@@ -3245,6 +3250,8 @@ ko:[['세 개의 월드','홈에는 세 개의 월드가 있어요. 간호 공�
 for(const k in G26){const old=L[k].gSteps||L.en.gSteps;L[k].gIntro=G26[k][0];L[k].gSteps=[...G26[k].slice(1),old[4],old[6],old[7],old[8]]}
 NLAB.dashboard='ovT';
 {const OV={en:'Planner overview',de:'Planer-Übersicht',id:'Ringkasan planner',es:'Resumen de la agenda',fr:'Vue d’ensemble de l’agenda',it:'Panoramica del planner',pt:'Resumo da agenda',tr:'Planlayıcı özeti',zh:'计划本总览',ja:'プランナーの概要',ko:'플래너 개요'};for(const k in OV)L[k].ovT=OV[k]}
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('[data-crstart],[data-crnew]');if(!b||innerWidth>900)return;setTimeout(()=>{if(CRS.panel){CRS.panel=null;render()}},0)});
+document.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('.crtray button');if(!b||b.id==='crTrayX'||innerWidth>900||CRS.panel==='pen'||CRS.panel==='bg')return;setTimeout(()=>{if(CRS.panel){CRS.panel=null;render()}},0)});
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{
 const o=e.target.closest('[data-open]');if(o){cur=o.dataset.open;}
