@@ -293,6 +293,23 @@ body[data-area="creative"]{--acc:#E4685E;--onacc:#fff;--tint:color-mix(in srgb,#
  .shf{grid-template-columns:1fr 1fr}
  #upbar{bottom:calc(76px + env(safe-area-inset-bottom))}
 }
+.pills button.btn{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:500}
+.pills button.btn:hover{opacity:.9}
+.crhero{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-radius:20px;padding:24px;margin-bottom:16px;background:linear-gradient(120deg,#FFE3DF,#FFF3CC 35%,#EAE3FD 65%,#DDF0FA);color:#2F2D2A}
+.crhero h2{margin:0 0 4px}.crhero p{color:#4a4540;max-width:520px}
+.crdots{display:flex;gap:8px}.crdots i{width:28px;height:28px;border-radius:50%;display:block;box-shadow:0 0 0 3px #fff}
+.crstarts{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(46%,150px),1fr));margin-top:12px}
+.crstart{display:grid;gap:8px;border:1px solid var(--rule);background:var(--paper);border-radius:14px;padding:8px;text-align:left;color:var(--ink)}
+.crstart:hover{border-color:var(--acc)}
+.crsthumb{display:block;aspect-ratio:3/4;border-radius:10px;overflow:hidden;background:#fff}
+.crtools button.tb-text,.crtools .tb-photo{background:#DDF0FA;border-color:#B9DDF0}
+.crtools button.tb-fun{background:linear-gradient(90deg,#FFD9D5,#FFF0BF,#E6DEFC);border-color:#F1D6C6}
+.crtools [data-crpanel="sticker"]{background:#FFE3DF;border-color:#F8C9C3}
+.crtools [data-crpanel="tape"]{background:#FFF3CC;border-color:#F2DF9E}
+.crtools [data-crpanel="shape"]{background:#EAE3FD;border-color:#D4C8F7}
+.crtools [data-crpanel="bg"]{background:#E1F4EA;border-color:#BFE3CF}
+.crtools button.on{background:var(--acc)!important;color:var(--onacc);border-color:var(--acc)!important}
+.crwrap{aspect-ratio:auto!important}
 </style>
 </head>
 <body>
@@ -676,7 +693,7 @@ f_planner:['Daily plan with priorities, time blocks, water and mood','Shift cale
 e_creative:'A scrapbook studio for memories, mood boards and beautiful pages. Every sticker and pattern is drawn for PFLEGIORA.',
 f_creative:['Portrait, square, story, A4 and landscape pages','Your own photos with frames such as polaroid, rounded and stamp','Stickers, washi tape, shapes and handwriting fonts','Your own styles: five colours and a font, saved for later','Folders, templates, undo and redo','Export as PNG to share or print'],
 e_learning:'Short, clear practice for nursing language, connected to PFLEGIORA Learning.',
-f_learning:['Word of the day','Flashcards and a quick quiz','Glossary of 64 nursing terms in German, English and Indonesian','Translator shortcuts to DeepL and Google','PFLEGIORA on Instagram, TikTok and YouTube'],
+f_learning:['Word of the day','Flashcards and a quick quiz','Glossary of 280+ nursing terms in German, English and Indonesian','Translator shortcuts to DeepL and Google','PFLEGIORA on Instagram, TikTok and YouTube'],
 e_design:'The story behind the brand and its product lines.',
 f_design:['Vision and mission','The Life System planner collection','Creative and Learning collections'],
 e_app:'Your data stays private on your device and is encrypted.',
@@ -736,7 +753,7 @@ f_planner:['Tagesplan mit Prioritäten, Zeitblöcken, Wasser und Stimmung','Dien
 e_creative:'Ein Scrapbook-Studio für Erinnerungen, Moodboards und schöne Seiten. Alle Sticker und Muster sind eigens für PFLEGIORA gezeichnet.',
 f_creative:['Hochformat, Quadrat, Story, A4 und Querformat','Eigene Fotos mit Rahmen wie Polaroid, abgerundet und Briefmarke','Sticker, Washi-Tape, Formen und Handschriften','Eigene Stile: fünf Farben und eine Schrift, gespeichert für später','Ordner, Vorlagen, Schritte rückgängig machen und wiederholen','Export als PNG zum Teilen oder Drucken'],
 e_learning:'Kurzes, klares Training für die Pflegesprache, verbunden mit PFLEGIORA Learning.',
-f_learning:['Wort des Tages','Lernkarten und ein schnelles Quiz','Glossar mit 64 Pflegebegriffen auf Deutsch, Englisch und Indonesisch','Übersetzen mit DeepL und Google','PFLEGIORA auf Instagram, TikTok und YouTube'],
+f_learning:['Wort des Tages','Lernkarten und ein schnelles Quiz','Glossar mit über 280 Pflegebegriffen auf Deutsch, Englisch und Indonesisch','Übersetzen mit DeepL und Google','PFLEGIORA auf Instagram, TikTok und YouTube'],
 e_design:'Die Geschichte hinter der Marke und ihren Produktlinien.',
 f_design:['Vision und Mission','Die Planer-Kollektion The Life System','Die Kollektionen Creative und Learning'],
 e_app:'Deine Daten bleiben privat auf deinem Gerät und sind verschlüsselt.',
@@ -796,7 +813,7 @@ f_planner:['Rencana harian dengan prioritas, blok waktu, minum air, dan suasana 
 e_creative:'Studio scrapbook untuk kenangan, mood board, dan halaman cantik. Semua stiker dan pola digambar khusus untuk PFLEGIORA.',
 f_creative:['Halaman potret, persegi, story, A4, dan lanskap','Foto milikmu dengan bingkai seperti polaroid, sudut bulat, dan prangko','Stiker, washi tape, bentuk, dan huruf tulisan tangan','Gaya milikmu sendiri: lima warna dan satu huruf, tersimpan untuk nanti','Folder, template, urungkan dan ulangi','Ekspor sebagai PNG untuk dibagikan atau dicetak'],
 e_learning:'Latihan singkat dan jelas untuk bahasa keperawatan, terhubung dengan PFLEGIORA Learning.',
-f_learning:['Kata hari ini','Kartu belajar dan kuis singkat','Glosarium 64 istilah keperawatan dalam bahasa Jerman, Inggris, dan Indonesia','Penerjemah lewat DeepL dan Google','PFLEGIORA di Instagram, TikTok, dan YouTube'],
+f_learning:['Kata hari ini','Kartu belajar dan kuis singkat','Glosarium 280+ istilah keperawatan dalam bahasa Jerman, Inggris, dan Indonesia','Penerjemah lewat DeepL dan Google','PFLEGIORA di Instagram, TikTok, dan YouTube'],
 e_design:'Cerita di balik merek dan lini produknya.',
 f_design:['Visi dan misi','Koleksi planner The Life System','Koleksi Creative dan Learning'],
 e_app:'Datamu tetap pribadi di perangkatmu dan terenkripsi.',
@@ -856,7 +873,7 @@ f_planner:['Plan diario con prioridades, bloques de tiempo, agua y estado de án
 e_creative:'Un estudio de scrapbook para recuerdos, tableros de inspiración y páginas bonitas. Cada pegatina y patrón está dibujado para PFLEGIORA.',
 f_creative:['Páginas vertical, cuadrada, story, A4 y horizontal','Tus fotos con marcos como polaroid, redondeado y sello','Pegatinas, cinta washi, formas y letras manuscritas','Tus propios estilos: cinco colores y una fuente, guardados para después','Carpetas, plantillas, deshacer y rehacer','Exportar como PNG para compartir o imprimir'],
 e_learning:'Práctica breve y clara del lenguaje de enfermería, conectada con PFLEGIORA Learning.',
-f_learning:['Palabra del día','Tarjetas de estudio y un quiz rápido','Glosario de 64 términos de enfermería en alemán, inglés e indonesio','Accesos al traductor de DeepL y Google','PFLEGIORA en Instagram, TikTok y YouTube'],
+f_learning:['Palabra del día','Tarjetas de estudio y un quiz rápido','Glosario de más de 280 términos de enfermería en alemán, inglés e indonesio','Accesos al traductor de DeepL y Google','PFLEGIORA en Instagram, TikTok y YouTube'],
 e_design:'La historia detrás de la marca y sus líneas de producto.',
 f_design:['Visión y misión','La colección de agendas The Life System','Las colecciones Creative y Learning'],
 e_app:'Tus datos siguen siendo privados en tu dispositivo y están cifrados.',
@@ -916,7 +933,7 @@ f_planner:['Plan du jour avec priorités, créneaux, eau et humeur','Planning de
 e_creative:'Un studio de scrapbooking pour les souvenirs, les moodboards et les belles pages. Chaque sticker et motif est dessiné pour PFLEGIORA.',
 f_creative:['Pages portrait, carré, story, A4 et paysage','Tes photos avec cadres polaroid, arrondi ou timbre','Stickers, masking tape, formes et écritures manuscrites','Tes propres styles : cinq couleurs et une police, enregistrés pour plus tard','Dossiers, modèles, annuler et rétablir','Export en PNG pour partager ou imprimer'],
 e_learning:'Un entraînement court et clair au langage des soins, relié à PFLEGIORA Learning.',
-f_learning:['Mot du jour','Fiches et quiz rapide','Glossaire de 64 termes de soins en allemand, anglais et indonésien','Raccourcis vers les traducteurs DeepL et Google','PFLEGIORA sur Instagram, TikTok et YouTube'],
+f_learning:['Mot du jour','Fiches et quiz rapide','Glossaire de plus de 280 termes de soins en allemand, anglais et indonésien','Raccourcis vers les traducteurs DeepL et Google','PFLEGIORA sur Instagram, TikTok et YouTube'],
 e_design:'L’histoire de la marque et de ses gammes.',
 f_design:['Vision et mission','La collection d’agendas The Life System','Les collections Creative et Learning'],
 e_app:'Tes données restent privées sur ton appareil et sont chiffrées.',
@@ -976,7 +993,7 @@ f_planner:['Piano del giorno con priorità, blocchi di tempo, acqua e umore','Ca
 e_creative:'Uno studio di scrapbooking per ricordi, moodboard e pagine belle. Ogni sticker e motivo è disegnato per PFLEGIORA.',
 f_creative:['Pagine verticali, quadrate, story, A4 e orizzontali','Le tue foto con cornici polaroid, arrotondate e francobollo','Sticker, washi tape, forme e caratteri scritti a mano','I tuoi stili: cinque colori e un carattere, salvati per dopo','Cartelle, modelli, annulla e ripeti','Esporta in PNG per condividere o stampare'],
 e_learning:'Esercizi brevi e chiari sul linguaggio infermieristico, collegati a PFLEGIORA Learning.',
-f_learning:['Parola del giorno','Flashcard e un quiz veloce','Glossario di 64 termini infermieristici in tedesco, inglese e indonesiano','Scorciatoie per i traduttori DeepL e Google','PFLEGIORA su Instagram, TikTok e YouTube'],
+f_learning:['Parola del giorno','Flashcard e un quiz veloce','Glossario di oltre 280 termini infermieristici in tedesco, inglese e indonesiano','Scorciatoie per i traduttori DeepL e Google','PFLEGIORA su Instagram, TikTok e YouTube'],
 e_design:'La storia del marchio e delle sue linee di prodotto.',
 f_design:['Visione e missione','La collezione di agende The Life System','Le collezioni Creative e Learning'],
 e_app:'I tuoi dati restano privati sul tuo dispositivo e sono cifrati.',
@@ -1036,7 +1053,7 @@ f_planner:['Plano diário com prioridades, blocos de tempo, água e humor','Cale
 e_creative:'Um estúdio de scrapbook para memórias, painéis de inspiração e páginas bonitas. Cada autocolante e padrão é desenhado para a PFLEGIORA.',
 f_creative:['Páginas vertical, quadrada, story, A4 e horizontal','As suas fotos com molduras polaroid, arredondada e selo','Autocolantes, fita washi, formas e letras manuscritas','Os seus próprios estilos: cinco cores e uma fonte, guardados para depois','Pastas, modelos, anular e refazer','Exportar como PNG para partilhar ou imprimir'],
 e_learning:'Prática curta e clara da linguagem de enfermagem, ligada à PFLEGIORA Learning.',
-f_learning:['Palavra do dia','Cartões de estudo e um quiz rápido','Glossário de 64 termos de enfermagem em alemão, inglês e indonésio','Atalhos para os tradutores DeepL e Google','PFLEGIORA no Instagram, TikTok e YouTube'],
+f_learning:['Palavra do dia','Cartões de estudo e um quiz rápido','Glossário com mais de 280 termos de enfermagem em alemão, inglês e indonésio','Atalhos para os tradutores DeepL e Google','PFLEGIORA no Instagram, TikTok e YouTube'],
 e_design:'A história por trás da marca e das suas linhas de produto.',
 f_design:['Visão e missão','A coleção de agendas The Life System','As coleções Creative e Learning'],
 e_app:'Os seus dados ficam privados no seu dispositivo e são encriptados.',
@@ -1096,7 +1113,7 @@ f_planner:['Öncelikler, zaman blokları, su ve ruh hâli ile günlük plan','Ba
 e_creative:'Anılar, ilham panoları ve güzel sayfalar için bir karalama defteri stüdyosu. Tüm çıkartmalar ve desenler PFLEGIORA için çizildi.',
 f_creative:['Dikey, kare, story, A4 ve yatay sayfalar','Polaroid, yuvarlak ve pul gibi çerçevelerle kendi fotoğrafların','Çıkartmalar, washi bant, şekiller ve el yazısı fontlar','Kendi stillerin: beş renk ve bir font, sonrası için kaydedilir','Klasörler, şablonlar, geri al ve yinele','Paylaşmak ya da yazdırmak için PNG olarak dışa aktar'],
 e_learning:'Hemşirelik dili için kısa ve net alıştırmalar, PFLEGIORA Learning ile bağlantılı.',
-f_learning:['Günün kelimesi','Bilgi kartları ve hızlı test','Almanca, İngilizce ve Endonezce 64 hemşirelik terimi sözlüğü','DeepL ve Google çeviri kısayolları','Instagram, TikTok ve YouTube’da PFLEGIORA'],
+f_learning:['Günün kelimesi','Bilgi kartları ve hızlı test','Almanca, İngilizce ve Endonezce 280’den fazla hemşirelik terimi sözlüğü','DeepL ve Google çeviri kısayolları','Instagram, TikTok ve YouTube’da PFLEGIORA'],
 e_design:'Markanın ve ürün serilerinin arkasındaki hikâye.',
 f_design:['Vizyon ve misyon','The Life System planlayıcı koleksiyonu','Creative ve Learning koleksiyonları'],
 e_app:'Verilerin cihazında gizli kalır ve şifrelenir.',
@@ -1156,7 +1173,7 @@ f_planner:['每日计划：重点事项、时间块、饮水和心情','排班�
 e_creative:'一个手账工作室，用来记录回忆、制作灵感板和漂亮的页面。所有贴纸和图案都由 PFLEGIORA 原创绘制。',
 f_creative:['竖版、方形、快拍、A4 和横版页面','为你的照片加上拍立得、圆角、邮票等相框','贴纸、和纸胶带、形状和手写字体','自定义风格：五种颜色加一种字体，保存后随时使用','文件夹、模板、撤销和重做','导出为 PNG，方便分享或打印'],
 e_learning:'简短清晰的护理语言练习，与 PFLEGIORA Learning 相连。',
-f_learning:['每日一词','记忆卡和快速小测验','包含 64 个护理术语的德语、英语、印尼语词汇表','DeepL 和 Google 翻译快捷入口','Instagram、TikTok 和 YouTube 上的 PFLEGIORA'],
+f_learning:['每日一词','记忆卡和快速小测验','包含 280 多个护理术语的德语、英语、印尼语词汇表','DeepL 和 Google 翻译快捷入口','Instagram、TikTok 和 YouTube 上的 PFLEGIORA'],
 e_design:'品牌及其产品线背后的故事。',
 f_design:['愿景与使命','The Life System 手账系列','Creative 与 Learning 系列'],
 e_app:'你的数据只保存在你的设备上，并经过加密。',
@@ -1216,7 +1233,7 @@ f_planner:['優先事項、タイムブロック、水分、気分を記録で�
 e_creative:'思い出やムードボード、すてきなページを作るスクラップブック工房。ステッカーと柄はすべて PFLEGIORA のオリジナルです。',
 f_creative:['縦、正方形、ストーリー、A4、横のページ','ポラロイド、角丸、切手などのフレームで自分の写真を','ステッカー、マスキングテープ、図形、手書きフォント','5色とフォント1つで作る自分だけのスタイルを保存','フォルダー、テンプレート、元に戻す・やり直す','PNG で書き出して共有や印刷'],
 e_learning:'看護のことばを短く、わかりやすく練習。PFLEGIORA Learning とつながっています。',
-f_learning:['今日の単語','単語カードとクイックテスト','ドイツ語・英語・インドネシア語の看護用語集（64語）','DeepL と Google 翻訳へのショートカット','Instagram、TikTok、YouTube の PFLEGIORA'],
+f_learning:['今日の単語','単語カードとクイックテスト','ドイツ語・英語・インドネシア語の看護用語集（280語以上）','DeepL と Google 翻訳へのショートカット','Instagram、TikTok、YouTube の PFLEGIORA'],
 e_design:'ブランドと製品ラインの背景にあるストーリー。',
 f_design:['ビジョンとミッション','プランナーコレクション The Life System','Creative と Learning のコレクション'],
 e_app:'データは端末内だけに保存され、暗号化されています。',
@@ -1276,7 +1293,7 @@ f_planner:['우선순위, 시간 블록, 물 섭취, 기분을 담은 하루 계
 e_creative:'추억, 무드보드, 예쁜 페이지를 만드는 스크랩북 스튜디오. 모든 스티커와 패턴은 PFLEGIORA가 직접 그렸습니다.',
 f_creative:['세로, 정사각형, 스토리, A4, 가로 페이지','폴라로이드, 둥근 모서리, 우표 등 프레임을 씌운 내 사진','스티커, 마스킹 테이프, 도형, 손글씨 글꼴','다섯 가지 색과 글꼴 하나로 나만의 스타일 저장','폴더, 템플릿, 실행 취소와 다시 실행','공유하거나 인쇄할 수 있도록 PNG로 내보내기'],
 e_learning:'간호 언어를 짧고 명확하게 연습해요. PFLEGIORA Learning과 연결되어 있습니다.',
-f_learning:['오늘의 단어','단어 카드와 빠른 퀴즈','독일어·영어·인도네시아어 간호 용어집 64개','DeepL과 Google 번역 바로가기','Instagram, TikTok, YouTube의 PFLEGIORA'],
+f_learning:['오늘의 단어','단어 카드와 빠른 퀴즈','독일어·영어·인도네시아어 간호 용어집 280개 이상','DeepL과 Google 번역 바로가기','Instagram, TikTok, YouTube의 PFLEGIORA'],
 e_design:'브랜드와 제품 라인에 담긴 이야기.',
 f_design:['비전과 미션','플래너 컬렉션 The Life System','Creative와 Learning 컬렉션'],
 e_app:'데이터는 기기에만 저장되며 암호화됩니다.',
@@ -1317,7 +1334,7 @@ snd2:{bowl:'싱잉볼',marimba:'마림바',harp:'하프',kalimba:'칼림바',gon
 studyT:'공부 집중',studySub:'공부하는 내용에 맞는 리듬을 고르세요.',fmodes:{pomo:'뽀모도로',deep:'깊은 공부',exam:'시험 대비',review:'빠른 복습'},fsubj:'지금 무엇을 공부하나요?',fsubjPh:'예: 해부학, 독일어 B2',studyToday:'오늘 공부한 시간',
 musT:'집중 음악',musSub:'앱에서 실시간으로 만드는 오리지널 사운드. 광고 없이 오프라인에서도 재생돼요.',tracks:{piano:'잔잔한 건반',pads:'따뜻한 패드',rain:'빗소리',waves:'파도 소리',forest:'숲',brown:'브라운 노이즈'},musPlay:'재생',musStop:'정지',musVol:'음악 볼륨',musAuto:'타이머와 함께 음악 시작'
 };
-for(const k in W2)Object.assign(L[k],W2[k]);L.en.fiveW='One brand, five worlds';L.de.fiveW='Eine Marke, fünf Welten';L.id.fiveW='Satu merek, lima dunia';L.es.fiveW='Una marca, cinco mundos';L.fr.fiveW='Une marque, cinq univers';L.it.fiveW='Un marchio, cinque mondi';L.pt.fiveW='Uma marca, cinco mundos';L.tr.fiveW='Bir marka, beş dünya';L.zh.fiveW='一个品牌，五个世界';L.ja.fiveW='ひとつのブランド、5つの世界';L.ko.fiveW='하나의 브랜드, 다섯 개의 세계';
+for(const k in W2)Object.assign(L[k],W2[k]);Object.assign(L.en,{funText:'Fun letters',funSample:'Hello 2027',rbT:'Colourful letters',olT:'Outline',startT:'Start with a template',starters:{colour:'Colour pop',memory:'Memories',study:'Study page',shift:'Shift diary'},crHeroT:'Make it yours',crHeroX:'Photos, stickers, washi tape, colourful letters and your own styles.',memT:'Our moments',memNote:'write something sweet here',studyPg:'Today I learn',studyLines:'1. \n2. \n3. ',shiftPg:'My shift week',shiftLines:'Best moment of the week:'});Object.assign(L.de,{funText:'Bunte Buchstaben',funSample:'Hallo 2027',rbT:'Bunte Buchstaben',olT:'Umriss',startT:'Mit einer Vorlage starten',starters:{colour:'Farbenfroh',memory:'Erinnerungen',study:'Lernseite',shift:'Dienst-Tagebuch'},crHeroT:'Make it yours',crHeroX:'Fotos, Sticker, Washi-Tape, bunte Buchstaben und deine eigenen Stile.',memT:'Unsere Momente',memNote:'schreib hier etwas Schönes',studyPg:'Heute lerne ich',studyLines:'1. \n2. \n3. ',shiftPg:'Meine Dienstwoche',shiftLines:'Schönster Moment der Woche:'});Object.assign(L.id,{funText:'Huruf ceria',funSample:'Halo 2027',rbT:'Huruf warna-warni',olT:'Garis tepi',startT:'Mulai dengan template',starters:{colour:'Penuh warna',memory:'Kenangan',study:'Halaman belajar',shift:'Catatan dinas'},crHeroT:'Make it yours',crHeroX:'Foto, stiker, washi tape, huruf warna-warni, dan gaya milikmu sendiri.',memT:'Momen kita',memNote:'tulis sesuatu yang manis di sini',studyPg:'Hari ini aku belajar',studyLines:'1. \n2. \n3. ',shiftPg:'Minggu dinasku',shiftLines:'Momen terbaik minggu ini:'});Object.assign(L.es,{funText:'Letras divertidas',funSample:'Hola 2027',rbT:'Letras de colores',olT:'Contorno',startT:'Empieza con una plantilla',starters:{colour:'Explosión de color',memory:'Recuerdos',study:'Página de estudio',shift:'Diario de turnos'},crHeroT:'Make it yours',crHeroX:'Fotos, pegatinas, cinta washi, letras de colores y tus propios estilos.',memT:'Nuestros momentos',memNote:'escribe aquí algo bonito',studyPg:'Hoy aprendo',studyLines:'1. \n2. \n3. ',shiftPg:'Mi semana de turnos',shiftLines:'El mejor momento de la semana:'});Object.assign(L.fr,{funText:'Lettres fun',funSample:'Bonjour 2027',rbT:'Lettres colorées',olT:'Contour',startT:'Commencer avec un modèle',starters:{colour:'Plein de couleurs',memory:'Souvenirs',study:'Page de révision',shift:'Journal de garde'},crHeroT:'Make it yours',crHeroX:'Photos, stickers, masking tape, lettres colorées et tes propres styles.',memT:'Nos moments',memNote:'écris ici un petit mot doux',studyPg:'Aujourd’hui, j’apprends',studyLines:'1. \n2. \n3. ',shiftPg:'Ma semaine de garde',shiftLines:'Le meilleur moment de la semaine :'});Object.assign(L.it,{funText:'Lettere allegre',funSample:'Ciao 2027',rbT:'Lettere colorate',olT:'Contorno',startT:'Inizia da un modello',starters:{colour:'Esplosione di colori',memory:'Ricordi',study:'Pagina di studio',shift:'Diario dei turni'},crHeroT:'Make it yours',crHeroX:'Foto, sticker, washi tape, lettere colorate e i tuoi stili.',memT:'I nostri momenti',memNote:'scrivi qui qualcosa di dolce',studyPg:'Oggi imparo',studyLines:'1. \n2. \n3. ',shiftPg:'La mia settimana di turni',shiftLines:'Il momento più bello della settimana:'});Object.assign(L.pt,{funText:'Letras divertidas',funSample:'Olá 2027',rbT:'Letras coloridas',olT:'Contorno',startT:'Começar com um modelo',starters:{colour:'Explosão de cor',memory:'Memórias',study:'Página de estudo',shift:'Diário de turnos'},crHeroT:'Make it yours',crHeroX:'Fotos, autocolantes, fita washi, letras coloridas e os seus próprios estilos.',memT:'Os nossos momentos',memNote:'escreva aqui algo bonito',studyPg:'Hoje aprendo',studyLines:'1. \n2. \n3. ',shiftPg:'A minha semana de turnos',shiftLines:'O melhor momento da semana:'});Object.assign(L.tr,{funText:'Eğlenceli harfler',funSample:'Merhaba 2027',rbT:'Renkli harfler',olT:'Dış çizgi',startT:'Bir şablonla başla',starters:{colour:'Renk cümbüşü',memory:'Anılar',study:'Ders sayfası',shift:'Vardiya günlüğü'},crHeroT:'Make it yours',crHeroX:'Fotoğraflar, çıkartmalar, washi bant, renkli harfler ve kendi stillerin.',memT:'Anılarımız',memNote:'buraya güzel bir şey yaz',studyPg:'Bugün öğreniyorum',studyLines:'1. \n2. \n3. ',shiftPg:'Vardiya haftam',shiftLines:'Haftanın en güzel anı:'});Object.assign(L.zh,{funText:'趣味字母',funSample:'你好 2027',rbT:'彩色文字',olT:'描边',startT:'从模板开始',starters:{colour:'缤纷色彩',memory:'回忆',study:'学习页',shift:'值班日记'},crHeroT:'Make it yours',crHeroX:'照片、贴纸、和纸胶带、彩色文字，还有你自己的风格。',memT:'我们的时光',memNote:'在这里写点温暖的话',studyPg:'今天我学习',studyLines:'1. \n2. \n3. ',shiftPg:'我的值班周',shiftLines:'本周最美好的时刻：'});Object.assign(L.ja,{funText:'カラフル文字',funSample:'こんにちは 2027',rbT:'カラフルな文字',olT:'ふちどり',startT:'テンプレートから始める',starters:{colour:'カラフル',memory:'思い出',study:'勉強ページ',shift:'シフト日記'},crHeroT:'Make it yours',crHeroX:'写真、ステッカー、マスキングテープ、カラフルな文字、自分だけのスタイル。',memT:'わたしたちの時間',memNote:'ここにすてきなひとことを',studyPg:'今日の勉強',studyLines:'1. \n2. \n3. ',shiftPg:'わたしのシフト週間',shiftLines:'今週いちばんの瞬間：'});Object.assign(L.ko,{funText:'알록달록 글자',funSample:'안녕 2027',rbT:'알록달록 글자',olT:'외곽선',startT:'템플릿으로 시작',starters:{colour:'컬러 팝',memory:'추억',study:'공부 페이지',shift:'근무 일기'},crHeroT:'Make it yours',crHeroX:'사진, 스티커, 마스킹 테이프, 알록달록 글자, 나만의 스타일.',memT:'우리의 순간',memNote:'여기에 따뜻한 한마디를 적어 보세요',studyPg:'오늘의 공부',studyLines:'1. \n2. \n3. ',shiftPg:'나의 근무 주간',shiftLines:'이번 주 가장 좋았던 순간:'});L.en.fiveW='One brand, five worlds';L.de.fiveW='Eine Marke, fünf Welten';L.id.fiveW='Satu merek, lima dunia';L.es.fiveW='Una marca, cinco mundos';L.fr.fiveW='Une marque, cinq univers';L.it.fiveW='Un marchio, cinque mondi';L.pt.fiveW='Uma marca, cinco mundos';L.tr.fiveW='Bir marka, beş dünya';L.zh.fiveW='一个品牌，五个世界';L.ja.fiveW='ひとつのブランド、5つの世界';L.ko.fiveW='하나의 브랜드, 다섯 개의 세계';
 
 
 
@@ -1806,7 +1823,232 @@ const GL=[
 ['die Pflegefachkraft','registered nurse','perawat profesional'],
 ['der Arzt / die Ärztin','doctor','dokter'],
 ['die Nierenschale','kidney dish','bengkok'],
-['das Steckbecken','bedpan','pispot']];
+['das Steckbecken','bedpan','pispot'],
+['das Herz','heart','jantung'],
+['die Lunge','lung','paru-paru'],
+['die Leber','liver','hati'],
+['die Niere','kidney','ginjal'],
+['der Magen','stomach','lambung'],
+['der Darm','intestine, bowel','usus'],
+['die Harnblase','urinary bladder','kandung kemih'],
+['das Gehirn','brain','otak'],
+['die Haut','skin','kulit'],
+['der Knochen','bone','tulang'],
+['das Gelenk','joint','sendi'],
+['der Muskel','muscle','otot'],
+['die Wirbelsäule','spine','tulang belakang'],
+['das Blutgefäß','blood vessel','pembuluh darah'],
+['die Vene','vein','vena (pembuluh balik)'],
+['die Arterie','artery','arteri (pembuluh nadi)'],
+['das Blut','blood','darah'],
+['der Urin','urine','urin (air kencing)'],
+['der Stuhl','stool','feses (tinja)'],
+['die Speiseröhre','oesophagus','kerongkongan (esofagus)'],
+['die Bauchspeicheldrüse','pancreas','pankreas'],
+['die Schilddrüse','thyroid gland','kelenjar tiroid'],
+['das Nervensystem','nervous system','sistem saraf'],
+['der Kopfschmerz','headache','sakit kepala'],
+['der Schwindel','dizziness','pusing (vertigo)'],
+['der Husten','cough','batuk'],
+['der Auswurf','sputum','dahak'],
+['die Müdigkeit','tiredness, fatigue','kelelahan'],
+['die Schwäche','weakness','lemas'],
+['die Schwellung','swelling','bengkak'],
+['das Ödem','oedema','edema'],
+['der Juckreiz','itching','gatal'],
+['der Ausschlag','rash','ruam'],
+['die Rötung','redness','kemerahan'],
+['die Blutung','bleeding','perdarahan'],
+['die Unruhe','restlessness','gelisah'],
+['die Verwirrtheit','confusion','kebingungan'],
+['die Angst','anxiety, fear','kecemasan'],
+['die Appetitlosigkeit','loss of appetite','tidak nafsu makan'],
+['der Gewichtsverlust','weight loss','penurunan berat badan'],
+['die Austrocknung (Dehydratation)','dehydration','dehidrasi'],
+['die Mangelernährung','malnutrition','malnutrisi'],
+['der Krampfanfall','seizure','kejang'],
+['die Lähmung','paralysis','kelumpuhan'],
+['die Bewusstlosigkeit','unconsciousness','tidak sadarkan diri'],
+['der Herzinfarkt','heart attack','serangan jantung'],
+['die Herzrhythmusstörung','cardiac arrhythmia','gangguan irama jantung'],
+['die Lungenentzündung (Pneumonie)','pneumonia','radang paru (pneumonia)'],
+['die COPD','COPD','PPOK (penyakit paru obstruktif kronis)'],
+['das Asthma','asthma','asma'],
+['der Diabetes mellitus','diabetes mellitus','diabetes melitus (kencing manis)'],
+['die Unterzuckerung (Hypoglykämie)','low blood sugar (hypoglycaemia)','gula darah rendah (hipoglikemia)'],
+['die Überzuckerung (Hyperglykämie)','high blood sugar (hyperglycaemia)','gula darah tinggi (hiperglikemia)'],
+['die Thrombose','thrombosis','trombosis'],
+['die Embolie','embolism','emboli'],
+['die Harnwegsinfektion','urinary tract infection','infeksi saluran kemih'],
+['die Sepsis','sepsis','sepsis'],
+['die Infektion','infection','infeksi'],
+['die Entzündung','inflammation','peradangan'],
+['der Knochenbruch (Fraktur)','fracture','patah tulang (fraktur)'],
+['die Oberschenkelhalsfraktur','hip fracture (femoral neck fracture)','patah tulang leher paha'],
+['die Arthrose','osteoarthritis','osteoartritis'],
+['die Osteoporose','osteoporosis','osteoporosis'],
+['die Parkinson-Krankheit','Parkinson’s disease','penyakit Parkinson'],
+['die Multiple Sklerose','multiple sclerosis','sklerosis multipel'],
+['die Depression','depression','depresi'],
+['das Delir','delirium','delirium'],
+['der Krebs (Tumor)','cancer (tumour)','kanker (tumor)'],
+['die Niereninsuffizienz','kidney failure','gagal ginjal'],
+['die Anämie','anaemia','anemia'],
+['der Schock','shock','syok'],
+['die Pflegebedürftigkeit','need for long-term care','ketergantungan perawatan'],
+['der Pflegegrad','care level','tingkat kebutuhan perawatan (Pflegegrad)'],
+['die Aufnahme','admission','penerimaan pasien'],
+['die Entlassung','discharge','pemulangan pasien'],
+['die Verlegung','transfer','pemindahan pasien'],
+['die Visite','ward round','visite dokter'],
+['die Anamnese','medical history (anamnesis)','anamnesis'],
+['die Pflegeanamnese','nursing assessment','pengkajian keperawatan'],
+['die Pflegediagnose','nursing diagnosis','diagnosis keperawatan'],
+['das Pflegeziel','nursing goal','tujuan keperawatan'],
+['die Pflegemaßnahme','nursing intervention','tindakan keperawatan'],
+['die Evaluation','evaluation','evaluasi'],
+['der Pflegebericht','nursing report','laporan keperawatan'],
+['das Vitalzeichenprotokoll','vital signs chart','lembar observasi tanda vital'],
+['der Trinkplan (Trinkprotokoll)','fluid intake chart','catatan asupan cairan'],
+['das Ein- und Ausfuhrprotokoll','intake and output chart','catatan cairan masuk dan keluar'],
+['der Lagerungsplan','repositioning schedule','jadwal perubahan posisi'],
+['der Dienstplan','duty roster','jadwal dinas'],
+['die Schweigepflicht','duty of confidentiality','kewajiban menjaga rahasia'],
+['der Datenschutz','data protection','perlindungan data'],
+['die Einwilligung','consent','persetujuan'],
+['die Patientenverfügung','advance directive (living will)','surat wasiat medis (Patientenverfügung)'],
+['die Vorsorgevollmacht','lasting power of attorney','surat kuasa kesehatan'],
+['die Betreuung (rechtlich)','legal guardianship','perwalian hukum'],
+['die freiheitsentziehende Maßnahme','restrictive measure (restraint)','tindakan pembatasan kebebasan'],
+['die Hygiene','hygiene','kebersihan (higiene)'],
+['die Desinfektion','disinfection','desinfeksi'],
+['die Sterilisation','sterilisation','sterilisasi'],
+['steril','sterile','steril'],
+['der Mund-Nasen-Schutz','surgical mask','masker bedah'],
+['die FFP2-Maske','FFP2 mask (respirator)','masker FFP2'],
+['der Schutzkittel','protective gown','jubah pelindung'],
+['die Schutzbrille','safety goggles','kacamata pelindung'],
+['die Isolation','isolation','isolasi'],
+['der multiresistente Erreger (MRE)','multidrug-resistant organism','kuman multiresisten'],
+['der MRSA','MRSA','MRSA'],
+['die Händehygiene','hand hygiene','kebersihan tangan'],
+['die Flächendesinfektion','surface disinfection','desinfeksi permukaan'],
+['der Abwurfbehälter','sharps container','wadah limbah benda tajam'],
+['die Nadelstichverletzung','needlestick injury','luka tusuk jarum'],
+['das Fieberthermometer','thermometer','termometer'],
+['das Blutdruckmessgerät','blood pressure monitor','tensimeter'],
+['das Stethoskop','stethoscope','stetoskop'],
+['das Pulsoximeter','pulse oximeter','oksimeter'],
+['das Blutzuckermessgerät','blood glucose meter','alat ukur gula darah'],
+['die Waage','scales','timbangan'],
+['das Pflegebett','care bed','tempat tidur perawatan'],
+['der Toilettenstuhl','commode chair','kursi toilet'],
+['der Rollator','rollator (wheeled walker)','rolator (alat bantu jalan beroda)'],
+['die Gehhilfe','walking aid','alat bantu jalan'],
+['der Patientenlifter','patient hoist','alat angkat pasien'],
+['die Antidekubitusmatratze','pressure-relieving mattress','kasur antidekubitus'],
+['die Urinflasche','urine bottle (urinal)','pispot urin (urinal)'],
+['die Inkontinenzeinlage','incontinence pad','pembalut inkontinensia'],
+['die Windelhose','adult brief','popok dewasa'],
+['der Blasenkatheter','urinary catheter','kateter urin'],
+['die Magensonde','nasogastric tube','selang lambung (NGT)'],
+['die PEG-Sonde','PEG tube','selang PEG'],
+['der Venenzugang','venous access (IV line)','akses vena (infus)'],
+['die Kanüle','cannula','kanula'],
+['das Infusionsbesteck','infusion set','set infus'],
+['der Tropfen','drop','tetes'],
+['die Tablette','tablet','tablet'],
+['die Kapsel','capsule','kapsul'],
+['die Salbe','ointment','salep'],
+['die Augentropfen','eye drops','obat tetes mata'],
+['das Zäpfchen','suppository','supositoria'],
+['das Pflaster','plaster','plester'],
+['die Kompresse','gauze swab (compress)','kasa (kompres)'],
+['der Verband','bandage, dressing','perban (balutan)'],
+['die Kompressionsstrümpfe','compression stockings','stoking kompresi'],
+['die Insulinspritze','insulin syringe','suntikan insulin'],
+['der Insulinpen','insulin pen','pena insulin'],
+['die Dosis','dose','dosis'],
+['die Verordnung','prescription (medical order)','resep (instruksi dokter)'],
+['die Bedarfsmedikation','as-needed medication (PRN)','obat bila perlu'],
+['das Schmerzmittel','painkiller','obat pereda nyeri'],
+['das Antibiotikum','antibiotic','antibiotik'],
+['das Blutverdünnungsmittel','blood thinner','obat pengencer darah'],
+['der Medikamentenplan','medication plan','jadwal obat'],
+['das Richten der Medikamente','preparing medication','menyiapkan obat'],
+['die Wechselwirkung','interaction','interaksi obat'],
+['die subkutane Injektion','subcutaneous injection','suntikan subkutan'],
+['die intramuskuläre Injektion','intramuscular injection','suntikan intramuskular'],
+['intravenös','intravenous','intravena'],
+['oral','oral (by mouth)','oral (melalui mulut)'],
+['nüchtern','fasting (nil by mouth)','puasa'],
+['den Blutdruck messen','to measure blood pressure','mengukur tekanan darah'],
+['den Puls fühlen','to take the pulse','meraba nadi'],
+['Fieber messen','to take the temperature','mengukur suhu'],
+['lagern','to position','mengatur posisi'],
+['mobilisieren','to mobilise','memobilisasi'],
+['umlagern','to reposition','mengubah posisi'],
+['waschen','to wash','memandikan, mencuci'],
+['anziehen','to dress','memakaikan pakaian'],
+['Essen anreichen','to assist with eating','membantu menyuapi makan'],
+['beobachten','to observe','mengamati'],
+['dokumentieren','to document','mendokumentasikan'],
+['übergeben','to hand over','melakukan operan'],
+['die Ganzkörperwäsche','full body wash','memandikan seluruh tubuh'],
+['das Haarewaschen','hair washing','keramas'],
+['die Rasur','shave','mencukur'],
+['die Nagelpflege','nail care','perawatan kuku'],
+['die Prothesenpflege','denture care','perawatan gigi palsu'],
+['die Hautpflege','skin care','perawatan kulit'],
+['der Transfer (Bett–Rollstuhl)','transfer (bed to wheelchair)','pemindahan (tempat tidur ke kursi roda)'],
+['die Oberkörperhochlagerung','upper body elevation','posisi setengah duduk'],
+['die Seitenlage','side-lying position','posisi miring'],
+['die 30-Grad-Lagerung','30-degree tilt position','posisi miring 30 derajat'],
+['die stabile Seitenlage','recovery position','posisi pemulihan'],
+['die Herzdruckmassage','chest compressions','kompresi dada'],
+['die Beatmung','ventilation','pemberian napas buatan'],
+['der Defibrillator (AED)','defibrillator (AED)','defibrilator (AED)'],
+['der Notruf 112','emergency call 112','panggilan darurat 112'],
+['die Sauerstoffsättigung','oxygen saturation','saturasi oksigen'],
+['die Atmung','breathing','pernapasan'],
+['das Absaugen','suctioning','pengisapan lendir (suction)'],
+['die Inhalation','inhalation','inhalasi'],
+['die Wundversorgung','wound care','perawatan luka'],
+['die Wundheilung','wound healing','penyembuhan luka'],
+['die Druckstelle','pressure mark','area tekanan'],
+['die Braden-Skala','Braden scale','skala Braden'],
+['das Schmerzmanagement','pain management','manajemen nyeri'],
+['die Palliativpflege','palliative care','perawatan paliatif'],
+['die Sterbebegleitung','end-of-life care','pendampingan menjelang ajal'],
+['die Biografiearbeit','biographical work','kerja biografi'],
+['die Validation','validation (communication method)','validasi (metode komunikasi)'],
+['die Beschäftigung','activity, occupation','kegiatan'],
+['die Tagesstruktur','daily structure','struktur harian'],
+['das Wohlbefinden','well-being','kesejahteraan'],
+['die Selbstständigkeit','independence','kemandirian'],
+['die Ressource','resource (ability)','sumber daya (kemampuan)'],
+['das Problem (Pflegeproblem)','care problem','masalah keperawatan'],
+['das Pflegeheim','nursing home','panti wreda'],
+['das Krankenhaus','hospital','rumah sakit'],
+['die Station','ward','bangsal (ruang rawat)'],
+['die Intensivstation','intensive care unit','ICU (ruang perawatan intensif)'],
+['die Notaufnahme','emergency department','IGD (instalasi gawat darurat)'],
+['die ambulante Pflege','home care service','perawatan di rumah'],
+['die Pflegedienstleitung (PDL)','director of nursing','kepala perawatan'],
+['die Wohnbereichsleitung','unit manager','kepala unit hunian'],
+['die Praxisanleitung','practical instructor','pembimbing praktik'],
+['der/die Auszubildende','trainee','peserta pelatihan (Azubi)'],
+['die Pflegehilfskraft','nursing assistant','asisten perawat'],
+['der Dienstbeginn','start of shift','awal dinas'],
+['die Überstunde','overtime hour','jam lembur'],
+['der Urlaubsantrag','leave request','pengajuan cuti'],
+['die Krankmeldung','sick note','surat keterangan sakit'],
+['die Anerkennung','recognition (of qualifications)','pengakuan (ijazah)'],
+['die Kenntnisprüfung','knowledge test','ujian pengetahuan (Kenntnisprüfung)'],
+['der Anpassungslehrgang','adaptation course','kursus penyesuaian'],
+['der Defizitbescheid','deficit notice','surat keputusan kekurangan (Defizitbescheid)'],
+['die Berufsurkunde','professional licence certificate','sertifikat izin profesi'],
+['das Sprachzertifikat (B2)','language certificate (B2)','sertifikat bahasa (B2)']];
 const CJK=',"PingFang SC","Hiragino Sans","Hiragino Kaku Gothic ProN","Apple SD Gothic Neo","Noto Sans CJK SC","Noto Sans JP","Noto Sans KR","Microsoft YaHei","Malgun Gothic",sans-serif';
 /* ---------- v1.2: languages, currency, trash, learn, translator, guide, backup, install ---------- */
 const LANGS=[['en','English'],['de','Deutsch'],['id','Bahasa Indonesia'],['es','Español'],['fr','Français'],['it','Italiano'],['pt','Português'],['tr','Türkçe'],['zh','中文（简体）'],['ja','日本語'],['ko','한국어']];
@@ -1930,6 +2172,15 @@ V.design=()=>`<div class="top"><div><p class="label">PFLEGIORA</p><h1>${t('dTitl
 const SIZES={portrait:[1080,1440],square:[1080,1080],story:[1080,1920],a4:[1240,1754],land:[1440,1080]};
 const CRFONTS={hand:'Caveat',serif:'Cormorant Garamond',sans:'Inter',round:'Nunito',display:'Playfair Display',book:'Lora'};
 const STK={heart:'<path d="M50 86C22 66 8 52 8 34 8 21 18 12 30 12c8 0 15 4 20 11 5-7 12-11 20-11 12 0 22 9 22 22 0 18-14 32-42 52z"/>',star:'<path d="M50 6l12 30 32 2-25 20 9 32-28-18-28 18 9-32L6 38l32-2z"/>',flower:'<g><circle cx="50" cy="26" r="18"/><circle cx="74" cy="44" r="18"/><circle cx="64" cy="72" r="18"/><circle cx="36" cy="72" r="18"/><circle cx="26" cy="44" r="18"/></g><circle cx="50" cy="52" r="13" fill="#FFD76A"/>',sun:'<circle cx="50" cy="50" r="22"/><g stroke-width="7" stroke-linecap="round" style="stroke:currentColor"><path d="M50 8v12M50 80v12M8 50h12M80 50h12M20 20l9 9M71 71l9 9M80 20l-9 9M29 71l-9 9"/></g>',cloud:'<path d="M28 76h46c12 0 20-8 20-19s-9-19-20-19c-2-13-13-22-26-22-14 0-25 10-27 23C10 40 4 48 4 58c0 10 9 18 24 18z"/>',leaf:'<path d="M88 12C40 12 12 36 12 70c0 8 2 14 4 18 6-20 22-38 46-48-20 14-32 30-38 50 6 2 12 2 18 2 30 0 46-30 46-80z"/>',moon:'<path d="M66 8A44 44 0 1 0 92 70 36 36 0 0 1 66 8z"/>',bubble:'<path d="M14 14h72a8 8 0 0 1 8 8v40a8 8 0 0 1-8 8H44L24 90V70H14a8 8 0 0 1-8-8V22a8 8 0 0 1 8-8z"/>',check:'<circle cx="50" cy="50" r="42"/><path d="M30 52l13 13 27-29" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>',cup:'<path d="M14 30h58v28c0 16-13 28-29 28S14 74 14 58z"/><path d="M72 38h6a12 12 0 0 1 0 24h-6" fill="none" style="stroke:currentColor" stroke-width="7"/>',plane:'<path d="M94 10L6 46l30 10 6 30 14-20 24 16z"/>',book:'<path d="M50 22C38 14 22 12 8 14v64c14-2 30 0 42 8 12-8 28-10 42-8V14c-14-2-30 0-42 8z"/>',steth:'<g fill="none" style="stroke:currentColor" stroke-width="7" stroke-linecap="round"><path d="M24 10v24a18 18 0 0 0 36 0V10"/><path d="M42 52v14a18 18 0 0 0 36 0V56"/></g><circle cx="78" cy="48" r="10"/>',cross:'<rect x="36" y="10" width="28" height="80" rx="8"/><rect x="10" y="36" width="80" height="28" rx="8"/>',smile:'<circle cx="50" cy="50" r="42"/><circle cx="36" cy="42" r="5" fill="#2F2D2A"/><circle cx="64" cy="42" r="5" fill="#2F2D2A"/><path d="M32 60c10 12 26 12 36 0" fill="none" stroke="#2F2D2A" stroke-width="6" stroke-linecap="round"/>',arrow:'<path d="M10 56c20-30 50-36 70-24l-4-14 14 22-24 8 8-10C60 28 34 34 18 62z"/>'};
+
+Object.assign(STK,{rainbow:'<path d="M8 74a42 42 0 0 1 84 0h-12a30 30 0 0 0-60 0z" fill="#FF8278"/><path d="M20 74a30 30 0 0 1 60 0h-11a19 19 0 0 0-38 0z" fill="#FFD76A"/><path d="M31 74a19 19 0 0 1 38 0h-10a9 9 0 0 0-18 0z" fill="#83C9ED"/>',sparkle:'<path d="M50 6c4 26 18 40 44 44-26 4-40 18-44 44-4-26-18-40-44-44 26-4 40-18 44-44z"/>',note:'<path d="M38 18l44-10v52a12 12 0 1 1-8-11V24l-28 6v40a12 12 0 1 1-8-11z"/>',bow:'<path d="M50 50C36 30 14 26 12 40s20 22 38 10c18 12 36 4 38-10S64 30 50 50zM46 50l-14 36h10l8-20 8 20h10L54 50z"/>',pill:'<rect x="14" y="36" width="72" height="28" rx="14" transform="rotate(-30 50 50)"/><path d="M50 50" />',syringe:'<path d="M70 12l18 18-6 6-4-4-8 8 6 6-36 36H22v-8l36-36 6 6 8-8-4-4z"/>'});
+const STARTERS={colour:1,memory:1,study:1,shift:1};
+const starterPage=k=>{const pg=newPage('portrait'),W=pg.w,H=pg.h,P=CRPAL;let n=0;const el=o=>pg.els.push(Object.assign({id:'s'+k+(n++),r:0,op:1},o));
+if(k==='colour'){pg.bg={c:'#FFF8EE',p:'dots'};el({type:'shape',k:'circle',c:P[1],x:-W*.15,y:-W*.12,w:W*.6,h:W*.6,op:.6});el({type:'shape',k:'circle',c:P[2],x:W*.6,y:H*.62,w:W*.55,h:W*.55,op:.55});el({type:'text',text:t('funSample'),font:'round',fs:120,c:'#2F2D2A',al:'c',rb:true,ol:true,pal:P.slice(0,5),x:W*.08,y:H*.12,w:W*.84,h:W*.2});el({type:'tape',pt:'stripes',c:P[0],x:W*.06,y:H*.36,w:W*.42,h:W*.08,r:-8});el({type:'sticker',k:'rainbow',c:P[0],x:W*.55,y:H*.33,w:W*.3,h:W*.3});el({type:'sticker',k:'sparkle',c:P[1],x:W*.12,y:H*.5,w:W*.16,h:W*.16,r:12});el({type:'sticker',k:'heart',c:P[0],x:W*.36,y:H*.56,w:W*.2,h:W*.2,r:-10});el({type:'sticker',k:'star',c:P[3],x:W*.66,y:H*.5,w:W*.16,h:W*.16});el({type:'shape',k:'tag',c:P[4],x:W*.2,y:H*.78,w:W*.6,h:W*.12})}
+else if(k==='memory'){pg.bg={c:'#FDECEA',p:'grid'};el({type:'text',text:t('memT'),font:'hand',fs:110,c:'#2F2D2A',al:'c',x:W*.1,y:H*.05,w:W*.8,h:W*.16});el({type:'photo',ph:'',fr:'polaroid',x:W*.08,y:H*.2,w:W*.5,h:W*.6,r:-5});el({type:'photo',ph:'',fr:'polaroid',x:W*.45,y:H*.45,w:W*.48,h:W*.58,r:6});el({type:'tape',pt:'dots',c:P[1],x:W*.2,y:H*.18,w:W*.3,h:W*.07,r:-12});el({type:'tape',pt:'grid',c:P[3],x:W*.58,y:H*.43,w:W*.28,h:W*.07,r:8});el({type:'sticker',k:'heart',c:P[0],x:W*.7,y:H*.22,w:W*.16,h:W*.16});el({type:'sticker',k:'sparkle',c:P[1],x:W*.1,y:H*.78,w:W*.14,h:W*.14});el({type:'text',text:t('memNote'),font:'hand',fs:64,c:'#6F655C',al:'l',x:W*.08,y:H*.88,w:W*.6,h:W*.1})}
+else if(k==='study'){pg.bg={c:'#E6F4FB',p:'lines'};el({type:'shape',k:'rect',c:P[3],x:W*.06,y:H*.05,w:W*.88,h:W*.2,op:.7});el({type:'text',text:t('studyPg'),font:'round',fs:96,c:'#2F2D2A',al:'c',rb:true,pal:['#2F2D2A','#E4685E','#2F2D2A','#646B4C','#2F2D2A'],x:W*.1,y:H*.07,w:W*.8,h:W*.14});el({type:'sticker',k:'book',c:P[2],x:W*.08,y:H*.3,w:W*.2,h:W*.2});el({type:'sticker',k:'steth',c:P[0],x:W*.72,y:H*.3,w:W*.2,h:W*.2});el({type:'shape',k:'tag',c:P[1],x:W*.3,y:H*.33,w:W*.4,h:W*.1});el({type:'text',text:t('studyLines'),font:'hand',fs:70,c:'#2F2D2A',al:'l',x:W*.08,y:H*.48,w:W*.84,h:W*.5});el({type:'sticker',k:'check',c:P[4],x:W*.78,y:H*.86,w:W*.14,h:W*.14})}
+else{pg.bg={c:'#EEE9FD',p:'check'};el({type:'text',text:t('shiftPg'),font:'display',fs:96,c:'#2F2D2A',al:'c',x:W*.08,y:H*.06,w:W*.84,h:W*.16});el({type:'sticker',k:'moon',c:P[2],x:W*.08,y:H*.24,w:W*.24,h:W*.24});el({type:'sticker',k:'sun',c:P[1],x:W*.68,y:H*.24,w:W*.24,h:W*.24});el({type:'sticker',k:'cup',c:P[0],x:W*.38,y:H*.3,w:W*.22,h:W*.22,r:-6});el({type:'tape',pt:'stripes',c:P[4],x:W*.25,y:H*.52,w:W*.5,h:W*.08,r:3});el({type:'text',text:t('shiftLines'),font:'hand',fs:72,c:'#2F2D2A',al:'c',bg:'#FFFFFF',x:W*.1,y:H*.6,w:W*.8,h:W*.3});el({type:'sticker',k:'heart',c:P[0],x:W*.78,y:H*.84,w:W*.12,h:W*.12})}
+return JSON.parse(JSON.stringify(pg))};
 let CRS={pid:null,pg:0,sel:null,undo:[],redo:[],drag:null,armDel:null,fontsB64:null};
 const PH={};const phLoading=new Set();
 const crData=()=>S.cr||(S.cr={projects:[],styles:[],templates:[],style:0});
@@ -1954,7 +2205,7 @@ const wrap=(e)=>{const fam=CRFONTS[e.font]||'Inter',fs=e.fs||64,font=`${e.font==
 const patDefs=(id,kind,col)=>{const c=col||'#2F2D2A';if(kind==='dots')return `<pattern id="${id}" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="18" cy="18" r="2.4" fill="${c}" opacity=".22"/></pattern>`;if(kind==='grid')return `<pattern id="${id}" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="${c}" stroke-opacity=".16" stroke-width="1.5"/></pattern>`;if(kind==='lines')return `<pattern id="${id}" width="40" height="48" patternUnits="userSpaceOnUse"><path d="M0 47H40" stroke="${c}" stroke-opacity=".18" stroke-width="1.5"/></pattern>`;if(kind==='check')return `<pattern id="${id}" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="${c}" opacity=".07"/><rect x="30" y="30" width="30" height="30" fill="${c}" opacity=".07"/></pattern>`;return ''};
 const tapePat=(id,kind)=>kind==='stripes'?`<pattern id="${id}" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="24" fill="#fff" opacity=".35"/></pattern>`:kind==='dots'?`<pattern id="${id}" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="4" fill="#fff" opacity=".5"/></pattern>`:kind==='grid'?`<pattern id="${id}" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/></pattern>`:'';
 const elInner=(e,exp)=>{const w=e.w,h=e.h,x=-w/2,y=-h/2;
-if(e.type==='text'){const fam=CRFONTS[e.font]||'Inter',fs=e.fs||64,lh=fs*1.2,ls=wrap(e),anc=e.al==='c'?'middle':e.al==='r'?'end':'start',tx=e.al==='c'?0:e.al==='r'?w/2-4:x+4,top=y+fs;return `${e.bg?`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${Math.min(24,h/4)}" fill="${e.bg}"/>`:''}<text x="${tx}" y="${top}" font-family="${xe(fam)}, sans-serif" font-weight="${e.font==='hand'?500:400}" font-size="${fs}" fill="${e.c||'#2F2D2A'}" text-anchor="${anc}">${ls.map((l,i)=>`<tspan x="${tx}" y="${top+i*lh}">${xe(l)||' '}</tspan>`).join('')}</text>`}
+if(e.type==='text'){const fam=CRFONTS[e.font]||'Inter',fs=e.fs||64,lh=fs*1.2,ls=wrap(e),anc=e.al==='c'?'middle':e.al==='r'?'end':'start',tx=e.al==='c'?0:e.al==='r'?w/2-4:x+4,top=y+fs;return `${e.bg?`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${Math.min(24,h/4)}" fill="${e.bg}"/>`:''}<text x="${tx}" y="${top}" font-family="${xe(fam)}, sans-serif" font-weight="${e.rb?600:e.font==='hand'?500:400}" font-size="${fs}" fill="${e.c||'#2F2D2A'}" text-anchor="${anc}"${e.ol?` stroke="#FFFFFF" stroke-width="${fs*.14}" stroke-linejoin="round" paint-order="stroke"`:''}>${ls.map((l,i)=>{let k=i*3;return `<tspan x="${tx}" y="${top+i*lh}">${e.rb?[...l].map(ch=>ch===' '?' ':`<tspan fill="${(e.pal||CRPAL)[k++%5]}">${xe(ch)}</tspan>`).join(''):(xe(l)||' ')}</tspan>`}).join('')}</text>`}
 if(e.type==='photo'){const src=PH[e.ph];if(!src&&!exp)phLoad(e.ph);const cid='c'+e.id;let pad=0,pb=0,clip='',frame='';
  if(e.fr==='polaroid'){pad=w*.05;pb=h*.16;frame=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#fff" rx="6"/>`}
  else if(e.fr==='stamp'){pad=w*.05;pb=pad;frame=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#fff" stroke="#E2DACD" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round"/>`}
@@ -1972,7 +2223,9 @@ const paintCanvas=()=>{const w=document.getElementById('crwrap'),pg=page();if(w&
 /* views */
 V.creative=()=>{const d=crData(),fs=[...new Set(d.projects.map(p=>p.folder).filter(Boolean))],fl=CRS.folder||'';const list=d.projects.filter(p=>!fl||p.folder===fl).sort((a,b)=>(b.upd||0)-(a.upd||0));
 return `<div class="top"><div><p class="label">PFLEGIORA Creative</p><h1>${t('crTitle')}</h1><p class="sub">${t('crSub')}</p></div></div>
-<div class="card crnew"><h3>${t('newProj')}</h3><div class="pills" style="margin-top:12px">${Object.keys(SIZES).map(k=>`<button data-crnew="${k}">${t('crSizes')[k]}</button>`).join('')}</div></div>
+<div class="crhero"><div><h2>${t('crHeroT')}</h2><p>${t('crHeroX')}</p></div><div class="crdots">${CRPAL.slice(0,5).map(c=>`<i style="background:${c}"></i>`).join('')}</div></div>
+<div class="card"><h3>${t('startT')}</h3><div class="crstarts">${Object.keys(STARTERS).map(k=>`<button data-crstart="${k}" class="crstart"><span class="crsthumb">${pageSVG(starterPage(k),true).replace('<svg ','<svg style="width:100%;height:100%" ')}</span><b>${t('starters')[k]}</b></button>`).join('')}</div></div>
+<div class="card crnew" style="margin-top:16px"><h3>${t('newProj')}</h3><div class="pills" style="margin-top:12px">${Object.keys(SIZES).map(k=>`<button data-crnew="${k}">${t('crSizes')[k]}</button>`).join('')}</div></div>
 ${fs.length?`<div class="pills" style="margin:20px 0 0"><button class="${fl?'':'on'}" data-crf="">${t('allFolders')}</button>${fs.map(f=>`<button class="${fl===f?'on':''}" data-crf="${esc(f)}">${esc(f)}</button>`).join('')}</div>`:''}
 <div class="crgrid">${list.map(p=>{const pg=p.pages[0];return `<div class="card crp"><a href="#canvas/${p.id}" class="crthumb" style="aspect-ratio:${pg.w}/${pg.h}">${pageSVG(pg,true).replace('<svg ','<svg style="width:100%;height:100%" ')}</a><input class="inp crname" data-crname="${p.id}" value="${esc(p.name)}" aria-label="${t('projName')}"><input class="inp crfold" data-crfold="${p.id}" value="${esc(p.folder||'')}" placeholder="${t('folder')}" aria-label="${t('folder')}"><p class="label">${t('pagesN',p.pages.length)}</p><div class="pills"><a class="pill" href="#canvas/${p.id}">${t('crOpen')}</a><button data-crdup="${p.id}">${t('dup')}</button><button data-crdel="${p.id}">${CRS.armDel===p.id?t('delSure'):t('del')}</button></div></div>`}).join('')||`<p class="label" style="margin-top:20px">${t('crEmpty')}</p>`}</div>
 <p style="margin-top:20px"><a class="pill" href="#styles">${t('stylesT')}</a></p>`};
@@ -1981,7 +2234,7 @@ V.styles=()=>{const st=crStyles(),cur=crData().style||0,ns=CRS.ns||{name:'',colo
 <h2>${t('styleNew')}</h2><div class="card set"><input class="inp" id="stName" placeholder="${t('styleName')}" value="${esc(ns.name)}" aria-label="${t('styleName')}"><div class="swrow">${ns.colors.map((c,i)=>`<input type="color" data-stc="${i}" value="${c}" aria-label="${t('colour')} ${i+1}">`).join('')}</div><select id="stFont" class="sel" aria-label="${t('fontT')}">${Object.keys(CRFONTS).map(k=>`<option value="${k}" ${ns.font===k?'selected':''}>${CRFONTS[k]}</option>`).join('')}</select><div><button class="btn" id="stSave">${t('styleSave')}</button></div></div>`};
 V.canvas=()=>{const id=location.hash.split('/')[1];if(id&&CRS.pid!==id){CRS.pid=id;CRS.pg=0;CRS.sel=null;CRS.undo=[];CRS.redo=[]}const p=proj();if(!p)return V.creative();const pg=page(),e=selEl(),sty=curStyle();
 return `<div class="crtop"><a class="pill" href="#creative">‹ ${t('crTitle')}</a><b class="crtitle">${esc(p.name)}</b><span class="label">${t('pageN',CRS.pg+1,p.pages.length)}</span></div>
-<div class="crtools" role="toolbar" aria-label="${t('crTitle')}"><button data-cradd="text">${t('addText')}</button><label class="crbtn">${t('addPhoto')}<input type="file" id="crPhoto" accept="image/*" multiple hidden></label><button data-crpanel="sticker" class="${CRS.panel==='sticker'?'on':''}">${t('addSticker')}</button><button data-crpanel="tape" class="${CRS.panel==='tape'?'on':''}">${t('addTape')}</button><button data-crpanel="shape" class="${CRS.panel==='shape'?'on':''}">${t('addShape')}</button><button data-crpanel="bg" class="${CRS.panel==='bg'?'on':''}">${t('bgT')}</button><span class="sp"></span><button id="crUndo" ${CRS.undo.length?'':'disabled'}>${t('undo')}</button><button id="crRedo" ${CRS.redo.length?'':'disabled'}>${t('redo')}</button><button id="crExport">${t('exportPng')}</button></div>
+<div class="crtools" role="toolbar" aria-label="${t('crTitle')}"><button data-cradd="text" class="tb-text">${t('addText')}</button><button data-cradd="fun" class="tb-fun">${t('funText')}</button><label class="crbtn tb-photo">${t('addPhoto')}<input type="file" id="crPhoto" accept="image/*" multiple hidden></label><button data-crpanel="sticker" class="${CRS.panel==='sticker'?'on':''}">${t('addSticker')}</button><button data-crpanel="tape" class="${CRS.panel==='tape'?'on':''}">${t('addTape')}</button><button data-crpanel="shape" class="${CRS.panel==='shape'?'on':''}">${t('addShape')}</button><button data-crpanel="bg" class="${CRS.panel==='bg'?'on':''}">${t('bgT')}</button><span class="sp"></span><button id="crUndo" ${CRS.undo.length?'':'disabled'}>${t('undo')}</button><button id="crRedo" ${CRS.redo.length?'':'disabled'}>${t('redo')}</button><button id="crExport">${t('exportPng')}</button></div>
 ${CRS.panel?`<div class="crpanel">${crPanel(CRS.panel,sty,pg)}</div>`:''}
 <div class="crstage"><div id="crwrap" class="crwrap" style="aspect-ratio:${pg.w}/${pg.h}">${pageSVG(pg)}</div></div>
 <div class="crpages"><button id="crPrev" ${CRS.pg>0?'':'disabled'} aria-label="${t('prev')}">‹</button><button id="crNext" ${CRS.pg<p.pages.length-1?'':'disabled'} aria-label="${t('next')}">›</button><button id="crAddPage">${t('addPage')}</button><button id="crDupPage">${t('dupPage')}</button>${p.pages.length>1?`<button id="crDelPage">${CRS.armDel==='pg'?t('delSure'):t('delPage')}</button>`:''}<button id="crTpl">${t('saveTpl')}</button></div>
@@ -1993,7 +2246,7 @@ if(k==='tape')return `<div class="pills">${['plain','stripes','dots','grid'].map
 if(k==='shape')return `<div class="pills">${['rect','circle','tag','line'].map(s=>`<button data-shape="${s}">${t('shapes')[s]}</button>`).join('')}</div>`;
 if(k==='bg')return `<p class="label">${t('colour')}</p>${swatches({colors:['#FFF8EE','#FFFFFF','#F4EFE6','#FDECEA','#FFF4D6','#EEE9FD','#E6F4FB','#E7F6EE','#2F2D2A',...sty.colors]},'data-bgc',pg.bg.c)}<p class="label" style="margin-top:12px">${t('patternT')}</p><div class="pills">${['none','dots','grid','lines','check'].map(p=>`<button class="${pg.bg.p===p?'on':''}" data-bgp="${p}">${t('patterns')[p]}</button>`).join('')}</div>`;return ''};
 const crInspector=(e,sty)=>`<div class="card crinsp"><div class="pills">${e.type==='text'?'':''}<button data-ord="1">${t('toFront')}</button><button data-ord="-1">${t('toBack')}</button><button id="crDup">${t('dup')}</button><button id="crLock">${e.lk?t('unlock'):t('lock')}</button><button id="crDel">${t('del')}</button><button id="crDone" class="on">${t('done')}</button></div>
-${e.type==='text'?`<textarea id="crText" class="inp" style="margin-top:12px;min-height:80px;font:16px/1.4 var(--fb,Inter,sans-serif)" aria-label="${t('textT')}">${esc(e.text)}</textarea><div class="pills" style="margin-top:8px">${Object.keys(CRFONTS).map(k=>`<button class="${e.font===k?'on':''}" data-tf="${k}" style="font-family:'${CRFONTS[k]}',serif">${CRFONTS[k]}</button>`).join('')}</div><div class="pills" style="margin-top:8px">${[['l','⟸'],['c','≡'],['r','⟹']].map(([a,s])=>`<button class="${(e.al||'l')===a?'on':''}" data-tal="${a}" aria-label="${a}">${s}</button>`).join('')}<label class="label" style="display:flex;gap:8px;align-items:center">${t('sizeT')} <input type="range" id="crFs" min="20" max="220" value="${e.fs||64}"></label></div><p class="label" style="margin-top:10px">${t('labelBg')}</p>${swatches(sty,'data-tbg',e.bg)}<button class="pill" data-tbg="" style="margin-top:6px">${t('none2')}</button>`:''}
+${e.type==='text'?`<textarea id="crText" class="inp" style="margin-top:12px;min-height:80px;font:16px/1.4 var(--fb,Inter,sans-serif)" aria-label="${t('textT')}">${esc(e.text)}</textarea><div class="pills" style="margin-top:8px">${Object.keys(CRFONTS).map(k=>`<button class="${e.font===k?'on':''}" data-tf="${k}" style="font-family:'${CRFONTS[k]}',serif">${CRFONTS[k]}</button>`).join('')}</div><div class="pills" style="margin-top:8px">${[['l','⟸'],['c','≡'],['r','⟹']].map(([a,s])=>`<button class="${(e.al||'l')===a?'on':''}" data-tal="${a}" aria-label="${a}">${s}</button>`).join('')}<button class="${e.rb?'on':''}" data-trb="1">${t('rbT')}</button><button class="${e.ol?'on':''}" data-tol="1">${t('olT')}</button><label class="label" style="display:flex;gap:8px;align-items:center">${t('sizeT')} <input type="range" id="crFs" min="20" max="220" value="${e.fs||64}"></label></div><p class="label" style="margin-top:10px">${t('labelBg')}</p>${swatches(sty,'data-tbg',e.bg)}<button class="pill" data-tbg="" style="margin-top:6px">${t('none2')}</button>`:''}
 ${e.type==='photo'?`<p class="label" style="margin-top:12px">${t('frameT')}</p><div class="pills">${['none','polaroid','round','circle','stamp'].map(f=>`<button class="${(e.fr||'none')===f?'on':''}" data-fr="${f}">${t('frames')[f]}</button>`).join('')}</div>`:''}
 ${e.type==='tape'?`<div class="pills" style="margin-top:12px">${['plain','stripes','dots','grid'].map(p=>`<button class="${(e.pt||'plain')===p?'on':''}" data-tpt="${p}">${t('tapes')[p]}</button>`).join('')}</div>`:''}
 ${e.type!=='photo'?`<p class="label" style="margin-top:12px">${t('colour')}</p>${swatches(sty,'data-ec',e.c)}`:''}
@@ -2021,7 +2274,8 @@ const exportPage=async()=>{const pg=page(),p=proj();if(!pg)return;const fams=[..
  const svg=pageSVG(pg,true,css),img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=pg.w;c.height=pg.h;c.getContext('2d').drawImage(img,0,0);c.toBlob(async bl=>{const name=`${(p.name||'scrapbook').replace(/[^\w\- ]+/g,'').trim()||'scrapbook'}-${CRS.pg+1}.png`,file=new File([bl],name,{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[file]})&&isIOS()){try{await navigator.share({files:[file]})}catch(e){}}else{const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500)}showToast(t('exported'))},'image/png')};img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)};
 /* clicks */
 document.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const d=b.dataset;const pg=page(),e=selEl(),sty=curStyle();
-if(d.crnew){const p={id:uid(),name:t('untitled')+' '+(crData().projects.length+1),folder:CRS.folder||'',pages:[newPage(d.crnew)],upd:Date.now()};crData().projects.push(p);save();location.hash='canvas/'+p.id;return}
+if(d.crstart){const p={id:uid(),name:t('starters')[d.crstart]+' '+(crData().projects.length+1),folder:CRS.folder||'',pages:[starterPage(d.crstart)],upd:Date.now()};crData().projects.push(p);CRS.panel='sticker';save();location.hash='canvas/'+p.id;return}
+if(d.crnew){CRS.panel='sticker';const p={id:uid(),name:t('untitled')+' '+(crData().projects.length+1),folder:CRS.folder||'',pages:[newPage(d.crnew)],upd:Date.now()};crData().projects.push(p);save();location.hash='canvas/'+p.id;return}
 if(d.crf!==undefined){CRS.folder=d.crf;render();return}
 if(d.crdup){const o=crData().projects.find(p=>p.id===d.crdup);if(o){const c=JSON.parse(JSON.stringify(o));c.id=uid();c.name=o.name+' · '+t('dup');c.pages.forEach(pp=>{pp.id=uid();pp.els.forEach(x=>x.id=uid())});c.upd=Date.now();crData().projects.push(c);save();render()}return}
 if(d.crdel){if(CRS.armDel!==d.crdel){CRS.armDel=d.crdel;render();return}crData().projects=crData().projects.filter(p=>p.id!==d.crdel);CRS.armDel=null;save();render();return}
@@ -2029,6 +2283,9 @@ if(d.stuse!==undefined){crData().style=+d.stuse;save();render();return}
 if(d.stdel!==undefined){crData().styles.splice(+d.stdel,1);crData().style=0;save();render();return}
 if(b.id==='stSave'){const ns=CRS.ns||{colors:['#FF8278','#FFD76A','#B9A5F6','#83C9ED','#9DD9B8'],font:'hand'};const name=(document.getElementById('stName').value||'').trim()||t('stylesT')+' '+(crData().styles.length+1);crData().styles.push({name,colors:[...document.querySelectorAll('[data-stc]')].map(i=>i.value),font:document.getElementById('stFont').value});crData().style=crStyles().length-1;CRS.ns=null;save();render();return}
 if(!location.hash.startsWith('#canvas'))return;
+if(d.cradd==='fun'){addEl({type:'text',text:t('funSample'),font:'round',fs:110,c:'#2F2D2A',al:'c',rb:true,ol:true,pal:sty.colors.slice(0,5),w:pg.w*.8,h:pg.w*.2});return}
+if(d.trb!==undefined&&e){snap();e.rb=!e.rb;if(e.rb&&!e.pal)e.pal=sty.colors.slice(0,5);touchP();render();return}
+if(d.tol!==undefined&&e){snap();e.ol=!e.ol;touchP();render();return}
 if(d.cradd==='text'){addEl({type:'text',text:t('textT'),font:sty.font,fs:72,c:'#2F2D2A',al:'c',w:pg.w*.7,h:pg.w*.18});return}
 if(d.crpanel){CRS.panel=CRS.panel===d.crpanel?null:d.crpanel;render();return}
 if(d.stk){addEl({type:'sticker',k:d.stk,c:sty.colors[Object.keys(STK).indexOf(d.stk)%sty.colors.length],w:pg.w*.22,h:pg.w*.22});return}
@@ -2074,7 +2331,7 @@ if(x.id==='crText'||x.id==='crFs'||x.id==='crOp'){render();return}
 if(x.id==='crPhoto'&&x.files&&x.files.length){const pg=page();for(const f of x.files){try{const r=await fileToPhoto(f),id=uid();await phStore(id,r.url);const w=pg.w*.55,h=w*r.h/r.w;addEl({type:'photo',ph:id,fr:'polaroid',w,h:h*1.12,r:(Math.random()*8-4)|0})}catch(e){showToast(t('photoErr'))}}x.value='';return}});
 
 /* ----- v2.0: shift details, class timetable, app updates ----- */
-const APPV='2.0.1';
+const APPV='2.1.0';
 const SHDEF={M:['06:00','14:30'],A:['13:30','22:00'],N:['21:00','07:30']};
 const shTimes=k=>(S.shT&&S.shT[k])||SHDEF[k]||['',''];
 const hrsOf=(a,b,br)=>{if(!a||!b)return null;const[ah,am]=a.split(':').map(Number),[bh,bm]=b.split(':').map(Number);let m=(bh*60+bm)-(ah*60+am);if(m<=0)m+=1440;m-=(+br||0);return Math.max(0,Math.round(m/6)/10)};
@@ -2159,7 +2416,7 @@ document.addEventListener('input',ev=>{const x=ev.target;if(x.id==='mvol'){S.mvo
 V.plans=()=>`<div class="top"><div><p class="label">PFLEGIORA</p><h1>${t('plansT')}</h1><p class="sub">${t('plansSub')}</p></div></div>
 <div class="card"><p class="label">${t('planYou')}</p><p><b style="font-weight:600">${t('planOwner')}</b></p><p class="label" style="margin-top:8px">${t('plansNote')}</p></div>
 <div class="g2" style="margin-top:20px"><div class="card"><h3>${t('freeT')}</h3><ul class="feat">${t('freeList').map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="card plan-full"><h3>${t('fullT')}</h3><ul class="feat">${t('fullList').map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>
-<h2>${t('shopT')}</h2><p class="sub" style="margin-bottom:12px">${t('shopSub')}</p><div class="eco">${t('shopItems').map(x=>`<div class="card soon"><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p><p class="label">${t('soonT')}</p></div>`).join('')}</div>
+<div class="card soon" style="margin-top:20px"><h3>${t('shopT')}</h3><p>${t('shopSub')}</p><div class="tiles" style="margin-top:12px">${t('shopItems').map(x=>`<div class="tile" style="min-height:72px;background:var(--bg)"><b style="font-size:18px">${esc(x[0])}</b><span>${t('soonT')}</span></div>`).join('')}</div></div>
 <div class="card" style="margin-top:20px"><h3>${t('ecoPromise')}</h3><p>${t('ecoPromiseX')}</p></div>`;
 /* study notes (Learning) */
 let SN={sub:'',flip:{},pi:0};

@@ -1,4 +1,4 @@
-const CACHE='lifesystem-v2.0.1';
+const CACHE='lifesystem-v2.1.0';
 const ASSETS=['./','index.html','manifest.webmanifest','favicon.svg','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png',
 'fonts/cormorant-garamond-latin-500-normal.woff2','fonts/cormorant-garamond-latin-600-normal.woff2','fonts/cormorant-garamond-latin-500-italic.woff2',
 'fonts/inter-latin-400-normal.woff2','fonts/inter-latin-500-normal.woff2','fonts/inter-latin-600-normal.woff2','fonts/inter-latin-ext-400-normal.woff2','fonts/inter-latin-ext-500-normal.woff2','fonts/inter-latin-ext-600-normal.woff2','fonts/cormorant-garamond-latin-ext-500-normal.woff2','fonts/cormorant-garamond-latin-ext-600-normal.woff2','fonts/cormorant-garamond-latin-ext-500-italic.woff2','fonts/playfair-display-latin-600-normal.woff2','fonts/lora-latin-500-normal.woff2','fonts/lora-latin-600-normal.woff2','fonts/nunito-latin-400-normal.woff2','fonts/nunito-latin-600-normal.woff2','fonts/atkinson-hyperlegible-latin-400-normal.woff2','fonts/atkinson-hyperlegible-latin-700-normal.woff2','fonts/caveat-latin-500-normal.woff2','fonts/caveat-latin-ext-500-normal.woff2'];
