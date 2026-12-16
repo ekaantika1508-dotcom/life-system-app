@@ -1317,7 +1317,7 @@ snd2:{bowl:'싱잉볼',marimba:'마림바',harp:'하프',kalimba:'칼림바',gon
 studyT:'공부 집중',studySub:'공부하는 내용에 맞는 리듬을 고르세요.',fmodes:{pomo:'뽀모도로',deep:'깊은 공부',exam:'시험 대비',review:'빠른 복습'},fsubj:'지금 무엇을 공부하나요?',fsubjPh:'예: 해부학, 독일어 B2',studyToday:'오늘 공부한 시간',
 musT:'집중 음악',musSub:'앱에서 실시간으로 만드는 오리지널 사운드. 광고 없이 오프라인에서도 재생돼요.',tracks:{piano:'잔잔한 건반',pads:'따뜻한 패드',rain:'빗소리',waves:'파도 소리',forest:'숲',brown:'브라운 노이즈'},musPlay:'재생',musStop:'정지',musVol:'음악 볼륨',musAuto:'타이머와 함께 음악 시작'
 };
-for(const k in W2)Object.assign(L[k],W2[k]);
+for(const k in W2)Object.assign(L[k],W2[k]);L.en.fiveW='One brand, five worlds';L.de.fiveW='Eine Marke, fünf Welten';L.id.fiveW='Satu merek, lima dunia';L.es.fiveW='Una marca, cinco mundos';L.fr.fiveW='Une marque, cinq univers';L.it.fiveW='Un marchio, cinque mondi';L.pt.fiveW='Uma marca, cinco mundos';L.tr.fiveW='Bir marka, beş dünya';L.zh.fiveW='一个品牌，五个世界';L.ja.fiveW='ひとつのブランド、5つの世界';L.ko.fiveW='하나의 브랜드, 다섯 개의 세계';
 
 
 
@@ -1542,14 +1542,14 @@ const ttIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 const WEB='https://pflegiora.de',YT='https://www.youtube.com/@pflegiora';
 const ytIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg>';
 const webIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>';
-V.about=()=>`<div class="hero"><svg viewBox="0 0 100 100" class="icon">${ICON('var(--onacc)','var(--acc)','var(--onacc)')}</svg><p style="letter-spacing:.32em;font-size:13px">PFLEGIORA</p><h1>${t('aboutT')}</h1><p class="quote" style="max-width:720px">${t('twoBrands')}: ${t('dTitle')} · ${t('lTitle')}</p>
+V.about=()=>`<div class="hero"><svg viewBox="0 0 100 100" class="icon">${ICON('var(--onacc)','var(--acc)','var(--onacc)')}</svg><p style="letter-spacing:.32em;font-size:13px">PFLEGIORA</p><h1>${t('aboutT')}</h1><p class="quote" style="max-width:720px">${t('fiveW')}: ${t('lTitle')} · ${t('dTitle')} · The Life System · PFLEGIORA Creative · PFLEGIORA App</p>
 <div class="pills"><a href="#about-design" class="ghost" style="display:inline-flex;align-items:center;background:var(--paper);color:var(--ink);text-decoration:none">${t('dTitle')}</a><a href="#about-learn" class="ghost" style="display:inline-flex;align-items:center;background:var(--paper);color:var(--ink);text-decoration:none">${t('lTitle')}</a></div></div>
 <section id="about-design"><h2>${t('dTitle')} · The Life System</h2>
 <div class="card"><p class="quote">${t('dLead')}</p></div>
 <div class="g2" style="margin-top:20px"><div class="card" style="background:var(--tint)"><p class="label">${t('visionT')}</p><p class="quote" style="font-size:27px;margin-top:8px">${t('dVision')}</p></div>
 <div class="card"><p class="label">${t('missionT')}</p>${t('dMission').map((m,i)=>`<div class="row"><span class="big" style="font-size:26px;width:28px">${i+1}</span><span class="tx"><b style="font-weight:600">${m[0]}</b><br><span class="label">${m[1]}</span></span></div>`).join('')}</div></div>
 <div class="card" style="margin-top:20px"><h3>${t('lsT')}</h3><p>${t('lsX')}</p><p class="quote" style="margin-top:12px">One system. Every part of life.</p></div>
-<p class="note" style="margin-top:10px">${t('draftD')}</p></section>
+</section>
 <section id="about-learn"><h2>${t('lTitle')} · Pflege lernen</h2>
 <div class="card" style="background:var(--acc);color:var(--onacc);border-color:var(--acc)"><p class="quote">${t('lLead')}</p><p style="margin-top:10px">${t('learnX')}</p></div>
 <div class="g2" style="margin-top:20px"><div class="card" style="background:var(--tint)"><p class="label">${t('visionT')}</p><p class="quote" style="font-size:27px;margin-top:8px">${t('visionX')}</p></div>
@@ -2074,7 +2074,7 @@ if(x.id==='crText'||x.id==='crFs'||x.id==='crOp'){render();return}
 if(x.id==='crPhoto'&&x.files&&x.files.length){const pg=page();for(const f of x.files){try{const r=await fileToPhoto(f),id=uid();await phStore(id,r.url);const w=pg.w*.55,h=w*r.h/r.w;addEl({type:'photo',ph:id,fr:'polaroid',w,h:h*1.12,r:(Math.random()*8-4)|0})}catch(e){showToast(t('photoErr'))}}x.value='';return}});
 
 /* ----- v2.0: shift details, class timetable, app updates ----- */
-const APPV='2.0.0';
+const APPV='2.0.1';
 const SHDEF={M:['06:00','14:30'],A:['13:30','22:00'],N:['21:00','07:30']};
 const shTimes=k=>(S.shT&&S.shT[k])||SHDEF[k]||['',''];
 const hrsOf=(a,b,br)=>{if(!a||!b)return null;const[ah,am]=a.split(':').map(Number),[bh,bm]=b.split(':').map(Number);let m=(bh*60+bm)-(ah*60+am);if(m<=0)m+=1440;m-=(+br||0);return Math.max(0,Math.round(m/6)/10)};
@@ -2193,7 +2193,9 @@ document.addEventListener('focusout',ev=>{if(ev.target.dataset&&ev.target.datase
 const studyRoom=()=>`<div class="card sroom"><h3>${t('srT')}</h3><p class="label">${t('srSub')}</p><div class="srgrid"><a href="#focus"><b>${t('focus')}</b><span>${t('srFocus')}</span></a><a href="#focus"><b>${t('musT')}</b><span>${MUS.on?t('tracks')[MUS.on]:t('srMusic')}</span></a><a href="#snotes"><b>${t('snT')}</b><span>${t('snCards',(S.sn||[]).reduce((a,x)=>a+(x.cards||[]).length,0))}</span></a><a href="#study"><b>${t('study')}</b><span>${t('srTT')}</span></a></div></div>`;
 const _vLearn=V.learn;V.learn=()=>_vLearn().replace('<div class="grid">',studyRoom()+'<div class="grid" style="margin-top:20px">');
 
-const _vAbout=V.about;V.about=()=>_vAbout()+`<a class="card eco-link" href="#ecosystem"><div><h3>${t('ecoT')}</h3><p class="label">${t('ecoTeaser')}</p></div><span aria-hidden="true">›</span></a>`;
+const ecoAreasHTML=()=>`<div class="eco">${AREAKEYS.map(a=>`<div class="card"><span class="aico area-${a}">${ico(a)}</span><h3>${areaName(a)}</h3><p>${t('e_'+a)}</p><ul class="feat">${t('f_'+a).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="pill" href="#${AREAS[a].home}">${t('openArea')}</a></div>`).join('')}</div>`;
+const ecoNextHTML=()=>`<div class="eco">${t('nextList').map(x=>`<div class="card soon"><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p><p class="label">${t('planned2')}</p></div>`).join('')}</div>`;
+const _vAbout=V.about;V.about=()=>_vAbout().replace('<a href="#about-design"',`<a href="#about-eco" class="ghost" style="display:inline-flex;align-items:center;background:var(--paper);color:var(--ink);text-decoration:none">${t('ecoT')}</a><a href="#about-design"`).replace('<section id="about-design">',`<section id="about-eco"><h2>${t('ecoT')}</h2><div class="card"><p class="quote">${t('ecoLead')}</p><p class="label" style="margin-top:12px">${t('ecoOne')}</p></div><h3 style="margin:24px 0 12px">${t('ecoNow')}</h3>${ecoAreasHTML()}<h3 style="margin:24px 0 12px">${t('ecoNext')}</h3>${ecoNextHTML()}<div class="card" style="margin-top:20px"><h3>${t('ecoPromise')}</h3><p>${t('ecoPromiseX')}</p></div></section>\n<section id="about-design">`);
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{
 const o=e.target.closest('[data-open]');if(o){cur=o.dataset.open;}
