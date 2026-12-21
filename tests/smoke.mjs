@@ -1,7 +1,7 @@
 // Smoke test: sign up, finish onboarding, open every main view in every language, fail on console errors or "undefined".
 import { chromium } from 'playwright';
 const base = process.env.BASE || 'http://localhost:8765/';
-const views = ['hub','design','journal','dashboard','today','week','month','finance','shifts','creative','settings','profile','guide','about','ecosystem','store','learn','focus','legal','pdfp'];
+const views = ['hub','design','journal','dashboard','today','week','month','finance','shifts','creative','settings','profile','guide','about','ecosystem','store','learn','focus','legal','pdfp','help'];
 const langs = ['en','de','id','es','fr','it','pt','tr','zh','ja','ko'];
 const b = await chromium.launch(); const errs = []; const bad = [];
 for (const vp of [{width:390,height:844},{width:1280,height:860}]) {
