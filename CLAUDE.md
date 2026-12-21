@@ -10,7 +10,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Third-party code only with a free licence and its licence file next to it (PDF.js in `lib/pdfjs/`, Apache 2.0, loaded only when the PDF planner opens).
 
 ## Structure
-- Three worlds: PFLEGIORA Design (Journal, Planner, Scrapbook), PFLEGIORA Lernen (nursing; shown automatically for nursing/healthcare/medical roles, switchable in Settings), PFLEGIORA App (settings, backup, guide, about).
+- Three worlds: PFLEGIORA Design (Journal, Planner, Scrapbook), PFLEGIORA Lernen (open to everyone: subjects, notes, books, focus; nursing parts by role: nursing = full, health/medical = partial, others = locked but visible with an explanation; can be hidden in Settings), PFLEGIORA App (settings, backup, guide, about).
 - Scrapbook style: trendy, colourful, elegant college look. Never childish/kindergarten.
 - Journal: classic and calm. Planner: all-in-one and essential.
 
