@@ -24,3 +24,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 
 ## Checks
 - `tests/smoke.mjs` runs on every push (GitHub Actions "App check"): every main view in every language at phone and desktop size, no console errors, no "undefined".
+
+## Account sync (v2.35)
+- Supabase project `fmffksbxgmdhlhfvfjeu` (Frankfurt, free plan; never enable a paid plan without the owner). Table `vaults`, RPC `push_vault`, private bucket `vault`, edge function `account` (sign-up, delete).
+- Only encrypted data is uploaded. The key comes from the password and never leaves the device; the server gets a separately derived sign-in value. Never add anything that sends readable planner data, the password or the key.
+- New settings that belong to one device only go into `DEV` in the sync block; everything else in `S` syncs by itself. Give list items an `id`, so that edits from two devices can be merged.
