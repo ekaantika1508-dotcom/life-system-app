@@ -1,5 +1,5 @@
 const MEDIA='lifesystem-media';
-const CACHE='lifesystem-v2.42.0';
+const CACHE='lifesystem-v2.43.0';
 const ASSETS=['./','fonts/permanent-marker-latin-400-normal.woff2','fonts/pacifico-latin-400-normal.woff2','fonts/shadows-into-light-latin-400-normal.woff2','fonts/bebas-neue-latin-400-normal.woff2','fonts/fredoka-latin-600-normal.woff2','index.html','data/glossary-langs.json','manifest.webmanifest','favicon.svg','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png',
 'fonts/cormorant-garamond-latin-500-normal.woff2','fonts/cormorant-garamond-latin-600-normal.woff2','fonts/cormorant-garamond-latin-500-italic.woff2',
 'fonts/inter-latin-400-normal.woff2','fonts/inter-latin-500-normal.woff2','fonts/inter-latin-600-normal.woff2','fonts/inter-latin-ext-400-normal.woff2','fonts/inter-latin-ext-500-normal.woff2','fonts/inter-latin-ext-600-normal.woff2','fonts/cormorant-garamond-latin-ext-500-normal.woff2','fonts/cormorant-garamond-latin-ext-600-normal.woff2','fonts/cormorant-garamond-latin-ext-500-italic.woff2','fonts/playfair-display-latin-600-normal.woff2','fonts/lora-latin-500-normal.woff2','fonts/lora-latin-600-normal.woff2','fonts/nunito-latin-400-normal.woff2','fonts/nunito-latin-600-normal.woff2','fonts/atkinson-hyperlegible-latin-400-normal.woff2','fonts/atkinson-hyperlegible-latin-700-normal.woff2','fonts/caveat-latin-500-normal.woff2','fonts/caveat-latin-ext-500-normal.woff2'];
@@ -22,3 +22,6 @@ if(r.method!=='GET'||u.origin!==location.origin||u.pathname.includes('/video/')|
 e.respondWith(caches.open(CACHE).then(c=>c.match(r,{ignoreSearch:true})).then(hit=>{if(hit&&/\.(woff2|png|svg)$/.test(u.pathname))return hit;
 if(r.mode==='navigate')return hit||fetch(r).catch(()=>caches.match('index.html'));
 const net=fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(CACHE).then(c=>c.put(r,cp))}return res}).catch(()=>hit||caches.match('index.html'));return hit||net}))});
+/* timer notifications: same text format as declarative web push, which Safari shows by itself */
+self.addEventListener('push',e=>{let n={};try{n=e.data.json().notification||{}}catch(x){}e.waitUntil(self.registration.showNotification(n.title||'The Life System',{body:n.body||'',tag:n.tag||'timer',lang:n.lang,icon:'icons/icon-192.png',renotify:true}))});
+self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(cs=>{for(const c of cs)if('focus' in c)return c.focus();return self.clients.openWindow('./#focus')}))});

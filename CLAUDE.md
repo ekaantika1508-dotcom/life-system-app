@@ -46,3 +46,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Every password field gets the "Show password" switch by itself (observer in the v2.42 block).
 - Daily thoughts and one-minute stories (`M42`: s study, w work, c care, f family, g general) are our own texts and labelled as made up. Quotes by real people only if they are public domain and the source is certain.
 - On iPhone and iPad as a Home Screen app, the system blurs a strip at the top: controls there must sit below `--edge` (v2.41.1).
+
+## Timer notifications (v2.43)
+- Web push at the end of focus and break: edge function `timer` (Supabase), tables `push_timers`, `push_conf` (VAPID keys, never expose), `push_rate`, cron job `timer-push` every 10 seconds. The server gets only the push address, the end times and the language, and deletes the row when the timer is finished or cancelled.
+- The timer itself survives closing the app (`localStorage['ls27-timer']`); `ls27-push` marks a device with notifications on. Then the local "hidden" notification is skipped, so that nobody gets two.
+- The payload uses the Declarative Web Push format; `sw.js` shows the same payload in other browsers.
+- Home Screen web apps on iOS have no Live Activities and no picture-in-picture: do not promise a running countdown outside the app.
