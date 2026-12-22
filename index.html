@@ -3041,7 +3041,7 @@ if(x.id==='crText'||x.id==='crFs'||x.id==='crOp'){render();return}
 if(x.id==='crPhoto'&&x.files&&x.files.length){const pg=page();for(const f of x.files){try{const r=await fileToPhoto(f),id=uid();await phStore(id,r.url);const _s=selEl(),slot=_s&&_s.type==='photo'&&!_s.ph?_s:pg.els.find(e=>e.type==='photo'&&!e.ph&&!e.lk);if(slot){snap();slot.ph=id;CRS.sel=slot.id;touchP();render();continue}const w=pg.w*.55,h=w*r.h/r.w;addEl({type:'photo',ph:id,fr:'polaroid',w,h:h*1.12,r:(Math.random()*8-4)|0})}catch(e){showToast(t('photoErr'))}}x.value='';return}});
 
 /* ----- v2.0: shift details, class timetable, app updates ----- */
-const APPV='2.47.0';
+const APPV='2.47.1';
 const SHDEF={M:['06:00','14:30'],A:['13:30','22:00'],N:['21:00','07:30']};
 const shTimes=k=>{const o=shOwn(k);return o?[o.s||'',o.e||'']:(S.shT&&S.shT[k])||['','']};const shBr=k=>shOwn(k)?.b??S.shB??30;
 const hrsOf=(a,b,br)=>{if(!a||!b)return null;const[ah,am]=a.split(':').map(Number),[bh,bm]=b.split(':').map(Number);let m=(bh*60+bm)-(ah*60+am);if(m<=0)m+=1440;m-=(+br||0);return Math.max(0,Math.round(m/6)/10)};
