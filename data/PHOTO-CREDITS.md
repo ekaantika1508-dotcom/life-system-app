@@ -969,3 +969,107 @@ The seasonal lo-fi tracks are generated in the app. Carols and the Vivaldi theme
 | Nigerian dwarf goat (`ma_z_goat`) | [link](https://www.si.edu/object/nzp_NZP-20190905_166CPM) | Connor Padraic Mallon, Smithsonian's National Zoo | CC0 |
 | Alpaca (`ma_z_alpaca`) | [link](https://www.si.edu/object/nzp_NZP-20090127-1095MM) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |
 | Alpaca (`ma_z_alpacas`) | [link](https://www.si.edu/object/nzp_NZP-20071211-117MM) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |
+
+## Added in v2.44.0 (`nature1.json`, `nature2.json`)
+
+Nature and European seasons. Works from Cooper Hewitt and the Smithsonian American Art Museum, released as CC0 by the Smithsonian, and plates by Ernst Haeckel and Otto Wilhelm Thomé in the public domain from Wikimedia Commons. PFLEGIORA only cut them out, cropped them or gave them a torn paper edge. Naming an artist or a museum does not mean that they endorse this app.
+
+`tapes.json`: paper texture, creases and printed patterns are original; fabrics, lace, ribbons and pressed plants come from the museum pieces already listed in this file (`mu_*`, `hb_*`, `sf_*`, `ma_*`), cropped to strips.
+
+| Work | Source | Artist | Licence |
+|---|---|---|---|
+| Illustration Quercus robur0 (`ma_n_oak`) | [link](https://commons.wikimedia.org/wiki/File:Illustration_Quercus_robur0.jpg) | O. W. Thomé, 1885 | Public domain |
+| Illustration Castanea sativa0 (`ma_n_chestnut`) | [link](https://commons.wikimedia.org/wiki/File:Illustration_Castanea_sativa0.jpg) | O. W. Thomé, 1885 | Public domain |
+| (Untitled--Study of Mushrooms) (`ma_n_mushrooms`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26503) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Br | CC0 |
+| Still Life with Grapes (`ma_n_grapes2`) | [link](https://americanart.si.edu/collections/search/artwork/?id=31980) | Edwin Deakin, born Sheffield, England 1838-died Berkeley, CA 1923 | CC0 |
+| Double Tulips, Plate 54 from A. C. Van Eeden's "Flora of Haarlem" (`ma_n_tulip1`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/128798) | Arentine H. Arendsen, Dutch, 1836 - 1915; A. C. van Eeden & Co, Dutch, | CC0 |
+| Late Tulips / Bybloemen or Violets (`ma_n_tulip2`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/128790) | Cooper Hewitt | CC0 |
+| Hyacinth, Duke of Wellington, Plate from Edward George Henderson's "Th (`ma_n_hyacinth1`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/128787) | E. G. Henderson and Son, English, ca. 1859 - 1886; James Andrews, Brit | CC0 |
+| Hyacinths: I.S.R. Gigantea and Général Pelissier, Plate 115 from A. C. (`ma_n_hyacinth3`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/128816) | Arentine H. Arendsen, Dutch, 1836 - 1915; G. Severeyns, Belgian, activ | CC0 |
+| Bergamot (or Bee Baum) (`ma_n_bergamot`) | [link](https://americanart.si.edu/collections/search/artwork/?id=23459) | Austa Densmore Sturdevant, born Blooming Valley, PA 1855-died Kingston | CC0 |
+| Hyacinths, S.B. King of the BLues and S.W. Madame Van Der Hoop, Plate  (`ma_n_hyacinth2`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/128810) | Arentine H. Arendsen, Dutch, 1836 - 1915; G. Severeyns, Belgian, activ | CC0 |
+| May Cherries (`ma_n_maycherry`) | [link](https://americanart.si.edu/collections/search/artwork/?id=11361) | Bertha E. Jaques, born Covington, OH 1863-died Chicago IL 1941 | CC0 |
+| Illustration Leontopodium alpinum0 (`ma_n_edelweiss`) | [link](https://commons.wikimedia.org/wiki/File:Illustration_Leontopodium_alpinum0.jpg) | O. W. Thomé, 1885 | Public domain |
+| Illustration Vitis vinifera0 (`ma_n_grape`) | [link](https://commons.wikimedia.org/wiki/File:Illustration_Vitis_vinifera0.jpg) | O. W. Thomé, 1885 | Public domain |
+| Illustration Lavandula angustifolia0 (`ma_n_lavender`) | [link](https://commons.wikimedia.org/wiki/File:Illustration_Lavandula_angustifolia0.jpg) | O. W. Thomé, 1885 | Public domain |
+| Illustration Fragaria vesca0 (`ma_n_strawb`) | [link](https://commons.wikimedia.org/wiki/File:Illustration_Fragaria_vesca0.jpg) | O. W. Thomé, 1885 | Public domain |
+| Illustration Prunus avium0 (`ma_n_cherry`) | [link](https://commons.wikimedia.org/wiki/File:Illustration_Prunus_avium0.jpg) | O. W. Thomé, 1885 | Public domain |
+| Illustration Asparagus officinalis0 (`ma_n_asparagus`) | [link](https://commons.wikimedia.org/wiki/File:Illustration_Asparagus_officinalis0.jpg) | O. W. Thomé, 1885 | Public domain |
+| Lemons and Lemon Blossoms in a Basket (`ma_n_lemons`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39158) | Cooper Hewitt | CC0 |
+| Scallop Shell (`ma_n_shellgold`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/178777) | Cooper Hewitt | CC0 |
+| Snail Shell (`ma_n_snailgold`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/179032) | Cooper Hewitt | CC0 |
+| Bunch of grapes (`ma_n_grapeglass`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/42278) | Cooper Hewitt | CC0 |
+| Ornament, Christmas tree (`ma_n_xhouse`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114836) | Cooper Hewitt | CC0 |
+| Ornament, Christmas tree (`ma_n_xginger`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114843) | Cooper Hewitt | CC0 |
+| Haeckel Asteridea (`ma_n_starf1`) | [link](https://commons.wikimedia.org/wiki/File:Haeckel_Asteridea.jpg) | Ernst Haeckel, 1904 | Public domain |
+| Haeckel Asteridea (`ma_n_starf2`) | [link](https://commons.wikimedia.org/wiki/File:Haeckel_Asteridea.jpg) | Ernst Haeckel, 1904 | Public domain |
+| Haeckel Asteridea (`ma_n_starf3`) | [link](https://commons.wikimedia.org/wiki/File:Haeckel_Asteridea.jpg) | Ernst Haeckel, 1904 | Public domain |
+| Haeckel Discomedusae 8 (`ma_n_jelly1`) | [link](https://commons.wikimedia.org/wiki/File:Haeckel_Discomedusae_8.jpg) | Ernst Haeckel, 1904 | Public domain |
+| Shells and Moth (`ma_n_shellsink`) | [link](https://americanart.si.edu/collections/search/artwork/?id=8479) | Mary Fornance, born 1847-died Germantown, PA 1937 | CC0 |
+| Insects (`ma_n_insects`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17806) | Cooper Hewitt | CC0 |
+| Butterflies and Other Insects (`ma_n_butterflies`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17818) | Cooper Hewitt | CC0 |
+| Christmas Greeting (`ma_n_xmark`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/128966) | Cooper Hewitt | CC0 |
+| Oak Leaf and Orange Peel (`ma_n_xquilt`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/57865) | Cooper Hewitt | CC0 |
+| Sandy Beach with Breakers (`ma_n_beach1`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/24040) | Winslow Homer, American, 1836–1910 | CC0 |
+| Beach of Bass Rocks, Gloucester, Massachusetts (`ma_n_beach2`) | [link](https://americanart.si.edu/collections/search/artwork/?id=20681) | F. K. M. Rehn, born Philadelphia, PA 1848-died Magnolia, MA 1914 | CC0 |
+| Cape Cod, Sand Dune (`ma_n_dunes`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10042) | Herman Hartwich, born New York City 1853-died Munich, Germany 1926 | CC0 |
+| Lighthouse Beach, Annisquam (`ma_n_lighthouse`) | [link](https://americanart.si.edu/collections/search/artwork/?id=12738) | H. Bolton Jones, born Baltimore, MD 1848-died New York City 1927 | CC0 |
+| Morning on the Shore (`ma_n_shore`) | [link](https://americanart.si.edu/collections/search/artwork/?id=963) | Edward Mitchell Bannister, born St. Andrews, New Brunswick, Canada 182 | CC0 |
+| At the seashore in Mantoloking (`ma_n_ship`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/75894) | Howard Russell Butler, American, 1856 - 1934 | CC0 |
+| The Shore at Kativigh, Holland (`ma_n_dutchshore`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/78680) | Whitney Warren Jr., American, 1864–1943 | CC0 |
+| The Sea (`ma_n_sea1`) | [link](https://americanart.si.edu/collections/search/artwork/?id=17762) | Edward Moran, born Bolton, England 1829-died New York City 1901 | CC0 |
+| Maine Coast (`ma_n_rocks`) | [link](https://americanart.si.edu/collections/search/artwork/?id=6976) | Paul Dougherty, born Brooklyn, NY 1877-died Palm Springs, CA 1947 | CC0 |
+| Sunrise over Fishing Waters--Maine (`ma_n_sunrise`) | [link](https://americanart.si.edu/collections/search/artwork/?id=18867) | William E. Norton, born Boston, MA 1843-died New York City 1916 | CC0 |
+| Sunset by the Coast (`ma_n_coastnight`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10771) | William Fowler Hopson, born Watertown, CT 1849-died New Haven, CT 1935 | CC0 |
+| Study of waves (`ma_n_waves1`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/108337) | William Trost Richards, American, 1833–1905 | CC0 |
+| Haeckel Discomedusae 8 (`ma_n_jelly`) | [link](https://commons.wikimedia.org/wiki/File:Haeckel_Discomedusae_8.jpg) | Ernst Haeckel, 1904 | Public domain |
+| Haeckel Actiniae (`ma_n_anemone`) | [link](https://commons.wikimedia.org/wiki/File:Haeckel_Actiniae.jpg) | Ernst Haeckel, 1904 | Public domain |
+| Haeckel Prosobranchia (`ma_n_shells`) | [link](https://commons.wikimedia.org/wiki/File:Haeckel_Prosobranchia.jpg) | Ernst Haeckel, 1904 | Public domain |
+| Mountains in Colorado (`ma_n_mount1`) | [link](https://americanart.si.edu/collections/search/artwork/?id=13575) | John Frederick Kensett, born Cheshire, CT 1816-died New York City 1872 | CC0 |
+| The White Mountains (`ma_n_mount2`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25431) | Unidentified; Thomas Moran, born Bolton, England 1837-died Santa Barba | CC0 |
+| Mountain Pool (`ma_n_mountpool`) | [link](https://americanart.si.edu/collections/search/artwork/?id=7605) | Robert S. Duncanson, born Fayette, NY 1821-died Detroit, MI 1872 | CC0 |
+| Landscape with Farm and Mountains (`ma_n_mountfarm`) | [link](https://americanart.si.edu/collections/search/artwork/?id=5033) | Charles Codman, born Portland, ME 1800-died Portland, ME 1842 | CC0 |
+| Overlook Mountain with Snow, Hudson, New York (`ma_n_mountsnow`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/22432) | Frederic Edwin Church, American, 1826–1900 | CC0 |
+| Wayside Inn Oaks in Spring (`ma_n_oaks`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10097) | Childe Hassam, born Dorchester, MA 1859-died East Hampton, NY 1935 | CC0 |
+| Trees along Stream in Fall (`ma_n_fallriver`) | [link](https://americanart.si.edu/collections/search/artwork/?id=20875) | William Trost Richards, born Philadelphia, PA 1833-died Newport, RI 19 | CC0 |
+| A North Woods Lake (`ma_n_lake`) | [link](https://americanart.si.edu/collections/search/artwork/?id=16374) | Homer Dodge Martin, born Albany, NY 1836-died St. Paul, MN 1897 | CC0 |
+| The Babbling Brook (`ma_n_brook`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10642) | William Henry Holmes, born Cadiz, OH 1846-died Royal Oak, MI 1933 | CC0 |
+| Meadow Brook (`ma_n_bigtree`) | [link](https://americanart.si.edu/collections/search/artwork/?id=9710) | Charles P. Gruppe, born Picton, Ontario, Canada 1860-died Rockport, MA | CC0 |
+| Cypress Trees, Chapultepec, Mexico (`ma_n_cypress`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/72075) | Samuel Colman, American, 1832–1920 | CC0 |
+| Haeckel Filicinae (`ma_n_ferns`) | [link](https://commons.wikimedia.org/wiki/File:Haeckel_Filicinae.jpg) | Ernst Haeckel, 1904 | Public domain |
+| Haeckel Basimycetes (`ma_n_fungi`) | [link](https://commons.wikimedia.org/wiki/File:Haeckel_Basimycetes.jpg) | Ernst Haeckel, 1904 | Public domain |
+| Vintage in the Mountains Near Rome (`ma_n_vintage`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/48993) | Bartolomeo Pinelli, Italian, 1781–1835 | CC0 |
+| Still Life with Fruit and Champagne (`ma_n_fruit`) | [link](https://americanart.si.edu/collections/search/artwork/?id=22098) | Helen Searle, born Burlington, VT 1830-died Jacksonville, IL 1884 | CC0 |
+| Lavender, Lavandula Labiate (`ma_n_lavblue`) | [link](https://americanart.si.edu/collections/search/artwork/?id=34274) | Bertha E. Jaques, born Covington, OH 1863-died Chicago IL 1941 | CC0 |
+| The Olive Trees of the Riviera (from the portfolio, Twenty Original (`ma_n_olive`) | [link](https://americanart.si.edu/collections/search/artwork/?id=5182) | Samuel Colman, born Portland, ME 1832-died New York City 1920; New Yor | CC0 |
+| Italy--The Mediterranean (`ma_n_medit`) | [link](https://americanart.si.edu/collections/search/artwork/?id=6912) | William de Leftwich Dodge, born Liberty, VA 1867-died New York City 19 | CC0 |
+| Windmills (`ma_n_mill1`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10702) | William Henry Holmes, born Cadiz, OH 1846-died Royal Oak, MI 1933 | CC0 |
+| Windmill, Zwyndrecht (`ma_n_mill2`) | [link](https://americanart.si.edu/collections/search/artwork/?id=131) | George Charles Aid, born Quincy, IL 1872-died Tryon, NC 1938 | CC0 |
+| (Landscape with Windmill) (`ma_n_mill3`) | [link](https://americanart.si.edu/collections/search/artwork/?id=17395) | C. F. William Mielatz, born Breddin, Germany 1864-died New York City 1 | CC0 |
+| The Windmill (`ma_n_mill4`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/5853) | Rembrandt Harmensz van Rijn, Dutch, 1606–1669 | CC0 |
+| Arranging the Tulips (`ma_n_tulipgirl`) | [link](https://americanart.si.edu/collections/search/artwork/?id=17301) | Gari Melchers, born Detroit MI 1860-died Falmouth, VA 1932 | CC0 |
+| The Strawberry Thief (`ma_n_thief`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/103355) | Morris & Co., London, England | CC0 |
+| Still Life of Cauliflower, Strawberries, and Turnips (`ma_n_berries`) | [link](https://americanart.si.edu/collections/search/artwork/?id=122803) | Peter Baumgras, born Hamburg, Germany 1837-died Chicago, IL 1904 | CC0 |
+| Pumpkins Among the Corn, from Scribner's Monthly, An Illustrated Magaz (`ma_n_pumpkins`) | [link](https://americanart.si.edu/collections/search/artwork/?id=37163) | Winslow Homer, born Boston, MA 1836-died Prout's Neck, ME 1910 | CC0 |
+| The Harvest Moon (`ma_n_harvestmoon`) | [link](https://americanart.si.edu/collections/search/artwork/?id=6756) | Charles Melville Dewey, born Lowville, NY 1849-died New York City 1937 | CC0 |
+| Field of Wheat Shock (`ma_n_wheat`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10657) | William Henry Holmes, born Cadiz, OH 1846-died Royal Oak, MI 1933 | CC0 |
+| Haystacks (`ma_n_haystack`) | [link](https://americanart.si.edu/collections/search/artwork/?id=23658) | Henry Ossawa Tanner, born Pittsburgh, PA 1859-died Paris, France 1937 | CC0 |
+| Christmas Greetings 1918 (`ma_n_xgreet`) | [link](https://americanart.si.edu/collections/search/artwork/?id=17192) | Mildred McMillen, born Chicago, IL 1884-died ca. 1940; Mildred McMille | CC0 |
+| The Sleigh Ride (`ma_n_xsleigh`) | [link](https://americanart.si.edu/collections/search/artwork/?id=27500) | William Wellstood, born Edinburgh, Scotland 1819-died New York City 19 | CC0 |
+| The Sleigh Ride, Albany, NY (`ma_n_xsleigh2`) | [link](https://americanart.si.edu/collections/search/artwork/?id=123256) | Thomas Van Zandt, born Albany, NY 1814-died Albany, NY 1886 | CC0 |
+| Chestnut Trees in Bloom (`ma_n_blossomtrees`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10647) | William Henry Holmes, born Cadiz, OH 1846-died Royal Oak, MI 1933 | CC0 |
+| Ipswich Prints: Willow tree and sunset clouds (`ma_n_willow`) | [link](https://americanart.si.edu/collections/search/artwork/?id=32574) | Arthur Wesley Dow, born Ipswich, MA 1857-died New York City 1922 | CC0 |
+| Apple Trees in Blossom (`ma_n_orchard`) | [link](https://americanart.si.edu/collections/search/artwork/?id=34349) | William B. Post, born New York City 1857-died Fryeburg, ME 1925 | CC0 |
+| Honeysuckle (`ma_n_honeysuckle`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/128491) | Cooper Hewitt | CC0 |
+| Thaxter's Garden (`ma_n_garden1`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10067) | Childe Hassam, born Dorchester, MA 1859-died East Hampton, NY 1935 | CC0 |
+| The Garden in Its Glory (`ma_n_garden2`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10075) | Childe Hassam, born Dorchester, MA 1859-died East Hampton, NY 1935 | CC0 |
+| A Corner of the Garden (`ma_n_garden3`) | [link](https://americanart.si.edu/collections/search/artwork/?id=13958) | Daniel Kotz, born South Bend, IN 1848-died Park Ridge, NJ 1933 | CC0 |
+| Roses (`ma_n_roses1`) | [link](https://americanart.si.edu/collections/search/artwork/?id=76507) | William Merritt Chase, born Williamsburg, IN 1849-died New York City 1 | CC0 |
+| Roses (`ma_n_roses2`) | [link](https://americanart.si.edu/collections/search/artwork/?id=23947) | Abbott Handerson Thayer, born Boston, MA 1849-died Dublin, NH 1921 | CC0 |
+| Roses (`ma_n_roses3`) | [link](https://americanart.si.edu/collections/search/artwork/?id=22362) | Walter Shirlaw, born Paisley, Scotland 1838-died Madrid, Spain 1909 | CC0 |
+| Study of Chestnut Tree Branches (`ma_n_chestnutbl`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/56424) | Sophia L. Crownfield, American, 1862–1929 | CC0 |
+| Apple Tree (Study for a Decorative Design) (`ma_n_appletree`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/19195) | Walter Shirlaw, American, b. Scotland, 1838–1909 | CC0 |
+| Capri (`ma_n_capri`) | [link](https://americanart.si.edu/collections/search/artwork/?id=34863) | Miner Kilbourne Kellogg, born Manlius Square, NY 1814-died Toledo, OH  | CC0 |
+| Beach Scene with People and Fishing Boats, Cullercoats, England (`ma_n_boats`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/18997) | Winslow Homer, American, 1836–1910 | CC0 |
+| A Merry Christmas (`ma_n_xmerry`) | [link](https://americanart.si.edu/collections/search/artwork/?id=9913) | Thomas Handforth, born Tacoma, WA 1897-died Los Angeles, CA 1948 | CC0 |
+| Study, Tree, Santa Barbara, California (`ma_n_treeink`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/71974) | Samuel Colman, American, 1832–1920 | CC0 |

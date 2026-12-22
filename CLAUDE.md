@@ -52,3 +52,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - The timer itself survives closing the app (`localStorage['ls27-timer']`); `ls27-push` marks a device with notifications on. Then the local "hidden" notification is skipped, so that nobody gets two.
 - The payload uses the Declarative Web Push format; `sw.js` shows the same payload in other browsers.
 - Home Screen web apps on iOS have no Live Activities and no picture-in-picture: do not promise a running countdown outside the app.
+
+## Theme kits, example pages and realistic tapes (v2.44)
+- Every scrapbook theme has a kit `K` in the v2.44 block (pictures, plants, objects, papers). 32 layouts `LY` turn each kit into example pages with the keys `h_<theme>_<0-31>`. A new theme needs a kit, `TPAL`, `darkAcc`, tapes in `TT` and texts in 11 languages.
+- Realistic tapes: `data/tapes.json` (`tp`: 120 px high tiles that repeat sideways), used as `pt:'R'+key`. Groups tgBloom, tgPat, tgLace, tgWashi, tgPaper. Fabrics, lace and plants only from pieces already credited in `data/PHOTO-CREDITS.md`.
+- Classics (`cl*`): own arrangements of works by composers dead for more than 100 years, never a recording.
