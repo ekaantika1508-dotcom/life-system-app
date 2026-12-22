@@ -40,3 +40,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 ## Animals and seasonal lo-fi (v2.41)
 - `data/animals*.json` (`ma_z_*`): Smithsonian CC0 (National Zoo photos, Cooper Hewitt, SAAM, NMAA) and a few public-domain plates. Leave out works whose artist is unknown to have died more than 70 years ago unless the holder released them as CC0.
 - Each season and Christmas has its typical animals and plants (`SEA` in the v2.41 block) and its own lo-fi tracks (`ST_` in the music block, `MG.mgSeason`). Melodies must be original or by composers dead for more than 70 years, always in our own arrangement, never a recording.
+
+## Own shift types and Lernen by role (v2.42)
+- Own shift types live in `S.shc` (`{id,n,s,e,b,c}`) and are used in `S.shifts` / `S.rot` as `c_`+id. `SH` is a Proxy that lists them next to the built-in types: use `shWork(k)`, `shTimes(k)`, `shBr(k)` and `shn(k)`, never a hard-coded M/A/N list. A type that is still used on a day is only hidden (`x:1`).
+- Every password field gets the "Show password" switch by itself (observer in the v2.42 block).
+- Daily thoughts and one-minute stories (`M42`: s study, w work, c care, f family, g general) are our own texts and labelled as made up. Quotes by real people only if they are public domain and the source is certain.
+- On iPhone and iPad as a Home Screen app, the system blurs a strip at the top: controls there must sit below `--edge` (v2.41.1).
