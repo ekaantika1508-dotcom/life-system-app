@@ -69,3 +69,20 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Ready-made plans write real to-dos (`id` starts with `S.plx.id`), undo removes only open ones.
 - Developer view: seven taps on the version card in Settings set `S.dev`; then every group's tools are open (`tier()` = 2, `hid()` = false). New role-based tools must respect `S.dev`. Never use it for paid content.
 - Bookshelf `S.L.lbooks` `{id,t,au,s,p,n,r,nt,u}`. Book ideas `B46`: title and author only. Never add covers, blurbs, quotes, ratings or affiliate links; Project Gutenberg only for the flag "older book", as a link to a search page, never to a file.
+
+## Everything stays in step (owner rule)
+- Every release updates, in the same commit and in 11 languages: guide (`gSteps` + video), start questions if they are affected, "About us" with vision and mission (`AB47` block: `e_*`, `f_*`, `visionX`, `mission`, `dMission`, `forWho`), the ecosystem page (same keys), help search and FAQ, what's-new entry and `DVL`. Read the About page once per release and correct what is no longer true.
+- Links only to official, clearly named sources; books only to publisher, library, open textbook project or shop. Never pirated copies.
+
+## Developer button (v2.47)
+- `S.devb` marks the owner's account (seven taps on the version card in Settings, once; it syncs). Only then the button `#dvBtn` shows on every page and `#dev` opens. Never show it to anyone else; everyone else gets the parts that fit their role and changes the role in Settings or `#fit`.
+- EVERY release: add its changes at the top of `DVL` in the dev block (`n` new, `c` changed, page, de, en, id), and check whether the start questions (`qs`, `FITQ`, view `#fit`) need a new or changed question, together with the guide.
+- "View as" keeps the owner's own answers in `S.dvp` and puts them back.
+
+## Nursing library (v2.47)
+- View `#plib`, only for nursing workers and nursing students (`TIERX()===2`, so also `S.dev`); for everyone else it stays out of the menus. Texts in `data/pflege.json` (`law`, `std`, `med`, `mea`, `pln`, `sis`, `src`, `news`), always `German|English|Indonesian`; the interface is in 11 languages.
+- Own wording only. Never copy texts from DNQP, Rote Liste, Fachinformationen, package leaflets or textbooks: title, edition year, our own short explanation and a link. Never give doses. Do not link patienteninfo-service.de (private, non-commercial use only).
+- Links only to the rights holder's own or an official page that is free to read. No affiliate links, no logos, no hint at a partnership.
+- Check the edition years of the expert standards and the laws at least twice a year (DNQP overview PDF, gesetze-im-internet.de) and update the date in the note `X47[lang][4]`.
+- Care plans `S.L.npl` `{id,p,pr,rs,z,m,d,e}`: initials only, encrypted like everything else. Own notes `S.pln[key]`.
+- News: `.github/workflows/pflege-news.yml` runs `tools/pflege-news.mjs` every morning, which writes only title, date and link of nursing items from the RSS feed of the German health ministry to `data/pflege-news.json`.
