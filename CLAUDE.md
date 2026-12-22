@@ -61,3 +61,11 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 ## Shopping and spending (v2.45)
 - The list is `S.L.grocery` (`{id,t,a,q,c,d,p,bd}`: estimate, quantity, category, bought, paid price each, date). A bought item with a price has exactly one expense `x`+id in `S.L['var|YYYY-MM']` (`link(e)` keeps both in step). Clearing bought items keeps the expenses.
 - Expenses carry `c` (category key) and `dt`. `S.shm` remembers category and last price per name. Never count an item without a price.
+
+## The app fits its user (v2.46)
+- `S.me` = `{q,f,x,g,lm,only,d,no}`: answered, fields (index in `X46[lang].f`, at most 2), free text, goals, `l` learn / `r` read / `b` both, hide sections that do not fit, day answered, "later". `lm()` falls back to the role. View `#fit`; the same questions are in the onboarding (`FITQ`).
+- `hid(k)` leaves sections out of the menus only (getter on `GROUPS[i][1]`). Data, links and search keep working. A new planner section that suits only some people needs a rule there.
+- A field has: name, 5 subjects, 2 tips, 2 thoughts, story title, story (made up by us). A new field needs all of it in 11 languages.
+- Ready-made plans write real to-dos (`id` starts with `S.plx.id`), undo removes only open ones.
+- Developer view: seven taps on the version card in Settings set `S.dev`; then every group's tools are open (`tier()` = 2, `hid()` = false). New role-based tools must respect `S.dev`. Never use it for paid content.
+- Bookshelf `S.L.lbooks` `{id,t,au,s,p,n,r,nt,u}`. Book ideas `B46`: title and author only. Never add covers, blurbs, quotes, ratings or affiliate links; Project Gutenberg only for the flag "older book", as a link to a search page, never to a file.
