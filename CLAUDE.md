@@ -30,3 +30,6 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Only encrypted data is uploaded. The key comes from the password and never leaves the device; the server gets a separately derived sign-in value. Never add anything that sends readable planner data, the password or the key.
 - New settings that belong to one device only go into `DEV` in the sync block; everything else in `S` syncs by itself. Give list items an `id`, so that edits from two devices can be merged.
 - Forgotten password (v2.36): the recovery code lives only in the encrypted data (`S.rk`) and with the person. The box in `localStorage['ls27-rec']` / table `recovery` holds the key and the sign-in value locked with that code. Whenever the key changes, `mkBox()` must run, otherwise the code stops working.
+
+## Theme colours (v2.38)
+- `TPAL` in the v2.38 block: one palette per scrapbook theme (background, paper, accent, book cover, 10 colours). `darkAcc` holds the accents for dark mode. A new theme needs an entry in both, with at least 4.5:1 contrast for text. A project keeps its theme in `p.mood`.
