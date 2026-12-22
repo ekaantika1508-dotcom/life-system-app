@@ -33,3 +33,6 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 
 ## Theme colours (v2.38)
 - `TPAL` in the v2.38 block: one palette per scrapbook theme (background, paper, accent, book cover, 10 colours). `darkAcc` holds the accents for dark mode. A new theme needs an entry in both, with at least 4.5:1 contrast for text. A project keeps its theme in `p.mood`.
+
+## Famous paintings (v2.40)
+- `data/famous*.json`: only artists dead for more than 70 years and works from before 1931, with source and licence in `data/PHOTO-CREDITS.md`. Leave out works held by Italian state museums (cultural-heritage claims). Never alter a painting beyond cropping, frame, torn edge or stamp shape, and never suggest that a museum endorses the app.

@@ -781,3 +781,49 @@ Flower watercolours, paintings and objects: Smithsonian Open Access (CC0), from 
 | Coffeepot (`sf_680`) | [link](https://www.si.edu/object/NMAH-AHB2014q060261) | Smithsonian National Museum of American History | CC0 |
 | Folding fan (`sf_618`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/24939) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
 | Jenny Lind Paper Doll Costume, Valentine from the opera "Die (`sf_599`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/106450) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+
+## Added in v2.40.0 (`famous.json`, `famous2.json`)
+
+Famous paintings. Every artist died more than 70 years ago and every work was made before 1931, so the paintings are in the public domain in the EU and the US. The photographs are faithful reproductions marked as public domain on Wikimedia Commons. PFLEGIORA added torn edges, gilt frames, stamp shapes, labels and colour cards; the paintings themselves are not altered beyond cropping. Naming an artist or a museum does not mean that they endorse this app.
+
+Gallery papers, tickets, floor plan, brush strokes and typed phrases (`jy_*`) are original PFLEGIORA artwork; the lettering uses Special Elite (Apache 2.0).
+
+| Painting | Source | Artist and year | Licence |
+|---|---|---|---|
+| The Starry Night (`ma_*_starry`) | [link](https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg) | Vincent van Gogh, 1889 | Public domain |
+| Almond Blossom (`ma_*_almond`) | [link](https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg) | Vincent van Gogh, 1890 | Public domain |
+| Sunflowers (`ma_*_sunfl`) | [link](https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg) | Vincent van Gogh, 1888 | Public domain |
+| Irises (`ma_*_irises`) | [link](https://commons.wikimedia.org/wiki/File:Irises-Vincent_van_Gogh.jpg) | Vincent van Gogh, 1889 | Public domain |
+| Café Terrace at Night (`ma_*_cafe`) | [link](https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg) | Vincent van Gogh, 1888 | Public domain |
+| The Bedroom (`ma_*_bedroom`) | [link](https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg) | Vincent van Gogh, 1888 | Public domain |
+| Wheat Field with Cypresses (`ma_*_wheat`) | [link](https://commons.wikimedia.org/wiki/File:Wheat-Field-with-Cypresses-%281889%29-Vincent-van-Gogh-Met.jpg) | Vincent van Gogh, 1889 | Public domain |
+| Starry Night Over the Rhône (`ma_*_rhone`) | [link](https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg) | Vincent van Gogh, 1888 | Public domain |
+| Impression, Sunrise (`ma_*_sunrise`) | [link](https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg) | Claude Monet, 1872 | Public domain |
+| Water Lilies (`ma_*_lilies`) | [link](https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg) | Claude Monet, 1906 | Public domain |
+| Bridge over a Pond of Water Lilies (`ma_*_bridge`) | [link](https://commons.wikimedia.org/wiki/File:Water-Lilies-and-Japanese-Bridge-%281897-1899%29-Monet.jpg) | Claude Monet, 1899 | Public domain |
+| Woman with a Parasol (`ma_*_parasol`) | [link](https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg) | Claude Monet, 1875 | Public domain |
+| Poppies (`ma_*_poppies`) | [link](https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg) | Claude Monet, 1873 | Public domain |
+| The Magpie (`ma_*_magpie`) | [link](https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg) | Claude Monet, 1868–69 | Public domain |
+| Girl with a Pearl Earring (`ma_*_pearl`) | [link](https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg) | Johannes Vermeer, c. 1665 | Public domain |
+| The Milkmaid (`ma_*_milk`) | [link](https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg) | Johannes Vermeer, c. 1660 | Public domain |
+| The Kiss (`ma_*_kiss`) | [link](https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg) | Gustav Klimt, 1908 | Public domain |
+| The Tree of Life (study) (`ma_*_tree`) | [link](https://commons.wikimedia.org/wiki/File:Klimt_-_Nine_Cartoons_for_the_Stoclet_Frieze-_Part_4%2C_Part_of_the_tree_of_life_%281910-11%29.jpg) | Gustav Klimt, 1910–11 | Public domain |
+| Portrait of Adele Bloch-Bauer I (`ma_*_adele`) | [link](https://commons.wikimedia.org/wiki/File:Gustav_Klimt_046.jpg) | Gustav Klimt, 1907 | Public domain |
+| The Great Wave off Kanagawa (`ma_*_wave`) | [link](https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg) | Katsushika Hokusai, c. 1831 | Public domain |
+| Wanderer above the Sea of Fog (`ma_*_wander`) | [link](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg) | Caspar David Friedrich, c. 1818 | Public domain |
+| The Hunters in the Snow (`ma_*_hunters`) | [link](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg) | Pieter Bruegel the Elder, 1565 | Public domain |
+| A Sunday on La Grande Jatte (`ma_*_jatte`) | [link](https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg) | Georges Seurat, 1884–86 | Public domain |
+| Luncheon of the Boating Party (`ma_*_boating`) | [link](https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg) | Pierre-Auguste Renoir, 1881 | Public domain |
+| Two Sisters (On the Terrace) (`ma_*_sisters`) | [link](https://commons.wikimedia.org/wiki/File:Renoir_-_The_Two_Sisters%2C_On_the_Terrace.jpg) | Pierre-Auguste Renoir, 1881 | Public domain |
+| The Swing (`ma_*_swing`) | [link](https://commons.wikimedia.org/wiki/File:Fragonard%2C_The_Swing.jpg) | Jean-Honoré Fragonard, c. 1767 | Public domain |
+| Paris Street; Rainy Day (`ma_*_rainy`) | [link](https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street%3B_Rainy_Day_-_Google_Art_Project.jpg) | Gustave Caillebotte, 1877 | Public domain |
+| Young Hare (`ma_*_hare`) | [link](https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg) | Albrecht Dürer, 1502 | Public domain |
+| The Scream (`ma_*_scream`) | [link](https://commons.wikimedia.org/wiki/File:Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg) | Edvard Munch, 1893 | Public domain |
+| Mona Lisa (`ma_*_mona`) | [link](https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg) | Leonardo da Vinci, c. 1503 | Public domain |
+| The Ballet Class (`ma_*_ballet`) | [link](https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Ballet_Class_-_Google_Art_Project.jpg) | Edgar Degas, c. 1874 | Public domain |
+| The Basket of Apples (`ma_*_apples`) | [link](https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg) | Paul Cézanne, c. 1893 | Public domain |
+| Ophelia (`ma_*_ophelia`) | [link](https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg) | John Everett Millais, 1851–52 | Public domain |
+| The Gleaners (`ma_*_gleaners`) | [link](https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg) | Jean-François Millet, 1857 | Public domain |
+| Fine Wind, Clear Morning (Red Fuji) (`ma_*_fuji`) | [link](https://commons.wikimedia.org/wiki/File:Fine_Wind%2C_Clear_Morning_by_Hokusai_%28Shimane_Art_Museum%29.jpg) | Katsushika Hokusai, c. 1831 | Public domain |
+| Carnation, Lily, Lily, Rose (`ma_*_carn`) | [link](https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Carnation%2C_Lily%2C_Lily%2C_Rose_-_Google_Art_Project.jpg) | John Singer Sargent, 1885–86 | Public domain |
+| Autumn (`ma_*_alp`) | [link](https://commons.wikimedia.org/wiki/File:Giuseppe_Arcimboldo_-_Autumn%2C_1573.jpg) | Giuseppe Arcimboldo, 1573 | Public domain |
