@@ -827,3 +827,145 @@ Gallery papers, tickets, floor plan, brush strokes and typed phrases (`jy_*`) ar
 | Fine Wind, Clear Morning (Red Fuji) (`ma_*_fuji`) | [link](https://commons.wikimedia.org/wiki/File:Fine_Wind%2C_Clear_Morning_by_Hokusai_%28Shimane_Art_Museum%29.jpg) | Katsushika Hokusai, c. 1831 | Public domain |
 | Carnation, Lily, Lily, Rose (`ma_*_carn`) | [link](https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Carnation%2C_Lily%2C_Lily%2C_Rose_-_Google_Art_Project.jpg) | John Singer Sargent, 1885–86 | Public domain |
 | Autumn (`ma_*_alp`) | [link](https://commons.wikimedia.org/wiki/File:Giuseppe_Arcimboldo_-_Autumn%2C_1573.jpg) | Giuseppe Arcimboldo, 1573 | Public domain |
+
+## Added in v2.41.0 (`animals.json`, `animals2.json`)
+
+Animals. Photographs from Smithsonian's National Zoo and pieces from Cooper Hewitt, the Smithsonian American Art Museum and the National Museum of Asian Art, all released as CC0 by the Smithsonian; a few old plates in the public domain come from Wikimedia Commons. PFLEGIORA only cut them out, cropped them or gave them a torn paper edge. Naming a photographer, an artist or a museum does not mean that they endorse this app.
+
+The seasonal lo-fi tracks are generated in the app. Carols and the Vivaldi theme are our own arrangements of compositions in the public domain.
+
+| Picture | Source | By | Licence |
+|---|---|---|---|
+| African Lion (`ma_z_lionsnow`) | [link](https://www.si.edu/object/nzp_NZP-20080117-316MM) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |
+| African Lion (`ma_z_lioncub`) | [link](https://www.si.edu/object/nzp_NZP-20110107-277MM) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |
+| African Lion (`ma_z_lionpride`) | [link](https://www.si.edu/object/nzp_NZP-20110524-140MM) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |
+| Sumatran Tiger (`ma_z_tiger`) | [link](https://www.si.edu/object/nzp_NZP-20110523-039MM) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |
+| Sumatran Tiger (`ma_z_tiger2`) | [link](https://www.si.edu/object/nzp_NZP-20091222-416MM) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |
+| Sumatran Tiger (`ma_z_tigercub`) | [link](https://www.si.edu/object/nzp_NZP-20040809-306JC) | Smithsonian Institution | CC0 |
+| Cheetah (`ma_z_cheetah`) | [link](https://www.si.edu/object/nzp_NZP-20140817-6602RG-000003) | Ronda Gregorio, Smithsonian's National Zoo | CC0 |
+| Cheetah (`ma_z_cheetahcub`) | [link](https://www.si.edu/object/nzp_NZP-20140817-6940RG) | Ronda Gregorio, Smithsonian's National Zoo | CC0 |
+| Clouded Leopard Cub (`ma_z_leopard`) | [link](https://www.si.edu/object/nzp_NZP-20190909_0625SP) | Shellie Pick, Smithsonian's National Zoo | CC0 |
+| Clouded Leopard Cub (`ma_z_leopardtree`) | [link](https://www.si.edu/object/nzp_NZP-20190904_0446SP) | Shellie Pick, Smithsonian's National Zoo | CC0 |
+| Giant Panda (`ma_z_panda`) | [link](https://www.si.edu/object/nzp_NZP-20050824-264JC) | Jessie Cohen, Smithsonian's National Zoo | CC0 |
+| Red Panda (`ma_z_redpanda`) | [link](https://www.si.edu/object/nzp_NZP-20070122-443MM) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |
+| Red Panda (`ma_z_redpandas`) | [link](https://www.si.edu/object/nzp_NZP-20080829-208MM) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |
+| Gant Panda Mei Xiang in the Grass (`ma_z_panda2`) | [link](https://www.si.edu/object/nzp_NZP-20190612_084CPM-000001) | Connor Padraic Mallon, Smithsonian's National Zoo | CC0 |
+| Asian Elephant (`ma_z_elephant`) | [link](https://www.si.edu/object/nzp_NZP-20180628-509SB) | Skip Brown, Smithsonian's National Zoo | CC0 |
+| Asian Elephant (`ma_z_elephant2`) | [link](https://www.si.edu/object/nzp_NZP-20160323-90AM) | Adam Mason, Smithsonian's National Zoo | CC0 |
+| Moyo the Grevy's Zebra (`ma_z_zebra`) | [link](https://www.si.edu/object/nzp_NZP-20190322_036CPM) | Connor Padraic Mallon, Smithsonian's National Zoo | CC0 |
+| Ring-tailed Lemur (`ma_z_lemurs`) | [link](https://www.si.edu/object/nzp_NZP-20181114-3891SB) | Skip Brown, Smithsonian's National Zoo | CC0 |
+| Slender-tailed Meerkat (`ma_z_meerkat`) | [link](https://www.si.edu/object/nzp_NZP-20180622-5488RP) | Roshan Patel, Smithsonian's National Zoo | CC0 |
+| Fennec Fox (`ma_z_fennec`) | [link](https://www.si.edu/object/nzp_NZP-20150503-5469CN) | Clyde Nishimura, FONZ Photo Club | CC0 |
+| American Bison (`ma_z_bison`) | [link](https://www.si.edu/object/nzp_NZP-20141105-012CPM) | Connor Mallon, Smithsonian's National Zoo | CC0 |
+| Asian Small-clawed Otter (`ma_z_otter`) | [link](https://www.si.edu/object/nzp_NZP-20070723-148MM) | Smithsonian's National Zoo, Mehgan Murphy | CC0 |
+| Asian Small-clawed Otter (`ma_z_otter2`) | [link](https://www.si.edu/object/nzp_NZP-20080409-395MM) | Smithsonian's National Zoo, Mehgan Murphy | CC0 |
+| Tiger's Head (`ma_z_tigerp`) | [link](https://americanart.si.edu/collections/search/artwork/?id=51105) | Abbott Handerson Thayer, born Boston, MA 1849-died Dublin, NH 1921 | CC0 |
+| Study of a Lion (`ma_z_lionink`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/10657) | Cooper Hewitt | CC0 |
+| Study of a Lion (`ma_z_lionink2`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/10655) | Cooper Hewitt | CC0 |
+| Studies of Lions, Plate 4 from "Cahier des Desseins Diverses Animeaux" (`ma_z_lioneng`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39096) | Jean-Baptiste Huet, French, 1745 – 1811 | CC0 |
+| Study of a Tiger (`ma_z_tigerink`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/10658) | Cooper Hewitt | CC0 |
+| African Lion (`ma_z_pridedrink`) | [link](https://www.si.edu/object/nzp_NZP-20141024-032CPM) | Connor Mallon, Smithsonian's National Zoo | CC0 |
+| Gray Seal (`ma_z_sealblue`) | [link](https://www.si.edu/object/nzp_NZP-20130515-1879AW) | Abby Wood, Smithsonian's National Zoo | CC0 |
+| Gaillardia Flower (`ma_z_gaillardia`) | [link](https://www.si.edu/object/nzp_NZP-20190422_003BSE) | Brian S. Evans, Smithsonian's National Zoo | CC0 |
+| Plains Coreopsis Flower (`ma_z_coreopsis`) | [link](https://www.si.edu/object/nzp_NZP-20190422_002BSE) | Brian S. Evans, Smithsonian's National Zoo | CC0 |
+| Sand Cat (`ma_z_sandcat`) | [link](https://www.si.edu/object/nzp_NZP-20140914-9105CN-000001) | Clyde Nishimura, FONZ Photo Club | CC0 |
+| Sand Cat (`ma_z_sandface`) | [link](https://www.si.edu/object/nzp_NZP-20140901-7385CN-000001) | Clyde Nishimura, FONZ Photo Club | CC0 |
+| Tabby's Kittens (`ma_z_kit3`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/136616) | Arnold Print Works, North Adams, MA, USA | CC0 |
+| Tabby's Kittens (`ma_z_kit5`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/136616) | Arnold Print Works, North Adams, MA, USA | CC0 |
+| Family of Rabbits (`ma_z_rabbits`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/25839) | Jean-Baptiste Huet, French, 1745 – 1811; Gilles Demarteau, Flemish, 17 | CC0 |
+| Cat and kitten (`ma_z_catstick`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/101319) | Cooper Hewitt | CC0 |
+| Rabbits and grasses (`ma_z_rabbitlac`) | [link](https://asia.si.edu/object/F1909.367/) | Attributed to Hon'ami Koetsu 本阿弥光悦 (1558-1637) | CC0 |
+| The Large Cat (`ma_z_bigcat`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/97906) | Cornelis Visscher, Netherlandish, 1629-1658 | CC0 |
+| Rabbit in the Moon (`ma_z_moonrabbit`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/147799) | Cooper Hewitt | CC0 |
+| Tabby's Kittens (`ma_z_kit7`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/136616) | Arnold Print Works, North Adams, MA, USA | CC0 |
+| Tabby's Kittens (`ma_z_kit8`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/136616) | Arnold Print Works, North Adams, MA, USA | CC0 |
+| Northern_Hare_Winter,_Lepus_Americanus,_Erxlebein,_Natural_S (`ma_z_whitehare`) | [link](https://commons.wikimedia.org/wiki/File:Northern_Hare_Winter%2C_Lepus_Americanus%2C_Erxlebein%2C_Natural_Size%2C_Winter_-_DPLA_-_7d62a0fe39ce109330d2f444e565d1fa.jpg) | Audubon, John James, 1785-1851 | Public domain |
+| Study of Cats (`ma_z_cats`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/19191) | Walter Shirlaw, American, b. Scotland, 1838–1909 | CC0 |
+| Three hares looking at the moon (`ma_z_hares`) | [link](https://asia.si.edu/object/F1916.535/) | National Museum of Asian Art | CC0 |
+| Fishing Cat (`ma_z_fishingcat`) | [link](https://www.si.edu/object/nzp_NZP-20110217-116MM) | Smithsonian's National Zoo, Mehgan Murphy | CC0 |
+| Caracal (`ma_z_caracal`) | [link](https://www.si.edu/object/nzp_NZP-20060822-136JC-000001) | Jessie Cohen, Smithsonian's Nati | CC0 |
+| Heads of Cats and Dogs (`ma_z_dogcat`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/25790) | Jean-Baptiste Huet, French, 1745 – 1811 | CC0 |
+| Phenakistiscope Disc with Cats and Donkey (`ma_z_catwheel`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/97519) | Cooper Hewitt | CC0 |
+| Cat (`ma_z_catbox`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/178938) | Cooper Hewitt | CC0 |
+| Illustration Viscum album0 (`ma_z_mistletoe`) | [link](https://commons.wikimedia.org/wiki/File:Illustration_Viscum_album0.jpg) | O. W. Thomé, 1885 | Public domain |
+| Illustration Ilex aquifolium0 (`ma_z_holly`) | [link](https://commons.wikimedia.org/wiki/File:Illustration_Ilex_aquifolium0.jpg) | O. W. Thomé, 1885 | Public domain |
+| Illustration Helleborus niger0 (`ma_z_xmasrose`) | [link](https://commons.wikimedia.org/wiki/File:Illustration_Helleborus_niger0.jpg) | O. W. Thomé, 1885 | Public domain |
+| Portraits of Two Grizzly Bears, From Life (`ma_z_bear1`) | [link](https://americanart.si.edu/collections/search/artwork/?id=4055) | George Catlin, born Wilkes-Barre, PA 1796-died Jersey City, NJ 1872 | CC0 |
+| White-tailed deer (`ma_z_deer2`) | [link](https://www.si.edu/object/nzp_NZP-20191021_053SB) | Skip Brown, Smithsonian's National Zoo | CC0 |
+| Burrowing Owl (`ma_z_owl`) | [link](https://www.si.edu/object/nzp_NZP-20100319-05MM) | Smithsonian Institution | CC0 |
+| Orange-Bellied Squirrel (`ma_z_squirrel`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/143832) | John James Audubon, 1780 – 1851; John T. Bowen, British, 1801–ca. 1856 | CC0 |
+| Eld's Deer (`ma_z_elddeer`) | [link](https://www.si.edu/object/nzp_NZP-20131103-751DR) | Dolores Reed, Smithsonian's National Zoo | CC0 |
+| Portraits of Two Grizzly Bears, From Life (`ma_z_bear2`) | [link](https://americanart.si.edu/collections/search/artwork/?id=4055) | George Catlin, born Wilkes-Barre, PA 1796-died Jersey City, NJ 1872 | CC0 |
+| Gray Wolf (`ma_z_wolf`) | [link](https://www.si.edu/object/nzp_NZP-20121218-8149BS) | Brittany Steff, Smithsonian's National Zoo | CC0 |
+| Burrowing Owl (`ma_z_owl2`) | [link](https://www.si.edu/object/nzp_NZP-20160219-069CTW) | Chris Wellner, Smithsonian's National Zoo | CC0 |
+| Stag at Echo Rock (`ma_z_stagsnow`) | [link](https://americanart.si.edu/collections/search/artwork/?id=9865) | Unidentified | CC0 |
+| White-tailed deer (`ma_z_deer`) | [link](https://www.si.edu/object/nzp_NZP-20191021_054SB) | Skip Brown, Smithsonian's National Zoo | CC0 |
+| Barred Owl (`ma_z_owlb`) | [link](https://www.si.edu/object/nzp_NZP-20160416-1109PAJ) | Pam Jenkins, Smithsonian's National Zoo | CC0 |
+| Townsend's Ground Squirrel (`ma_z_chip`) | [link](https://americanart.si.edu/collections/search/artwork/?id=2690) | John T. Bowen, born England ca. 1801-died ca. 1856; John James Audubon | CC0 |
+| Portraits of Two Grizzly Bears, From Life (`ma_z_bear5`) | [link](https://americanart.si.edu/collections/search/artwork/?id=4055) | George Catlin, born Wilkes-Barre, PA 1796-died Jersey City, NJ 1872 | CC0 |
+| Gray Wolf (`ma_z_wolf2`) | [link](https://www.si.edu/object/nzp_NZP-20121218-8303BS) | Brittany Steff, Smithsonian's National Zoo | CC0 |
+| American Beaver (`ma_z_beaver`) | [link](https://www.si.edu/object/nzp_NZP-20181031-151SB-000001) | Skip Brown, Smithsonian's National Zoo | CC0 |
+| Stag in Winter Landscape (`ma_z_stagwin`) | [link](https://americanart.si.edu/collections/search/artwork/?id=32566) | Unidentified | CC0 |
+| Deer Under a Large Tree (`ma_z_forest1`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/129115) | Cooper Hewitt | CC0 |
+| Black-tailed Prairie Dog (`ma_z_prairiedog`) | [link](https://www.si.edu/object/nzp_NZP-20160118-8872CN) | Clyde E Nishimura , FONZ Photo Club | CC0 |
+| Portraits of Two Grizzly Bears, From Life (`ma_z_bear3`) | [link](https://americanart.si.edu/collections/search/artwork/?id=4055) | George Catlin, born Wilkes-Barre, PA 1796-died Jersey City, NJ 1872 | CC0 |
+| Black-footed Ferret (`ma_z_ferret`) | [link](https://www.si.edu/object/nzp_NZP-20090828-273MM) | Smithsonian's National Zoo | CC0 |
+| A Stag Among Trees (`ma_z_forest2`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/129114) | Cooper Hewitt | CC0 |
+| Stag (`ma_z_stagbronze`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/139119) | Antoine Louis Barye, 1796 – 1875 | CC0 |
+| Study of stag head (`ma_z_stag1`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39545) | Kenyon Cox, American, 1856–1919 | CC0 |
+| Study of stag head (`ma_z_stag2`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39546) | Kenyon Cox, American, 1856–1919 | CC0 |
+| Design for Berlin Wool Work, Stag (`ma_z_stagwool`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/127556) | Thomas Wilhelm Meister | CC0 |
+| 2017-02_Archibald_Thorburn_-_Dormice (`ma_z_dormice`) | [link](https://commons.wikimedia.org/wiki/File:2017-02_Archibald_Thorburn_-_Dormice.jpg) | Archibald Thorburn (1860–1935) | Public domain |
+| Gray Wolf (`ma_z_wolfsnow`) | [link](https://www.si.edu/object/nzp_NZP-20180117-8429RP) | Roshan Patel , Smithsonian's National Zoo | CC0 |
+| Seated Bear, from a Set of Sixteen Views of Bears (`ma_z_bearetch1`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/120218) | Marcus de Bye, 1639 – 1690; Marcus Gheeraerts I, 1521 – 1590 | CC0 |
+| Recumbent Bear, from a Set of Sixteen Views of Bears (`ma_z_bearetch2`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/120217) | Marcus de Bye, 1639 – 1690; Marcus Gheeraerts I, 1521 – 1590 | CC0 |
+| Owl's Head (`ma_z_owlbox`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161780) | Cooper Hewitt | CC0 |
+| Deer (`ma_z_deerink`) | [link](https://asia.si.edu/object/F1904.223/) | Katsushika Hokusai 葛飾北斎 (1760-1849) | CC0 |
+| Black-and-White Mottled Bird on Tulip Stem, with Daffodils and Butterf (`ma_z_fb0`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39106) | Cooper Hewitt | CC0 |
+| Cardinal Grosbeak (`ma_z_cardinals`) | [link](https://americanart.si.edu/collections/search/artwork/?id=668) | John James Audubon, born Les Cayes, Haiti 1785-died New York City 1851 | CC0 |
+| American Flamingo (`ma_z_flamingo`) | [link](https://www.si.edu/object/nzp_NZP-20110624-399MM-000002) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |
+| Brown Bird with Red Head on Carnation Stem with Butterflies (`ma_z_fb8`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39124) | Cooper Hewitt | CC0 |
+| Grey and Coral Bird on Bouquet with Rose, Tulip, Daisies, and Forget-M (`ma_z_fb3`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39167) | Cooper Hewitt | CC0 |
+| Sparrow Hawk (`ma_z_hawks`) | [link](https://americanart.si.edu/collections/search/artwork/?id=2693) | John T. Bowen, born England ca. 1801-died ca. 1856; R. Bowen, n.d. | CC0 |
+| Blue Bird on Bouquet of Roses and Tulips, with Butterflies (`ma_z_fb5`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39101) | Cooper Hewitt | CC0 |
+| Roseate Spoonbill (`ma_z_spoonbill`) | [link](https://www.si.edu/object/nzp_NZP-20160226-359CTW) | Chris Wellner, Smithsonian's National Zoo | CC0 |
+| Pair of Brown Birds on Rose Stem with Butterfly and Spider (`ma_z_fb2`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39123) | Cooper Hewitt | CC0 |
+| Goose flying in front of the moon (`ma_z_goosemoon`) | [link](https://asia.si.edu/object/F1904.209/) | Katsushika Hokusai 葛飾北斎 (1760-1849) | CC0 |
+| Bird, Butterfly, and Pear (`ma_z_fb10`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39107) | Cooper Hewitt | CC0 |
+| North American Wood Duck (`ma_z_woodduck`) | [link](https://www.si.edu/object/nzp_NZP-20181031-148SB) | Skip Brown, Smithsonian's National Zoo | CC0 |
+| Bird on an Orange Branch, with Butterfly (`ma_z_fb4`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39099) | Cooper Hewitt | CC0 |
+| American Flamingo (`ma_z_flamingos`) | [link](https://www.si.edu/object/nzp_NZP-20090127-0422MM-000002) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |
+| Black Bird with Blossoms, Butterfly, and Red Ribbon (`ma_z_fb7`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39114) | Cooper Hewitt | CC0 |
+| Red-crowned Crane (`ma_z_craned`) | [link](https://www.si.edu/object/nzp_NZP-20140925-40953JA) | Smithsonian Institution | CC0 |
+| Bird with Tulip, Carnation, Butterflies, and Insect (`ma_z_fb11`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39116) | Cooper Hewitt | CC0 |
+| Crane (`ma_z_stork`) | [link](https://asia.si.edu/object/F1904.208/) | Katsushika Hokusai 葛飾北斎 (1760-1849) | CC0 |
+| Pink, Red, Blue, and Black Bird on Branch with Blossoms and Butterflie (`ma_z_fb9`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39109) | Cooper Hewitt | CC0 |
+| White-naped Crane (`ma_z_cranen`) | [link](https://www.si.edu/object/nzp_NZP-20170629-1241RP) | Roshan Patel, Smithsonian's National Zoo | CC0 |
+| Pair of Brown Birds on Bouquet with Tulip, Rose, and Snapdragons, with (`ma_z_fb6`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39119) | Cooper Hewitt | CC0 |
+| Bald Eagle (`ma_z_eagle`) | [link](https://www.si.edu/object/nzp_NZP-20131121-8630SS) | Steve Smiteman, Snithsonian's National Zoo | CC0 |
+| Gray Bird on Branch with Tulip, Snapdragons, and Forget-Me-Nots with B (`ma_z_fb1`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39111) | Cooper Hewitt | CC0 |
+| The Peacock (`ma_z_peacockw`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/60134) | Cooper Hewitt | CC0 |
+| The White Peacock (`ma_z_peacockh`) | [link](https://americanart.si.edu/collections/search/artwork/?id=33035) | Helen Hyde, born Lima, NY 1868-died Pasadena, CA 1919 | CC0 |
+| Barn Swallow (`ma_z_swallows`) | [link](https://americanart.si.edu/collections/search/artwork/?id=2052) | Julius Bien, born Naumberg, Germany 1826-died 1909; John James Audubon | CC0 |
+| Brown Pelican (`ma_z_pelican`) | [link](https://www.si.edu/object/nzp_NZP-20070831-071MM) | Smithsonian Institution | CC0 |
+| Whooping Crane (`ma_z_cranew`) | [link](https://www.si.edu/object/nzp_NZP-20110628-062MM) | Smithsonian Institution | CC0 |
+| Frigate Pelican, from the book Birds of America (`ma_z_swallowtail`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10112) | Robert Havell, Jr., born Reading, England 1793-died Tarrytown, NY 1878 | CC0 |
+| Two pheasants on a snow bank 雉図 (`ma_z_pheasants`) | [link](https://asia.si.edu/object/F1902.205/) | National Museum of Asian Art | CC0 |
+| Goose (`ma_z_goose1`) | [link](https://asia.si.edu/object/F1904.227/) | Katsushika Hokusai 葛飾北斎 (1760-1849) | CC0 |
+| Rooster (`ma_z_rooster`) | [link](https://asia.si.edu/object/F1904.207/) | Katsushika Hokusai 葛飾北斎 (1760-1849) | CC0 |
+| Pigeon (`ma_z_dove`) | [link](https://asia.si.edu/object/F1904.222/) | Katsushika Hokusai 葛飾北斎 (1760-1849) | CC0 |
+| Peacock (`ma_z_peacockj`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/112463) | Cooper Hewitt | CC0 |
+| Peacock in a Garden (`ma_z_peacockg`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/19192) | Walter Shirlaw, American, b. Scotland, 1838–1909 | CC0 |
+| Peacocks and Amorini (`ma_z_peacockf`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/111632) | Walter Crane, English, 1845–1915; Jeffrey & Co., 1836–1930 London, Eng | CC0 |
+| Great White Heron (`ma_z_heron`) | [link](https://americanart.si.edu/collections/search/artwork/?id=2054) | Julius Bien, born Naumberg, Germany 1826-died 1909; John James Audubon | CC0 |
+| Geese, moon and water-plants (`ma_z_geesefly`) | [link](https://asia.si.edu/object/F1897.97a-c/) | Kano Tsunenobu 狩野常信 (1636-1713) | CC0 |
+| Young Crow and Maple Leaves (`ma_z_quail`) | [link](https://asia.si.edu/object/F1898.135i/) | Katsushika Hokusai 葛飾北斎 (1760-1849) | CC0 |
+| White peacock and peonies (`ma_z_peony`) | [link](https://asia.si.edu/object/F1904.378/) | Kano Tsunenobu 狩野常信 (1636-1713) | CC0 |
+| Charger, from the Swan Service (Schwanenservice) (`ma_z_swanplate`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/102029) | Meissen Porcelain Manufactory, German, active from 1710 to the present | CC0 |
+| Przewalski's Wild Horse (`ma_z_horse`) | [link](https://www.si.edu/object/nzp_NZP-20180712-6318RP) | Roshan Patel, Smithsonian's National Zoo | CC0 |
+| Przewalski's Wild Horse (`ma_z_foal`) | [link](https://www.si.edu/object/nzp_NZP-20080703-1102JC) | Jessie Cohen, Smithsonian's National Zoo | CC0 |
+| Przewalski's Wild Horse (`ma_z_horse2`) | [link](https://www.si.edu/object/nzp_NZP-20050620-124JC) | Jessie Cohen, Smithsonian's National Zoo | CC0 |
+| miniature donkey (`ma_z_donkey`) | [link](https://www.si.edu/object/nzp_NZP-20190905_199CPM-000002) | Connor Padraic Mallon, Smithsonian's National Zoo | CC0 |
+| Nigerian dwarf goat (`ma_z_goat`) | [link](https://www.si.edu/object/nzp_NZP-20190905_166CPM) | Connor Padraic Mallon, Smithsonian's National Zoo | CC0 |
+| Alpaca (`ma_z_alpaca`) | [link](https://www.si.edu/object/nzp_NZP-20090127-1095MM) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |
+| Alpaca (`ma_z_alpacas`) | [link](https://www.si.edu/object/nzp_NZP-20071211-117MM) | Mehgan Murphy, Smithsonian's National Zoo | CC0 |

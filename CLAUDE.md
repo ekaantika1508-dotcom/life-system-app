@@ -36,3 +36,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 
 ## Famous paintings (v2.40)
 - `data/famous*.json`: only artists dead for more than 70 years and works from before 1931, with source and licence in `data/PHOTO-CREDITS.md`. Leave out works held by Italian state museums (cultural-heritage claims). Never alter a painting beyond cropping, frame, torn edge or stamp shape, and never suggest that a museum endorses the app.
+
+## Animals and seasonal lo-fi (v2.41)
+- `data/animals*.json` (`ma_z_*`): Smithsonian CC0 (National Zoo photos, Cooper Hewitt, SAAM, NMAA) and a few public-domain plates. Leave out works whose artist is unknown to have died more than 70 years ago unless the holder released them as CC0.
+- Each season and Christmas has its typical animals and plants (`SEA` in the v2.41 block) and its own lo-fi tracks (`ST_` in the music block, `MG.mgSeason`). Melodies must be original or by composers dead for more than 70 years, always in our own arrangement, never a recording.
