@@ -63,3 +63,22 @@ More botanical prints and plates from *The Native Flowers of New Zealand* (Georg
 | Purple tower stamp (`p_st_tower`) | [Devils Tower 3c 1956 issue U.S. stamp.jpg](https://commons.wikimedia.org/wiki/File:Devils_Tower_3c_1956_issue_U.S._stamp.jpg) | Bureau of Engraving and Printing | Public domain |
 | Heron stamp (`p_st_heron`) | [Everglades National Park 3c 1947 issue U.S. stamp.jpg](https://commons.wikimedia.org/wiki/File:Everglades_National_Park_3c_1947_issue_U.S._stamp.jpg) | Bureau of Engraving and Printing | Public domain |
 | Green 1961 stamp (`p_st_fort`) | [Fort Sumter Centennial 1961-4c.jpg](https://commons.wikimedia.org/wiki/File:Fort_Sumter_Centennial_1961-4c.jpg) | U.S. Post Office | Public domain |
+
+## Added in v2.28.0
+
+Vintage city postcards made from photochrom prints (about 1890–1900, public domain). Cropped and set on a postcard border by PFLEGIORA.
+
+| Sticker | Source file | Author | Licence |
+|---|---|---|---|
+| Paris, Notre-Dame (`p_pc_paris1`) | [Notre Dame, and St. Michael bridge, Paris, France-LCCN2001698531.jpg](https://commons.wikimedia.org/wiki/File:Notre_Dame%2C_and_St._Michael_bridge%2C_Paris%2C_France-LCCN2001698531.jpg) | Photochrom Print Collection | Public domain |
+| Paris, La Seine (`p_pc_paris2`) | [Paris.Notre-Dame de Paris.Seine.jpg](https://commons.wikimedia.org/wiki/File:Paris.Notre-Dame_de_Paris.Seine.jpg) | Anonymous | Public domain |
+| Venezia, Palazzo Ducale (`p_pc_venice1`) | [A court in the Doges' Palace, Venice, Italy-LCCN2001700995.jpg](https://commons.wikimedia.org/wiki/File:A_court_in_the_Doges%27_Palace%2C_Venice%2C_Italy-LCCN2001700995.jpg) | Photochrom Print Collection | Public domain |
+| Venezia, Piazzetta (`p_pc_venice2`) | [Clock tower, St. Mark's, and Doges' Palace, Piazzetta di San Marco, Venice, Italy-LCCN2001701080.jpg](https://commons.wikimedia.org/wiki/File:Clock_tower%2C_St._Mark%27s%2C_and_Doges%27_Palace%2C_Piazzetta_di_San_Marco%2C_Venice%2C_Italy-LCCN2001701080.jpg) | Photochrom Print Collection | Public domain |
+| Roma, Colosseo (`p_pc_rome1`) | [Colosseum and Meta Sudans, Rome, Italy, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Colosseum_and_Meta_Sudans%2C_Rome%2C_Italy%2C_1890s.jpg) | Detroit Publishing Co., under license from Photoglob Zürich | Public domain |
+| Roma, San Pietro (`p_pc_rome2`) | [St. Peter's Place, the obelisk, Rome, Italy-LCCN2001700929.jpg](https://commons.wikimedia.org/wiki/File:St._Peter%27s_Place%2C_the_obelisk%2C_Rome%2C_Italy-LCCN2001700929.jpg) | Photochrom Print Collection | Public domain |
+| London, Westminster (`p_pc_london`) | [Houses of Parliament from the river, London, England-LCCN2002696921.jpg](https://commons.wikimedia.org/wiki/File:Houses_of_Parliament_from_the_river%2C_London%2C_England-LCCN2002696921.jpg) | Photochrom Print Collection | Public domain |
+| Amsterdam, Groenburgwal (`p_pc_amsterdam`) | [Groen Burgwal (canal), Amsterdam, Holland-LCCN2001698761.jpg](https://commons.wikimedia.org/wiki/File:Groen_Burgwal_%28canal%29%2C_Amsterdam%2C_Holland-LCCN2001698761.jpg) | Photochrom Print Collection | Public domain |
+| Berlin, Pariser Platz (`p_pc_berlin1`) | [Berlijn Brandenburger Tor, SFA003003240.jpg](https://commons.wikimedia.org/wiki/File:Berlijn_Brandenburger_Tor%2C_SFA003003240.jpg) | Unknown author | Public domain |
+| Berlin, Brandenburger Tor (`p_pc_berlin2`) | [Berlin Brandenburger Tor um 1900.jpeg](https://commons.wikimedia.org/wiki/File:Berlin_Brandenburger_Tor_um_1900.jpeg) | Unknown author | Public domain |
+| München, Marienplatz (`p_pc_munich`) | [Marienplatz, Munich, Bavaria, Germany-LCCN2002696145.jpg](https://commons.wikimedia.org/wiki/File:Marienplatz%2C_Munich%2C_Bavaria%2C_Germany-LCCN2002696145.jpg) | Photochrom Print Collection | Public domain |
+| Hamburg, Alster (`p_pc_hamburg`) | [Alster Arcade, Hamburg, Germany-LCCN2002713676.jpg](https://commons.wikimedia.org/wiki/File:Alster_Arcade%2C_Hamburg%2C_Germany-LCCN2002713676.jpg) | Photochrom Print Collection | Public domain |
