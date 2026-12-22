@@ -391,3 +391,89 @@ Pressed plants and butterflies: Smithsonian National Museum of Natural History (
 | Ribbon, 19th century (`mu_315`) | [Cooper Hewitt 1909-12-15](https://collection.cooperhewitt.org/view/objects/asitem/id/16890) | Unknown maker | CC0 |
 | Ribbon, late 19th century (`mu_316`) | [Cooper Hewitt 1916-33-257-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/21463) | Unknown maker | CC0 |
 | Fragments, late 18th century (`mu_1029`) | [Cooper Hewitt 1973-51-110-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/151681) | Unknown maker | CC0 |
+
+## Added in v2.34.0 (`art.json`, `papers2.json`)
+
+Night-sky, black-and-white, love, sea, boho, map and checklist papers, circles and typed phrase strips (`papers2.json`) are original PFLEGIORA artwork; the lettering uses Special Elite and Homemade Apple (Apache 2.0).
+
+Paintings, flower watercolours, butterflies and objects: Smithsonian Open Access (CC0), from the museums named below. Trimmed, backgrounds removed and given paper edges by PFLEGIORA.
+
+| Sticker | Object | Maker and museum | Licence |
+|---|---|---|---|
+| Leather Flower (Clematis viorna) (`ma_0`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26099) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Landscape (`ma_1`) | [link](https://americanart.si.edu/collections/search/artwork/?id=34060) | Charles H. Moore · Smithsonian American Art Museum | CC0 |
+| River Landscape at Sunset (`ma_2`) | [link](https://americanart.si.edu/collections/search/artwork/?id=11489) | David Johnson · Smithsonian American Art Museum | CC0 |
+| (Untitled--Rose) (`ma_4`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26512) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Mountains in Colorado (`ma_8`) | [link](https://americanart.si.edu/collections/search/artwork/?id=13575) | John Frederick Kensett · Smithsonian American Art Museum | CC0 |
+| Untitled (Rosebuds) (`ma_9`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26515) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Untitled (landscape, cloudy sky) (`ma_14`) | [link](https://americanart.si.edu/collections/search/artwork/?id=1010) | Edward Mitchell Bannister · Smithsonian American Art Museum | CC0 |
+| Full Moon, Limache, Chile (`ma_15`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10251) | Alfredo Helsby, Chilean · Smithsonian American Art Museum | CC0 |
+| Midsummer Moonrise (`ma_17`) | [link](https://americanart.si.edu/collections/search/artwork/?id=24252) | Dwight W. Tryon · Smithsonian American Art Museum | CC0 |
+| Still Life with Fan and Roses (`ma_19`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10817) | Thomas Hovenden · Smithsonian American Art Museum | CC0 |
+| A Pool in the Forest (`ma_21`) | [link](https://americanart.si.edu/collections/search/artwork/?id=8392) | Benjamin Rutherford Fitz · Smithsonian American Art Museum | CC0 |
+| Untitled (landscape with trees and woman) (`ma_22`) | [link](https://americanart.si.edu/collections/search/artwork/?id=1032) | Edward Mitchell Bannister · Smithsonian American Art Museum | CC0 |
+| Winter, Monadnock (`ma_23`) | [link](https://americanart.si.edu/collections/search/artwork/?id=23961) | Abbott Handerson Thayer · Smithsonian American Art Museum | CC0 |
+| Group of Flowers (`ma_24`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26201) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Garden in May (`ma_26`) | [link](https://americanart.si.edu/collections/search/artwork/?id=6758) | Maria Oakey Dewing · Smithsonian American Art Museum | CC0 |
+| Mountain Hemlock (Tsuga mertensiana) (`ma_28`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26141) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Rockbound Coast, Cape Ann (`ma_31`) | [link](https://americanart.si.edu/collections/search/artwork/?id=28298) | Cullen Yates · Smithsonian American Art Museum | CC0 |
+| Alaskan Coast Range (`ma_33`) | [link](https://americanart.si.edu/collections/search/artwork/?id=2058) | Albert Bierstadt · Smithsonian American Art Museum | CC0 |
+| Untitled (landscape, boat moored near stream, man walking in (`ma_34`) | [link](https://americanart.si.edu/collections/search/artwork/?id=1009) | Edward Mitchell Bannister · Smithsonian American Art Museum | CC0 |
+| Untitled (Landscape) (`ma_36`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26470) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Temple Mountain (`ma_37`) | [link](https://americanart.si.edu/collections/search/artwork/?id=21464) | Chauncey F. Ryder · Smithsonian American Art Museum | CC0 |
+| Flower Studies (`ma_40`) | [link](https://americanart.si.edu/collections/search/artwork/?id=23931) | Abbott Handerson Thayer · Smithsonian American Art Museum | CC0 |
+| On the Sunset Hill, 1926 (`ma_42`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10684) | William Henry Holmes · Smithsonian American Art Museum | CC0 |
+| By the Seaside, New Jersey Shore (`ma_43`) | [link](https://americanart.si.edu/collections/search/artwork/?id=119692) | Francis A. Silva · Smithsonian American Art Museum | CC0 |
+| (Untitled) (Flower Study) (`ma_44`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26418) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Roses (`ma_48`) | [link](https://americanart.si.edu/collections/search/artwork/?id=23947) | Abbott Handerson Thayer · Smithsonian American Art Museum | CC0 |
+| Autumn Landscape (`ma_49`) | [link](https://americanart.si.edu/collections/search/artwork/?id=7970) | Louis M. Eilshemius · Smithsonian American Art Museum | CC0 |
+| Rocky Seashore (`ma_53`) | [link](https://americanart.si.edu/collections/search/artwork/?id=7975) | Louis M. Eilshemius · Smithsonian American Art Museum | CC0 |
+| Mountain Laurel (Kalmia latifolia) (`ma_55`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26144) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| A Mexican Hacienda, Lake Cuitzeo (`ma_56`) | [link](https://americanart.si.edu/collections/search/artwork/?id=17847) | Thomas Moran · Smithsonian American Art Museum | CC0 |
+| Rocky Mountain Cassiope (Cassiope mertensiana) (`ma_57`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26281) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Canal in Venice (`ma_58`) | [link](https://americanart.si.edu/collections/search/artwork/?id=24523) | Unidentified (Italian); Francesco Guardi, Italian · Smithsonian American Art Museum | CC0 |
+| Untitled (landscape--woman carrying wood) (`ma_61`) | [link](https://americanart.si.edu/collections/search/artwork/?id=1036) | Edward Mitchell Bannister · Smithsonian American Art Museum | CC0 |
+| Snow in the Foothills (`ma_62`) | [link](https://americanart.si.edu/collections/search/artwork/?id=17356) | Willard L. Metcalf · Smithsonian American Art Museum | CC0 |
+| Untitled (moon over a harbor, wharf scene with full moon and (`ma_66`) | [link](https://americanart.si.edu/collections/search/artwork/?id=1043) | Edward Mitchell Bannister · Smithsonian American Art Museum | CC0 |
+| Stag in Winter Landscape (`ma_67`) | [link](https://americanart.si.edu/collections/search/artwork/?id=32566) | Unidentified · Smithsonian American Art Museum | CC0 |
+| Moccasin Flower (Cypripedium acaule) (`ma_69`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26130) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Landscape (`ma_75`) | [link](https://americanart.si.edu/collections/search/artwork/?id=27599) | Max Weyl · Smithsonian American Art Museum | CC0 |
+| Sunset after Storm (`ma_78`) | [link](https://americanart.si.edu/collections/search/artwork/?id=8746) | Otto Gaertner · Smithsonian American Art Museum | CC0 |
+| Lac du Cygne (Swan Lake), Near the Coteau des Prairies (`ma_80`) | [link](https://americanart.si.edu/collections/search/artwork/?id=4193) | George Catlin · Smithsonian American Art Museum | CC0 |
+| Maine Coast (`ma_82`) | [link](https://americanart.si.edu/collections/search/artwork/?id=18864) | William E. Norton · Smithsonian American Art Museum | CC0 |
+| Landscape (`ma_83`) | [link](https://americanart.si.edu/collections/search/artwork/?id=27478) | Thaddeus Welch · Smithsonian American Art Museum | CC0 |
+| Untitled (Forest Scene) (`ma_85`) | [link](https://americanart.si.edu/collections/search/artwork/?id=17002) | Robert Bruce McDougall, died Long Beach, NY 1931 · Smithsonian American Art Museum | CC0 |
+| Sunset Scene (`ma_89`) | [link](https://americanart.si.edu/collections/search/artwork/?id=990) | Edward Mitchell Bannister · Smithsonian American Art Museum | CC0 |
+| White Globeflower (Trollius albiflorus) (`ma_90`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26564) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| (Untitled--Flower Study) (`ma_94`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26441) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| (Landscape) (`ma_96`) | [link](https://americanart.si.edu/collections/search/artwork/?id=27383) | J. Alden Weir · Smithsonian American Art Museum | CC0 |
+| Entrance to the Harbor (`ma_99`) | [link](https://americanart.si.edu/collections/search/artwork/?id=20373) | Henry Ward Ranger · Smithsonian American Art Museum | CC0 |
+| Beach Scene (verso of 1929.6.79A) (`ma_100`) | [link](https://americanart.si.edu/collections/search/artwork/?id=18760) | John Noble · Smithsonian American Art Museum | CC0 |
+| Boat on Sea (`ma_104`) | [link](https://americanart.si.edu/collections/search/artwork/?id=936) | Edward Mitchell Bannister · Smithsonian American Art Museum | CC0 |
+| On the California Coast (`ma_105`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10681) | William Henry Holmes · Smithsonian American Art Museum | CC0 |
+| High Cliff, Coast of Maine (`ma_108`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10725) | Winslow Homer · Smithsonian American Art Museum | CC0 |
+| Pseudopieris nehemia nehemia (`ma_124`) | [link](https://n2t.net/ark:/65665/3aca6b98c-13e0-4347-ba02-468b0dd21fa7) | Smithsonian National Museum of Natural History | CC0 |
+| Pieris deota (`ma_125`) | [link](https://n2t.net/ark:/65665/3be003879-112b-4550-b319-026f9044b986) | Smithsonian National Museum of Natural History | CC0 |
+| Pieris bryoniae (`ma_128`) | [link](https://n2t.net/ark:/65665/31a40fd10-c93e-4dbf-a4b5-8f3d08fab9c6) | Smithsonian National Museum of Natural History | CC0 |
+| Pieris balcana (`ma_132`) | [link](https://n2t.net/ark:/65665/305ad7267-a52f-47e8-af14-2662579f2246) | Smithsonian National Museum of Natural History | CC0 |
+| Pieris oleracea (`ma_134`) | [link](https://n2t.net/ark:/65665/30984971a-dc1d-4d4d-8d6f-8a698b9260f5) | Smithsonian National Museum of Natural History | CC0 |
+| Troides aeacus (`ma_137`) | [link](https://n2t.net/ark:/65665/3cd7e1e2a-7415-49a8-a51d-d7b214a25b2d) | Smithsonian National Museum of Natural History | CC0 |
+| Pieris segonzaci (`ma_143`) | [link](https://n2t.net/ark:/65665/3785d603e-81a5-4646-bb2a-7afc11bd9874) | Smithsonian National Museum of Natural History | CC0 |
+| Pieris narina (`ma_149`) | [link](https://n2t.net/ark:/65665/3edb789fb-615b-4e45-b795-e620007632ff) | Smithsonian National Museum of Natural History | CC0 |
+| Ornithoptera chimaera (`ma_150`) | [link](https://n2t.net/ark:/65665/36bf5b1af-3612-4f39-8dd8-37772649c7ff) | Smithsonian National Museum of Natural History | CC0 |
+| Pieris venosa (`ma_153`) | [link](https://n2t.net/ark:/65665/36040306c-8496-4237-b26a-1fd11b3e9ea0) | Smithsonian National Museum of Natural History | CC0 |
+| Papilio polyxenes var. curvifascia (`ma_159`) | [link](https://n2t.net/ark:/65665/3cbc5870e-5d04-4809-8af9-dbe1663288c9) | Smithsonian National Museum of Natural History | CC0 |
+| Ornithoptera priamus (`ma_160`) | [link](https://n2t.net/ark:/65665/3bae501bd-7097-4398-802e-c7d1c258abb3) | Smithsonian National Museum of Natural History | CC0 |
+| Pieris extensa (`ma_161`) | [link](https://n2t.net/ark:/65665/3564edaa1-f37b-4185-8e47-a9e1bf93e972) | Smithsonian National Museum of Natural History | CC0 |
+| Ornithoptera tithonus (`ma_173`) | [link](https://n2t.net/ark:/65665/33bb27fb1-0dcc-4ff3-b8b9-738a88261f2e) | Smithsonian National Museum of Natural History | CC0 |
+| Troides amphrysus (`ma_174`) | [link](https://n2t.net/ark:/65665/36bf74222-a930-41ad-9d10-4f1b8dc07c16) | Smithsonian National Museum of Natural History | CC0 |
+| Troides andromache (`ma_175`) | [link](https://n2t.net/ark:/65665/376d3599d-dc79-4122-9c63-ccb007302043) | Smithsonian National Museum of Natural History | CC0 |
+| Troides helena (`ma_178`) | [link](https://n2t.net/ark:/65665/3e5aed235-1e31-48ee-96bb-baf6e7f9bfc3) | Smithsonian National Museum of Natural History | CC0 |
+| Pieris mahoboides (`ma_182`) | [link](https://n2t.net/ark:/65665/377fe7225-9ebd-42b4-88e4-8002ca6dc28a) | Smithsonian National Museum of Natural History | CC0 |
+| The American Spelling Book (`ma_186`) | [link](https://www.si.edu/object/NMAH-AHB2014q066510) | Smithsonian National Museum of American History | CC0 |
+| James Wilson's Terrestrial Globe, 1811 (`ma_187`) | [link](https://www.si.edu/object/NMAH-AHB2011q41426) | Smithsonian National Museum of American History | CC0 |
+| eyeglasses (`ma_190`) | [link](https://www.si.edu/object/NMAH-AHB2014q058217) | Smithsonian National Museum of American History | CC0 |
+| George W. N. Yost Typewriter Patent Model (`ma_200`) | [link](https://www.si.edu/object/NMAH-AHB2012q25629) | Smithsonian National Museum of American History | CC0 |
+| Violin (3/4 size) (`ma_206`) | [link](https://www.si.edu/object/NMAH-AHB2016q039524) | Smithsonian National Museum of American History | CC0 |
+| Book of Verses (`ma_207`) | [link](https://www.si.edu/object/NMAH-AHB2014q064823) | Smithsonian National Museum of American History | CC0 |
+| Sextant, Brandis, with Willson Bubble Telescope, Early (`ma_227`) | [link](https://n2t.net/ark:/65665/nv93006ed4c-b40c-4e74-a78d-5e7fe8d8bde3) | Smithsonian National Air and Space Museum | CC0 |
