@@ -1,4 +1,5 @@
-const CACHE='lifesystem-v2.32.1';
+const MEDIA='lifesystem-media';
+const CACHE='lifesystem-v2.33.0';
 const ASSETS=['./','fonts/permanent-marker-latin-400-normal.woff2','fonts/pacifico-latin-400-normal.woff2','fonts/shadows-into-light-latin-400-normal.woff2','fonts/bebas-neue-latin-400-normal.woff2','fonts/fredoka-latin-600-normal.woff2','index.html','data/glossary-langs.json','manifest.webmanifest','favicon.svg','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png',
 'fonts/cormorant-garamond-latin-500-normal.woff2','fonts/cormorant-garamond-latin-600-normal.woff2','fonts/cormorant-garamond-latin-500-italic.woff2',
 'fonts/inter-latin-400-normal.woff2','fonts/inter-latin-500-normal.woff2','fonts/inter-latin-600-normal.woff2','fonts/inter-latin-ext-400-normal.woff2','fonts/inter-latin-ext-500-normal.woff2','fonts/inter-latin-ext-600-normal.woff2','fonts/cormorant-garamond-latin-ext-500-normal.woff2','fonts/cormorant-garamond-latin-ext-600-normal.woff2','fonts/cormorant-garamond-latin-ext-500-italic.woff2','fonts/playfair-display-latin-600-normal.woff2','fonts/lora-latin-500-normal.woff2','fonts/lora-latin-600-normal.woff2','fonts/nunito-latin-400-normal.woff2','fonts/nunito-latin-600-normal.woff2','fonts/atkinson-hyperlegible-latin-400-normal.woff2','fonts/atkinson-hyperlegible-latin-700-normal.woff2','fonts/caveat-latin-500-normal.woff2','fonts/caveat-latin-ext-500-normal.woff2'];
@@ -13,8 +14,11 @@ await Promise.allSettled(ASSETS.filter(u=>u!=='./'&&!CORE.includes(u)).map(async
 if(!self.registration.active||oldVer(keys))await self.skipWaiting()};
 self.addEventListener('install',e=>e.waitUntil(install()));
 self.addEventListener('message',e=>{if(e.data==='skip')self.skipWaiting()});
-self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
-self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin||u.pathname.includes('/video/')||u.pathname.endsWith('/sw.js')||u.searchParams.has('t'))return;
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE&&k!==MEDIA).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);
+/* sticker packs carry ?m=N: kept across releases, downloaded again only when N changes */
+if(r.method==='GET'&&u.origin===location.origin&&u.pathname.includes('/data/')&&u.searchParams.has('m')){e.respondWith(caches.open(MEDIA).then(c=>c.match(r).then(h=>h||fetch(r).then(res=>{if(res.ok)c.put(r,res.clone());return res}))));return}
+if(r.method!=='GET'||u.origin!==location.origin||u.pathname.includes('/video/')||u.pathname.endsWith('/sw.js')||u.searchParams.has('t'))return;
 e.respondWith(caches.open(CACHE).then(c=>c.match(r,{ignoreSearch:true})).then(hit=>{if(hit&&/\.(woff2|png|svg)$/.test(u.pathname))return hit;
 if(r.mode==='navigate')return hit||fetch(r).catch(()=>caches.match('index.html'));
 const net=fetch(r).then(res=>{if(res.ok){const cp=res.clone();caches.open(CACHE).then(c=>c.put(r,cp))}return res}).catch(()=>hit||caches.match('index.html'));return hit||net}))});

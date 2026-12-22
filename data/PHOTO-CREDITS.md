@@ -119,3 +119,275 @@ World city postcards from public-domain and CC0 photos on Wikimedia Commons. Cro
 | Seoul, Geunjeongjeon (`p_pc_w_seoul`) | [B004581 경복궁근정전전경.jpg](https://commons.wikimedia.org/wiki/File:B004581_%EA%B2%BD%EB%B3%B5%EA%B6%81%EA%B7%BC%EC%A0%95%EC%A0%84%EC%A0%84%EA%B2%BD.jpg) | Government-General of Chōsen | Public domain |
 | Borobudur, Jawa (`p_pc_w_borobudur`) | [Borobudur photograph by van kinsbergen.jpg](https://commons.wikimedia.org/wiki/File:Borobudur_photograph_by_van_kinsbergen.jpg) | Isidore van Kinsbergen | Public domain |
 | Cape Town, Table Mountain (`p_pc_w_capetown`) | [Capetown Table Mountain, asset M1NrbfpNZShgdNgSYjej8DQB.jpg](https://commons.wikimedia.org/wiki/File:Capetown_Table_Mountain,_asset_M1NrbfpNZShgdNgSYjej8DQB.jpg) | Unknown author | CC0 |
+
+## Added in v2.33.0 (`herbarium.json`, `museum1.json`, `museum2.json`, `papers.json`)
+
+Torn papers, gingham and tape (`papers.json`) are original PFLEGIORA artwork; the lettering uses Special Elite and Homemade Apple (Apache 2.0) and lines by Emerson, Thoreau, Wordsworth and Dickinson (public domain).
+
+Pressed plants and butterflies: Smithsonian National Museum of Natural History (CC0). Other photos: objects in the collection of Cooper Hewitt, Smithsonian Design Museum, from Smithsonian Open Access (CC0). Backgrounds removed, trimmed and given torn edges by PFLEGIORA.
+
+| Sticker | Object | Maker | Licence |
+|---|---|---|---|
+| Acer saccharum (pressed) (`hb_2`) | [NMNH-01342659](https://n2t.net/ark:/65665/331b39747-8b33-4178-8748-dd4eaf9a6d82) | Smithsonian National Museum of Natural History | CC0 |
+| Acer saccharum (pressed) (`hb_3`) | [NMNH-03361194](https://n2t.net/ark:/65665/3a32fcd19-46a9-4b06-87c4-1c1d44e2d8f5) | Smithsonian National Museum of Natural History | CC0 |
+| Acer tegmentosum (pressed) (`hb_4`) | [NMNH-01925454](https://n2t.net/ark:/65665/3fd045fdf-f27f-4ecc-a17e-ed6f87840fb5) | Smithsonian National Museum of Natural History | CC0 |
+| Acer pensylvanicum (pressed) (`hb_6`) | [NMNH-00868206](https://n2t.net/ark:/65665/3c02337ca-5edc-4297-8f0c-79949e9c877b) | Smithsonian National Museum of Natural History | CC0 |
+| Adiantum villosum (pressed) (`hb_10`) | [NMNH-01468370](https://n2t.net/ark:/65665/3e6b80ef7-4940-4fda-89bd-4471e4a412a8) | Smithsonian National Museum of Natural History | CC0 |
+| Adiantum poiretii (pressed) (`hb_11`) | [NMNH-01467709](https://n2t.net/ark:/65665/3f520265a-0094-49b4-84d9-1ac5579137fc) | Smithsonian National Museum of Natural History | CC0 |
+| Adiantum raddianum (pressed) (`hb_12`) | [NMNH-01486614](https://n2t.net/ark:/65665/3abd3ff00-24df-4bdd-9538-c1c3759e6f65) | Smithsonian National Museum of Natural History | CC0 |
+| Dryopteris intermedia (pressed) (`hb_14`) | [NMNH-01551543](https://n2t.net/ark:/65665/3578df83d-0b61-4cb2-930d-4545b7d48532) | Smithsonian National Museum of Natural History | CC0 |
+| Dryopteris erythrosora (pressed) (`hb_15`) | [NMNH-01554016](https://n2t.net/ark:/65665/3bba3500a-2a9e-4827-8e32-6942ca436ed3) | Smithsonian National Museum of Natural History | CC0 |
+| Dryopteris intermedia (pressed) (`hb_17`) | [NMNH-01551616](https://n2t.net/ark:/65665/3a3943c9d-466c-40c2-ade5-e0a79f73f9e9) | Smithsonian National Museum of Natural History | CC0 |
+| Viola declinata (pressed) (`hb_20`) | [NMNH-03018628](https://n2t.net/ark:/65665/336656860-db0a-4d11-976b-ba947d3398d4) | Smithsonian National Museum of Natural History | CC0 |
+| Viola orbiculata (pressed) (`hb_22`) | [NMNH-03012431](https://n2t.net/ark:/65665/39bf2dd06-a119-41e1-b345-ebbb1c41f89f) | Smithsonian National Museum of Natural History | CC0 |
+| Cosmos caudatus (pressed) (`hb_27`) | [NMNH-01790751](https://n2t.net/ark:/65665/35cd6b8a0-aaf8-4c0e-abc0-bb8382c9fd9b) | Smithsonian National Museum of Natural History | CC0 |
+| Cosmos sulphureus (pressed) (`hb_28`) | [NMNH-01945369](https://n2t.net/ark:/65665/3697e5208-617d-42a9-a1c7-b3535b4fb438) | Smithsonian National Museum of Natural History | CC0 |
+| Cosmos caudatus (pressed) (`hb_30`) | [NMNH-00792028](https://n2t.net/ark:/65665/336db487c-fd85-43a7-82ef-b02b04098f4a) | Smithsonian National Museum of Natural History | CC0 |
+| Daucus pusillus (pressed) (`hb_34`) | [NMNH-00877671](https://n2t.net/ark:/65665/3e3dcb634-7931-4077-8071-7e3d9c943f48) | Smithsonian National Museum of Natural History | CC0 |
+| Daucus sp. (pressed) (`hb_35`) | [NMNH-03096899](https://n2t.net/ark:/65665/3bc59abfa-fad4-41e1-b739-4909553e330e) | Smithsonian National Museum of Natural History | CC0 |
+| Ginkgo biloba (pressed) (`hb_42`) | [NMNH-00057365](https://n2t.net/ark:/65665/358c6c926-4cc6-49ac-8940-a97445b485c8) | Smithsonian National Museum of Natural History | CC0 |
+| Geranium maculatum (pressed) (`hb_44`) | [NMNH-03288909](https://n2t.net/ark:/65665/328c5f3b2-6dfc-4d6f-8003-7a191b49985f) | Smithsonian National Museum of Natural History | CC0 |
+| Anemone nemorosa (pressed) (`hb_49`) | [NMNH-03673429](https://n2t.net/ark:/65665/39e35b73d-e531-49ca-9807-396f08932525) | Smithsonian National Museum of Natural History | CC0 |
+| Anemone parviflora (pressed) (`hb_54`) | [NMNH-03672707](https://n2t.net/ark:/65665/341d87148-6e9c-4a1b-82a6-da21c2ab771c) | Smithsonian National Museum of Natural History | CC0 |
+| Lavandula angustifolia (pressed) (`hb_55`) | [NMNH-02770413](https://n2t.net/ark:/65665/3b3d36617-8e07-43ec-82e9-a3e83002648b) | Smithsonian National Museum of Natural History | CC0 |
+| Lavandula stoechas (pressed) (`hb_60`) | [NMNH-02770422](https://n2t.net/ark:/65665/3c370650b-02f6-4415-83fa-04c7b1dcae21) | Smithsonian National Museum of Natural History | CC0 |
+| Achillea occidentalis (pressed) (`hb_61`) | [NMNH-01820320](https://n2t.net/ark:/65665/3a3abd47e-965b-42d4-9948-f41c368ec4cd) | Smithsonian National Museum of Natural History | CC0 |
+| Achillea multiflora (pressed) (`hb_64`) | [NMNH-01820345](https://n2t.net/ark:/65665/333cad9f7-1419-46a0-8290-8e5427bdd9c3) | Smithsonian National Museum of Natural History | CC0 |
+| Papaver rhoeas (pressed) (`hb_69`) | [NMNH-00921364](https://n2t.net/ark:/65665/3ffb224ee-d142-4e82-b0a6-3e69acbf09de) | Smithsonian National Museum of Natural History | CC0 |
+| Papaver pseudocanescens (pressed) (`hb_70`) | [NMNH-00498977](https://n2t.net/ark:/65665/37897d360-e539-4d46-9488-b8872a04741d) | Smithsonian National Museum of Natural History | CC0 |
+| Rosa woodsii (pressed) (`hb_74`) | [NMNH-03712405](https://n2t.net/ark:/65665/3c9dc2168-79cc-47b9-8048-7667678854f3) | Smithsonian National Museum of Natural History | CC0 |
+| Rosa sp. (pressed) (`hb_76`) | [NMNH-03713874](https://n2t.net/ark:/65665/38b49e94d-c537-419d-a315-e60a46f9f9ae) | Smithsonian National Museum of Natural History | CC0 |
+| Hydrangea heteromalla (pressed) (`hb_78`) | [NMNH-04173033](https://n2t.net/ark:/65665/3baa429e5-09ee-4f0e-9ae3-33c2ccaa8807) | Smithsonian National Museum of Natural History | CC0 |
+| Hydrangea heteromalla (pressed) (`hb_79`) | [NMNH-04173040](https://n2t.net/ark:/65665/3fc0f791c-dda6-473d-96a0-9ef8e0acd310) | Smithsonian National Museum of Natural History | CC0 |
+| Hydrangea paniculata (pressed) (`hb_81`) | [NMNH-00220673](https://n2t.net/ark:/65665/3b9c49e52-7a79-48b7-9eaa-e0f23b38caf3) | Smithsonian National Museum of Natural History | CC0 |
+| Hydrangea macrophylla (pressed) (`hb_82`) | [NMNH-04173096](https://n2t.net/ark:/65665/362f096d8-c4c7-421c-8dc8-b54a09dfa859) | Smithsonian National Museum of Natural History | CC0 |
+| Delphinium x (pressed) (`hb_84`) | [NMNH-03477857](https://n2t.net/ark:/65665/3e672054e-70ea-4eec-ac11-dd3271a242a5) | Smithsonian National Museum of Natural History | CC0 |
+| Delphinium andersonii (pressed) (`hb_85`) | [NMNH-03562255](https://n2t.net/ark:/65665/3127309cd-8b54-488b-8777-5f4bc87e2f2f) | Smithsonian National Museum of Natural History | CC0 |
+| Leucanthemum pallens (pressed) (`hb_89`) | [NMNH-01822671](https://n2t.net/ark:/65665/31baa25a3-5b35-414e-a437-30d8ded02de6) | Smithsonian National Museum of Natural History | CC0 |
+| Leucanthemum atratum (pressed) (`hb_93`) | [NMNH-01822696](https://n2t.net/ark:/65665/304801989-019a-404f-af5e-168194006559) | Smithsonian National Museum of Natural History | CC0 |
+| Quercus candicans (pressed) (`hb_96`) | [NMNH-00896731](https://n2t.net/ark:/65665/3daa7ca2c-0baa-4a33-89be-11ef1b5826d9) | Smithsonian National Museum of Natural History | CC0 |
+| Quercus chrysolepis (pressed) (`hb_97`) | [NMNH-03404031](https://n2t.net/ark:/65665/3f258e481-2c81-49bd-b374-8f93885738d8) | Smithsonian National Museum of Natural History | CC0 |
+| Briza minor (pressed) (`hb_99`) | [NMNH-01222930-000001](https://n2t.net/ark:/65665/39842570e-fda2-44db-a211-f3427ac7e487) | Smithsonian National Museum of Natural History | CC0 |
+| Briza minor (pressed) (`hb_101`) | [NMNH-04015731](https://n2t.net/ark:/65665/3109f7150-705d-4ae5-8dc3-48fe05e15702) | Smithsonian National Museum of Natural History | CC0 |
+| Eucalyptus robusta (pressed) (`hb_111`) | [NMNH-00998153](https://n2t.net/ark:/65665/32a4e92b2-8002-4961-8e4a-4ade5b1f6c75) | Smithsonian National Museum of Natural History | CC0 |
+| Aquilegia coerulea (pressed) (`hb_113`) | [NMNH-03561033](https://n2t.net/ark:/65665/393bd6b62-0d44-4635-afc3-ca2c68d3358b) | Smithsonian National Museum of Natural History | CC0 |
+| Iris versicolor (pressed) (`hb_119`) | [NMNH-03949242](https://n2t.net/ark:/65665/38bd139c1-9be9-40ac-8f92-b7f3993cdda9) | Smithsonian National Museum of Natural History | CC0 |
+| Lagurus ovatus (pressed) (`hb_122`) | [NMNH-04010471](https://n2t.net/ark:/65665/3856d51bf-f811-4bb0-bb7b-ee28d159baac) | Smithsonian National Museum of Natural History | CC0 |
+| Lagurus ovatus (pressed) (`hb_124`) | [NMNH-04010409](https://n2t.net/ark:/65665/36ce44994-efa6-4c45-b03d-1642ea387a43) | Smithsonian National Museum of Natural History | CC0 |
+| Lagurus ovatus (pressed) (`hb_125`) | [NMNH-04010466](https://n2t.net/ark:/65665/3e0237d6a-b4bf-4386-b9c1-f89053c71809) | Smithsonian National Museum of Natural History | CC0 |
+| Coreopsis pubescens (pressed) (`hb_133`) | [NMNH-01783218](https://n2t.net/ark:/65665/331088b0c-c20c-4f19-a619-98a0a17bd326) | Smithsonian National Museum of Natural History | CC0 |
+| Coreopsis lanceolata (pressed) (`hb_134`) | [NMNH-01782733](https://n2t.net/ark:/65665/3a381b9fd-1465-49af-9edb-9dce38037b9f) | Smithsonian National Museum of Natural History | CC0 |
+| Coreopsis calliopsidea (pressed) (`hb_136`) | [NMNH-00697629](https://n2t.net/ark:/65665/3194f5491-7731-44c3-bd73-8b3aa89ac2f5) | Smithsonian National Museum of Natural History | CC0 |
+| Limonium speciosum (pressed) (`hb_137`) | [NMNH-04177785](https://n2t.net/ark:/65665/3a019184f-ccae-4a82-bf1a-7fa32cac3726) | Smithsonian National Museum of Natural History | CC0 |
+| Limonium tuberculatum (pressed) (`hb_138`) | [NMNH-04126282](https://n2t.net/ark:/65665/3dc39550a-01ec-4622-8464-1e74c8321036) | Smithsonian National Museum of Natural History | CC0 |
+| Limonium gmelinii (pressed) (`hb_141`) | [NMNH-04177732](https://n2t.net/ark:/65665/3cfca9a5f-5ec2-48c6-8cf2-eebb548f577e) | Smithsonian National Museum of Natural History | CC0 |
+| Pulsatilla nuttalliana (pressed) (`hb_142`) | [NMNH-03674310](https://n2t.net/ark:/65665/32ed6f4d3-4658-495f-92f4-40a61a760fd1) | Smithsonian National Museum of Natural History | CC0 |
+| Pulsatilla nuttalliana (pressed) (`hb_143`) | [NMNH-03674327](https://n2t.net/ark:/65665/3c4fec57d-db08-4150-a966-f659e25806a4) | Smithsonian National Museum of Natural History | CC0 |
+| Eschscholzia crocea (pressed) (`hb_154`) | [NMNH-03580351](https://n2t.net/ark:/65665/3895cffb3-7f2d-4d8f-a851-3e2dcf8bf750) | Smithsonian National Museum of Natural History | CC0 |
+| Phlox amoena (pressed) (`hb_164`) | [NMNH-03156223](https://n2t.net/ark:/65665/3d02a1ee0-20d9-4177-b6c6-6f1a5057f02a) | Smithsonian National Museum of Natural History | CC0 |
+| Clematis montana (pressed) (`hb_170`) | [NMNH-03677385](https://n2t.net/ark:/65665/30dbdd038-0682-49c1-9a40-93397b4df50f) | Smithsonian National Museum of Natural History | CC0 |
+| Centaurea stoebe (pressed) (`hb_175`) | [NMNH-02160437](https://n2t.net/ark:/65665/31410deeb-315e-4814-a6a0-901fb82a599f) | Smithsonian National Museum of Natural History | CC0 |
+| Echinacea pallida (pressed) (`hb_176`) | [NMNH-01925874](https://n2t.net/ark:/65665/31dd40402-5f39-4262-9826-44f0cdd2ed30) | Smithsonian National Museum of Natural History | CC0 |
+| Echinacea angustifolia (pressed) (`hb_177`) | [NMNH-01761897](https://n2t.net/ark:/65665/3c41a0733-f61d-4386-b240-eebc3d1f7121) | Smithsonian National Museum of Natural History | CC0 |
+| Echinacea pallida (pressed) (`hb_178`) | [NMNH-01925877](https://n2t.net/ark:/65665/3284e0195-57ad-459e-b9aa-14b29adba43e) | Smithsonian National Museum of Natural History | CC0 |
+| Helichrysum appendiculatum (pressed) (`hb_180`) | [NMNH-01742703](https://n2t.net/ark:/65665/36b65d87a-a462-4ee6-8d20-a6d950d66ef2) | Smithsonian National Museum of Natural History | CC0 |
+| Helichrysum subluteum (pressed) (`hb_182`) | [NMNH-01433743](https://n2t.net/ark:/65665/3da2c78af-368f-42b3-a9e0-4e24a6f46a44) | Smithsonian National Museum of Natural History | CC0 |
+| Tulipa oculus-solis (pressed) (`hb_183`) | [NMNH-03944747](https://n2t.net/ark:/65665/353dcea2f-e57a-44f7-ba9d-486bb67d8918) | Smithsonian National Museum of Natural History | CC0 |
+| Colias diva (`hb_189`) | [NMNH-USNMENT00781372_Colias_diva_M_V](https://n2t.net/ark:/65665/3f170fcb2-8d89-43ad-8b33-dacb7b482310) | Smithsonian National Museum of Natural History | CC0 |
+| Colias eogene (`hb_190`) | [NMNH-USNMENT00781387_Colias_eogene_F_D](https://n2t.net/ark:/65665/3e0b7bf29-effe-445d-8969-aa527fb65e7c) | Smithsonian National Museum of Natural History | CC0 |
+| Colias hyperborea (`hb_191`) | [NMNH-USNMENT00781383_Colias_hyperborea_M_V](https://n2t.net/ark:/65665/3ba74209a-2322-45d0-8a0d-6c36f24bea28) | Smithsonian National Museum of Natural History | CC0 |
+| Papilio daunus (`hb_192`) | [NMNH-USNMENT00USNMENT00781134_Papilio_daunus_ragani_M_DH](https://n2t.net/ark:/65665/3c2f45f2b-e436-4656-818f-4db74ffed434) | Smithsonian National Museum of Natural History | CC0 |
+| Papilio marcellus (`hb_194`) | [NMNH-USNMENT00USNMENT00781113_Papilio_marcellus_broweri_M_DH](https://n2t.net/ark:/65665/347d2f967-2ac8-4c7d-9e93-eef83b8f1182) | Smithsonian National Museum of Natural History | CC0 |
+| Heliconius charithonia (`hb_195`) | [NMNH-USNMent01978582_Heliconius_charithonia_D](https://n2t.net/ark:/65665/31da2b0fd-e7b4-47ec-b81c-58f228619296) | Smithsonian National Museum of Natural History | CC0 |
+| Parnassius orleans (`hb_196`) | [NMNH-USNMENT00USNMENT00781112_Parnassius_orleans_bourboni_M_DH](https://n2t.net/ark:/65665/39c48a11f-b178-4f39-bbd4-493dc88ccdb5) | Smithsonian National Museum of Natural History | CC0 |
+| Junonia coenia (`hb_197`) | [NMNH-USNMent01978263_Junonia_coenia_F_D](https://n2t.net/ark:/65665/3249b4543-e06f-485a-88a3-16bd38cfaf2d) | Smithsonian National Museum of Natural History | CC0 |
+| Locket in the form of a heart, ca. 1850 (`mu_620`) | [Cooper Hewitt 1995-15-4](https://collection.cooperhewitt.org/view/objects/asitem/id/200045) | Unknown maker | CC0 |
+| Brooch in the form of a pansy, ca. 1900 (`mu_636`) | [Cooper Hewitt 1979-16-4](https://collection.cooperhewitt.org/view/objects/asitem/id/159706) | Tiffany & Company, American, established 1853 | CC0 |
+| Brooch, mid-19th century (`mu_606`) | [Cooper Hewitt 1946-50-61](https://collection.cooperhewitt.org/view/objects/asitem/id/95318) | Unknown maker | CC0 |
+| Brooch/Pendant in the form of a Purple F, 19th century (`mu_599`) | [Cooper Hewitt 1983-69-2](https://collection.cooperhewitt.org/view/objects/asitem/id/180663) | Unknown maker | CC0 |
+| Brooch, ca. 1860 (`mu_588`) | [Cooper Hewitt 1988-107-2](https://collection.cooperhewitt.org/view/objects/asitem/id/188698) | Unknown maker | CC0 |
+| Bracelet, mid-19th century (`mu_598`) | [Cooper Hewitt 1946-50-5](https://collection.cooperhewitt.org/view/objects/asitem/id/95302) | Unknown maker | CC0 |
+| Comb, 19th century (`mu_594`) | [Cooper Hewitt 1993-68-47](https://collection.cooperhewitt.org/view/objects/asitem/id/198263) | Unknown maker | CC0 |
+| Comb, 19th century (`mu_640`) | [Cooper Hewitt 1993-68-49](https://collection.cooperhewitt.org/view/objects/asitem/id/198265) | Unknown maker | CC0 |
+| Coiled Rattlesnake, ca. 1890 (`mu_10`) | [Cooper Hewitt 1978-146-123](https://collection.cooperhewitt.org/view/objects/asitem/id/157996) | William B. Kerr & Company, Newark, New Jersey, 1855 - 1927 | CC0 |
+| Brooch, ca. 1800 (`mu_632`) | [Cooper Hewitt 1965-2-1](https://collection.cooperhewitt.org/view/objects/asitem/id/136697) | Unknown maker | CC0 |
+| Pendant with Madonna, 19th century (`mu_609`) | [Cooper Hewitt 1954-166-11](https://collection.cooperhewitt.org/view/objects/asitem/id/110320) | Unknown maker | CC0 |
+| Kul Oba Brooch, ca. 1875 (`mu_601`) | [Cooper Hewitt 1969-40-41](https://collection.cooperhewitt.org/view/objects/asitem/id/146090) | Fortunato Pio Castellani & Sons, Italy, founded 1815 | CC0 |
+| Earrings, late 19th century (`mu_610`) | [Cooper Hewitt 1951-111-88-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/103558) | Unknown maker | CC0 |
+| Watch and chatelaine, late 18th century (`mu_471`) | [Cooper Hewitt 1967-48-28-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/139271) | Unknown maker | CC0 |
+| Desk Clock, ca. 1900 (`mu_475`) | [Cooper Hewitt 1967-66-27](https://collection.cooperhewitt.org/view/objects/asitem/id/139913) | Edward F. Caldwell | CC0 |
+| Watch, 19th century (`mu_482`) | [Cooper Hewitt 1963-49-6](https://collection.cooperhewitt.org/view/objects/asitem/id/135223) | Unknown maker | CC0 |
+| Clock and key, 19th century (`mu_456`) | [Cooper Hewitt 1960-1-77-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/125223) | Unknown maker | CC0 |
+| Clock, ca. 1775 (`mu_466`) | [Cooper Hewitt 1947-129-2](https://collection.cooperhewitt.org/view/objects/asitem/id/96346) | Unknown maker | CC0 |
+| Clock, ca. 1890 (`mu_469`) | [Cooper Hewitt 1967-66-30-a_d](https://collection.cooperhewitt.org/view/objects/asitem/id/139918) | Unknown maker | CC0 |
+| Clock, ca. 1868 (`mu_470`) | [Cooper Hewitt 1908-23-6](https://collection.cooperhewitt.org/view/objects/asitem/id/16049) | National Watch Company, American, 1864 - 1968 | CC0 |
+| Clock, late 19th century (`mu_477`) | [Cooper Hewitt 1969-151-2-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/145117) | Unknown maker | CC0 |
+| Key, 18th century (`mu_558`) | [Cooper Hewitt 1952-161-3](https://collection.cooperhewitt.org/view/objects/asitem/id/105761) | Unknown maker | CC0 |
+| Key, 18th century (`mu_562`) | [Cooper Hewitt 1952-161-24](https://collection.cooperhewitt.org/view/objects/asitem/id/105726) | Unknown maker | CC0 |
+| Key, 17th century (`mu_569`) | [Cooper Hewitt 1952-161-7](https://collection.cooperhewitt.org/view/objects/asitem/id/105805) | Unknown maker | CC0 |
+| Key, 1725–50 (`mu_581`) | [Cooper Hewitt 1910-1-6](https://collection.cooperhewitt.org/view/objects/asitem/id/17703) | Unknown maker | CC0 |
+| Key, late 18th century (`mu_553`) | [Cooper Hewitt 1909-8-1](https://collection.cooperhewitt.org/view/objects/asitem/id/17695) | Unknown maker | CC0 |
+| Watch key, 19th century (`mu_578`) | [Cooper Hewitt 1920-19-97](https://collection.cooperhewitt.org/view/objects/asitem/id/24964) | Unknown maker | CC0 |
+| Keyhole escutcheon, ca. 1740 (`mu_557`) | [Cooper Hewitt 1909-25-28](https://collection.cooperhewitt.org/view/objects/asitem/id/17562) | Unknown maker | CC0 |
+| Lock, ca. 1725 (`mu_575`) | [Cooper Hewitt 1909-25-80](https://collection.cooperhewitt.org/view/objects/asitem/id/17632) | Unknown maker | CC0 |
+| Cup and Saucer, late 18th–early 19th century (`mu_167`) | [Cooper Hewitt 1938-57-443-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/58607) | Kloster-Veilsdorf Porcelain Manufactory, German, established 1760 | CC0 |
+| Cup and Saucer with Monogram and Diamond, ca. 1901 (`mu_172`) | [Cooper Hewitt 1992-5-59-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/194988) | Carl Thieme Potschappel Porcelain Manufactory, German, established 1872 | CC0 |
+| Tea or Coffee Cup and Saucer, 1903 (`mu_194`) | [Cooper Hewitt 1972-5-14-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/149198) | Royal Worcester, English, established 1751 | CC0 |
+| Cup and Saucer, mid- 18th century (`mu_183`) | [Cooper Hewitt 1912-13-11-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/19110) | Meissen Porcelain Manufactory, German, active from 1710 to the present | CC0 |
+| Cup, early 19th century (`mu_177`) | [Cooper Hewitt 1970-7-3](https://collection.cooperhewitt.org/view/objects/asitem/id/146990) | Unknown maker | CC0 |
+| Cup and saucer, 18th century (`mu_170`) | [Cooper Hewitt 1976-1-61-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/155556) | Unknown maker | CC0 |
+| Cup and Saucer, ca. 1805 (`mu_188`) | [Cooper Hewitt 1953-17-72-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/108054) | Du Paquier Porcelain Manufactory, Austrian, active 1719 – 1864 | CC0 |
+| Cup and Saucer, ca. 1780 (`mu_180`) | [Cooper Hewitt 1942-25-21-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/75989) | Sèvres Porcelain Manufactory, French, established 1756 | CC0 |
+| No. 176, ca. 1880 (`mu_168`) | [Cooper Hewitt 2009-18-48](https://collection.cooperhewitt.org/view/objects/asitem/id/242083) | Ludwig Lobmeyr, Austrian, 1829 - 1917 | CC0 |
+| Wine glass, ca. 1900 (`mu_914`) | [Cooper Hewitt 1966-55-6-a](https://collection.cooperhewitt.org/view/objects/asitem/id/137606) | Louis Comfort Tiffany, American, 1848–1933 | CC0 |
+| Four Continents, 1680–90 (`mu_199`) | [Cooper Hewitt 1960-1-83](https://collection.cooperhewitt.org/view/objects/asitem/id/125230) | Unknown maker | CC0 |
+| Flower-Shaped Vase, ca. 1906 (`mu_239`) | [Cooper Hewitt 1956-66-1](https://collection.cooperhewitt.org/view/objects/asitem/id/115582) | Louis Comfort Tiffany, American, 1848–1933 | CC0 |
+| Purple, late 19th–early 20th century (`mu_216`) | [Cooper Hewitt 1996-45-9](https://collection.cooperhewitt.org/view/objects/asitem/id/201811) | Gallé | CC0 |
+| Lily Vase, 1883–88 (`mu_215`) | [Cooper Hewitt 2010-6-3](https://collection.cooperhewitt.org/view/objects/asitem/id/241926) | New England Glass Company, American, East Cambridge, Massachusetts, 1818 – 1888 | CC0 |
+| Vase, ca. 1900 (`mu_220`) | [Cooper Hewitt 1966-55-31](https://collection.cooperhewitt.org/view/objects/asitem/id/137593) | Louis Comfort Tiffany, American, 1848–1933 | CC0 |
+| Vase, ca. 1900 (`mu_200`) | [Cooper Hewitt 1966-55-18](https://collection.cooperhewitt.org/view/objects/asitem/id/137578) | Louis Comfort Tiffany, American, 1848–1933 | CC0 |
+| Vase, ca. 1900 (`mu_224`) | [Cooper Hewitt 1966-55-29](https://collection.cooperhewitt.org/view/objects/asitem/id/137590) | Tiffany Glass and Decorating Company, American, 1892 - 1900 | CC0 |
+| Teapot, 1881 (`mu_721`) | [Cooper Hewitt 1991-63-1](https://collection.cooperhewitt.org/view/objects/asitem/id/193400) | Gorham Manufacturing Company, Providence, Rhode Island, USA, founded 1818 | CC0 |
+| Teapot with Dark Celadon Glaze, 1730–1735 (`mu_747`) | [Cooper Hewitt 1984-135-3-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/181405) | Meissen Porcelain Manufactory, German, active from 1710 to the present | CC0 |
+| Creamer, ca. 1770 (`mu_730`) | [Cooper Hewitt 1992-5-11](https://collection.cooperhewitt.org/view/objects/asitem/id/194936) | Royal Worcester, English, established 1751 | CC0 |
+| Pitcher, 19th century (`mu_728`) | [Cooper Hewitt 2009-40-5](https://collection.cooperhewitt.org/view/objects/asitem/id/243590) | Charles Meigh, English, active 1812 – 1861 | CC0 |
+| Perfume Bottle from Traveling Dressing C, 1875 (`mu_532`) | [Cooper Hewitt 1984-133-7-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/181398) | Thomas Whitehouse, British, active 1848-98 | CC0 |
+| Bottle, ca. 1810 (`mu_531`) | [Cooper Hewitt 1986-61-237-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/185513) | Unknown maker | CC0 |
+| Scent bottle, ca. 1750 (`mu_521`) | [Cooper Hewitt 1994-129-1](https://collection.cooperhewitt.org/view/objects/asitem/id/198878) | Unknown maker | CC0 |
+| snuff bottle, 1821–51 (`mu_517`) | [Cooper Hewitt 1931-64-49-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/47754) | Unknown maker | CC0 |
+| Snuff bottle and stopper, ca. 1850 (`mu_543`) | [Cooper Hewitt 1980-9-3-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/176426) | Unknown maker | CC0 |
+| Condiment Bottle, ca. 1870 (`mu_544`) | [Cooper Hewitt 1993-47-2-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/197673) | Unknown maker | CC0 |
+| Ashtray, ca. 1900 (`mu_936`) | [Cooper Hewitt 1966-55-2](https://collection.cooperhewitt.org/view/objects/asitem/id/137580) | Louis Comfort Tiffany, American, 1848–1933 | CC0 |
+| Pleated fan and case, late 19th century (`mu_74`) | [Cooper Hewitt 1952-161-212-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/105696) | Unknown maker | CC0 |
+| Pleated fan, late 19th century (`mu_47`) | [Cooper Hewitt 1942-34-1](https://collection.cooperhewitt.org/view/objects/asitem/id/76041) | Unknown maker | CC0 |
+| Pleated fan, 1870–80 (`mu_43`) | [Cooper Hewitt 1931-66-28](https://collection.cooperhewitt.org/view/objects/asitem/id/48092) | Unknown maker | CC0 |
+| Pleated fan, 1869–80 (`mu_49`) | [Cooper Hewitt 1920-19-35](https://collection.cooperhewitt.org/view/objects/asitem/id/24936) | Unknown maker | CC0 |
+| Brisé fan, 1880–1900 (`mu_39`) | [Cooper Hewitt 1954-36-1](https://collection.cooperhewitt.org/view/objects/asitem/id/110714) | Unknown maker | CC0 |
+| Brisé fan, 19th century (`mu_62`) | [Cooper Hewitt 1970-58-17](https://collection.cooperhewitt.org/view/objects/asitem/id/146967) | Unknown maker | CC0 |
+| Brisé fan, 1840–60 (`mu_57`) | [Cooper Hewitt 1912-10-1](https://collection.cooperhewitt.org/view/objects/asitem/id/18771) | Unknown maker | CC0 |
+| Pleated fan, 1850–1870 (`mu_46`) | [Cooper Hewitt 1997-155-2](https://collection.cooperhewitt.org/view/objects/asitem/id/209520) | Unknown maker | CC0 |
+| Pleated fan, late 19th century (`mu_45`) | [Cooper Hewitt 1931-64-248](https://collection.cooperhewitt.org/view/objects/asitem/id/47682) | Unknown maker | CC0 |
+| Brisé fan, 1875–1900 (`mu_31`) | [Cooper Hewitt 1990-25-11](https://collection.cooperhewitt.org/view/objects/asitem/id/192080) | Unknown maker | CC0 |
+| Brisé fan, 1820–30 (`mu_72`) | [Cooper Hewitt 1931-66-26](https://collection.cooperhewitt.org/view/objects/asitem/id/48090) | Unknown maker | CC0 |
+| Pleated fan and box, ca. 1880 (`mu_665`) | [Cooper Hewitt 1942-34-2-a](https://collection.cooperhewitt.org/view/objects/asitem/id/76044) | Alouïse van de Voord | CC0 |
+| Miser's purse, 18th century (`mu_97`) | [Cooper Hewitt 1953-106-80](https://collection.cooperhewitt.org/view/objects/asitem/id/107332) | Unknown maker | CC0 |
+| Purse, 1855–65 (`mu_111`) | [Cooper Hewitt 1957-180-3](https://collection.cooperhewitt.org/view/objects/asitem/id/119175) | Unknown maker | CC0 |
+| Purse, 1820–50 (`mu_118`) | [Cooper Hewitt 1953-106-7](https://collection.cooperhewitt.org/view/objects/asitem/id/107320) | Unknown maker | CC0 |
+| Purse, early 19th century (`mu_110`) | [Cooper Hewitt 1953-106-8](https://collection.cooperhewitt.org/view/objects/asitem/id/107331) | Unknown maker | CC0 |
+| Purse, mid-19th century (`mu_133`) | [Cooper Hewitt 1944-57-16](https://collection.cooperhewitt.org/view/objects/asitem/id/79611) | Unknown maker | CC0 |
+| Bag, mid-19th century (`mu_131`) | [Cooper Hewitt 1944-57-18](https://collection.cooperhewitt.org/view/objects/asitem/id/79613) | Unknown maker | CC0 |
+| Woman's gloves, ca. 1820 (`mu_650`) | [Cooper Hewitt 1941-86-5-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/75528) | Unknown maker | CC0 |
+| Gloves, 1600–1650 (`mu_644`) | [Cooper Hewitt 1941-86-1-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/75524) | Unknown maker | CC0 |
+| Tassel, late 17th century (`mu_140`) | [Cooper Hewitt 1908-2-6](https://collection.cooperhewitt.org/view/objects/asitem/id/15939) | Unknown maker | CC0 |
+| Tassel, 17th century (`mu_143`) | [Cooper Hewitt 1916-4-7](https://collection.cooperhewitt.org/view/objects/asitem/id/21576) | Unknown maker | CC0 |
+| Tassel, late 17th century (`mu_147`) | [Cooper Hewitt 1908-2-10](https://collection.cooperhewitt.org/view/objects/asitem/id/15914) | Unknown maker | CC0 |
+| Tassel, 18th century (`mu_156`) | [Cooper Hewitt 1908-2-5](https://collection.cooperhewitt.org/view/objects/asitem/id/15938) | Unknown maker | CC0 |
+| Tassel, 18th century (`mu_137`) | [Cooper Hewitt 1916-4-9](https://collection.cooperhewitt.org/view/objects/asitem/id/21578) | Unknown maker | CC0 |
+| Tassel, 18th century (`mu_149`) | [Cooper Hewitt 1916-4-1](https://collection.cooperhewitt.org/view/objects/asitem/id/21569) | Unknown maker | CC0 |
+| Candlestick, 19th century (`mu_490`) | [Cooper Hewitt 1908-26-85-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/16367) | Unknown maker | CC0 |
+| Pineapple, ca. 1900 (`mu_493`) | [Cooper Hewitt 1975-32-12](https://collection.cooperhewitt.org/view/objects/asitem/id/154931) | Louis Comfort Tiffany, American, 1848–1933 | CC0 |
+| Candlestick, 19th century (`mu_498`) | [Cooper Hewitt 1931-66-5](https://collection.cooperhewitt.org/view/objects/asitem/id/48114) | Unknown maker | CC0 |
+| Candlestick and socket, late 18th–early 19th century (`mu_504`) | [Cooper Hewitt 1979-86-22-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/160230) | Unknown maker | CC0 |
+| Double Candleholder, ca. 1900 (`mu_512`) | [Cooper Hewitt 2008-21-12](https://collection.cooperhewitt.org/view/objects/asitem/id/241003) | W.A.S. Benson Ltd., England, 1880 - 1920 | CC0 |
+| Candlestick, 1811–20 (`mu_507`) | [Cooper Hewitt 1909-26-2-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/17643) | Unknown maker | CC0 |
+| Candlestick and drip pan, 1760–90 (`mu_508`) | [Cooper Hewitt 1926-37-44-a_c](https://collection.cooperhewitt.org/view/objects/asitem/id/42275) | Unknown maker | CC0 |
+| Bandbox, ca. 1840 (`mu_331`) | [Cooper Hewitt 1913-12-8-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/19448) | Unknown maker | CC0 |
+| Bandbox, ca. 1830 (`mu_329`) | [Cooper Hewitt 1918-19-1-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/24016) | Unknown maker | CC0 |
+| Bandbox, ca. 1840 (`mu_323`) | [Cooper Hewitt 1917-36-8-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/21902) | Unknown maker | CC0 |
+| Frame with Cherubs, 1744 (`mu_707`) | [Cooper Hewitt n-a-864](https://collection.cooperhewitt.org/view/objects/asitem/id/205752) | Unknown maker | CC0 |
+| Frame, ca. 1760 (`mu_706`) | [Cooper Hewitt 1909-25-59](https://collection.cooperhewitt.org/view/objects/asitem/id/17605) | Unknown maker | CC0 |
+| Frame, ca. 1750 (`mu_715`) | [Cooper Hewitt a-a-18](https://collection.cooperhewitt.org/view/objects/asitem/id/203394) | Unknown maker | CC0 |
+| Mirror, ca. 1760 (`mu_448`) | [Cooper Hewitt 1968-158-4](https://collection.cooperhewitt.org/view/objects/asitem/id/142942) | Unknown maker | CC0 |
+| Mirror with candle brackets, 1720–35 (`mu_451`) | [Cooper Hewitt 1950-112-2-a_c](https://collection.cooperhewitt.org/view/objects/asitem/id/101868) | Unknown maker | CC0 |
+| Mirror with Frame of Birds, mid to late 19th century (`mu_447`) | [Cooper Hewitt 1914-45-1](https://collection.cooperhewitt.org/view/objects/asitem/id/20555) | Unknown maker | CC0 |
+| Frame, ca. 1780 (`mu_717`) | [Cooper Hewitt 1904-20-100](https://collection.cooperhewitt.org/view/objects/asitem/id/13262) | Unknown maker | CC0 |
+| Button, late 19th century (`mu_806`) | [Cooper Hewitt 1931-59-325-a](https://collection.cooperhewitt.org/view/objects/asitem/id/46343) | Unknown maker | CC0 |
+| Button, late 19th century (`mu_810`) | [Cooper Hewitt 1937-35-42-b_e_g_i_p](https://collection.cooperhewitt.org/view/objects/asitem/id/56095) | Unknown maker | CC0 |
+| Button, late 18th century (`mu_812`) | [Cooper Hewitt 1921-22-70](https://collection.cooperhewitt.org/view/objects/asitem/id/25923) | Unknown maker | CC0 |
+| Buttons, 19th century (`mu_819`) | [Cooper Hewitt 1931-59-330-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/46355) | Unknown maker | CC0 |
+| Button, 19th century (`mu_821`) | [Cooper Hewitt 1931-59-780-b_c](https://collection.cooperhewitt.org/view/objects/asitem/id/46963) | Unknown maker | CC0 |
+| Button, late 18th century (`mu_824`) | [Cooper Hewitt 1931-59-219-a](https://collection.cooperhewitt.org/view/objects/asitem/id/46182) | Unknown maker | CC0 |
+| Button, 19th century (`mu_818`) | [Cooper Hewitt 1931-59-189-a_e](https://collection.cooperhewitt.org/view/objects/asitem/id/46141) | Unknown maker | CC0 |
+| Button, 1870–1914 (`mu_823`) | [Cooper Hewitt 1931-59-44-a](https://collection.cooperhewitt.org/view/objects/asitem/id/215262) | Unknown maker | CC0 |
+| Sidewall - sample, 1906–07 (`mu_337`) | [Cooper Hewitt 1985-19-102](https://collection.cooperhewitt.org/view/objects/asitem/id/182606) | Unknown maker | CC0 |
+| Sidewall - sample, 1906–08 (`mu_349`) | [Cooper Hewitt 1985-19-53](https://collection.cooperhewitt.org/view/objects/asitem/id/182719) | Becker, Smith & Page, Inc., founded 1899 | CC0 |
+| Sidewall - sample, 1906–07 (`mu_366`) | [Cooper Hewitt 1985-19-104](https://collection.cooperhewitt.org/view/objects/asitem/id/182608) | Unknown maker | CC0 |
+| Sidewall - sample, 1906–07 (`mu_401`) | [Cooper Hewitt 1985-19-101](https://collection.cooperhewitt.org/view/objects/asitem/id/182605) | Unknown maker | CC0 |
+| Sidewall, 1920 (`mu_434`) | [Cooper Hewitt 1945-3-4](https://collection.cooperhewitt.org/view/objects/asitem/id/81278) | Ch. H. Geffroy | CC0 |
+| Sidewall, 1880–1900 (`mu_442`) | [Cooper Hewitt 1981-65-19](https://collection.cooperhewitt.org/view/objects/asitem/id/178150) | Unknown maker | CC0 |
+| Sidewall, 1920 (`mu_367`) | [Cooper Hewitt 1945-3-3](https://collection.cooperhewitt.org/view/objects/asitem/id/81277) | Nancy McClelland, Inc. | CC0 |
+| Sidewall, 1900 (`mu_386`) | [Cooper Hewitt 1962-65-2](https://collection.cooperhewitt.org/view/objects/asitem/id/133505) | Liberty Paper & Bag Co. | CC0 |
+| Sidewall, 1860–70 (`mu_393`) | [Cooper Hewitt 1931-45-117-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/44781) | Unknown maker | CC0 |
+| Sidewall, 1890–1920 (`mu_432`) | [Cooper Hewitt 1973-2-11](https://collection.cooperhewitt.org/view/objects/asitem/id/150914) | M.H. Birge & Sons Co., 1834 | CC0 |
+| Sidewall, 1875–99 (`mu_369`) | [Cooper Hewitt 1973-42-56](https://collection.cooperhewitt.org/view/objects/asitem/id/151629) | Unknown maker | CC0 |
+| Sidewall, 1872 (`mu_347`) | [Cooper Hewitt 1939-45-1](https://collection.cooperhewitt.org/view/objects/asitem/id/71064) | Paul Balin | CC0 |
+| Sidewall, 1840–50 (`mu_340`) | [Cooper Hewitt 1938-62-19](https://collection.cooperhewitt.org/view/objects/asitem/id/60093) | Unknown maker | CC0 |
+| Sidewall, 1905–1915 (`mu_341`) | [Cooper Hewitt 1979-91-830](https://collection.cooperhewitt.org/view/objects/asitem/id/161526) | Unknown maker | CC0 |
+| Sidewall - sample, 1906–08 (`mu_377`) | [Cooper Hewitt 1985-19-63](https://collection.cooperhewitt.org/view/objects/asitem/id/182730) | Gledhill Wall Paper Co., New York, New York, founded 1900 | CC0 |
+| Sidewall - sample, 1906–08 (`mu_430`) | [Cooper Hewitt 1985-19-73](https://collection.cooperhewitt.org/view/objects/asitem/id/182741) | Unknown maker | CC0 |
+| Sidewall, 1840–60 (`mu_409`) | [Cooper Hewitt 1970-26-24](https://collection.cooperhewitt.org/view/objects/asitem/id/146549) | Unknown maker | CC0 |
+| Les Vendanges, 1785 (`mu_1014`) | [Cooper Hewitt 1952-80-5-a](https://collection.cooperhewitt.org/view/objects/asitem/id/106482) | Jean-Baptiste Huet, French, 1745 – 1811 | CC0 |
+| Textile, 18th century (`mu_1038`) | [Cooper Hewitt 1957-51-4](https://collection.cooperhewitt.org/view/objects/asitem/id/120085) | Claude-Louis Desrais, French, 1746–1816 | CC0 |
+| Fragment, late 18th century (`mu_1041`) | [Cooper Hewitt 1973-51-113](https://collection.cooperhewitt.org/view/objects/asitem/id/151684) | Unknown maker | CC0 |
+| The Tiger Lily, 1886 (`mu_1037`) | [Cooper Hewitt 1952-105-25](https://collection.cooperhewitt.org/view/objects/asitem/id/105209) | Arthur Wilcock | CC0 |
+| Textile, 1700–1750 (`mu_1006`) | [Cooper Hewitt 1936-17-2](https://collection.cooperhewitt.org/view/objects/asitem/id/54211) | Unknown maker | CC0 |
+| Textile, 18th century (`mu_1017`) | [Cooper Hewitt 1973-51-12](https://collection.cooperhewitt.org/view/objects/asitem/id/151691) | Unknown maker | CC0 |
+| Textile, early 19th century (`mu_1018`) | [Cooper Hewitt 1962-18-4](https://collection.cooperhewitt.org/view/objects/asitem/id/132074) | Unknown maker | CC0 |
+| Bookpaper ("Dutch Gilt?), 1700–1750 (`mu_993`) | [Cooper Hewitt 1954-174-17](https://collection.cooperhewitt.org/view/objects/asitem/id/110508) | Unknown maker | CC0 |
+| Head cloth (kain kepala), 19th century (`mu_1004`) | [Cooper Hewitt 1937-35-6](https://collection.cooperhewitt.org/view/objects/asitem/id/56106) | Unknown maker | CC0 |
+| Textile, 1850–1860 (`mu_1021`) | [Cooper Hewitt 1968-135-136-a_h](https://collection.cooperhewitt.org/view/objects/asitem/id/142658) | Unknown maker | CC0 |
+| Sidewall, 1893–1895 (`mu_410`) | [Cooper Hewitt 1973-70-29](https://collection.cooperhewitt.org/view/objects/asitem/id/152017) | Charles Francis Annesley Voysey, English, 1857–1941 | CC0 |
+| Sidewall, 1905–1915 (`mu_420`) | [Cooper Hewitt 1979-91-901](https://collection.cooperhewitt.org/view/objects/asitem/id/161605) | Carey Bros. W.P. Mfg. Co., Philadelphia, Pennsylvania, founded 1882 | CC0 |
+| The Afton, ca. 1900 (`mu_407`) | [Cooper Hewitt 1939-45-9](https://collection.cooperhewitt.org/view/objects/asitem/id/71084) | Unknown maker | CC0 |
+| Minchiate (Tarot) Playing Card, 17th century (`mu_246`) | [Cooper Hewitt 1909-22-4-6](https://collection.cooperhewitt.org/view/objects/asitem/id/17496) | Unknown maker | CC0 |
+| Minchiate (Tarot) Playing Card, 17th century (`mu_248`) | [Cooper Hewitt 1909-22-4-12](https://collection.cooperhewitt.org/view/objects/asitem/id/17458) | Unknown maker | CC0 |
+| Ten of Diamonds from Set of "Jeu Imperia, 1858 (`mu_247`) | [Cooper Hewitt 1961-105-63-52](https://collection.cooperhewitt.org/view/objects/asitem/id/281559) | B.P. Grimaud, Paris, France | CC0 |
+| Two of Clubs from Set of "Jeu Imperial–S, 1858 (`mu_253`) | [Cooper Hewitt 1961-105-63-5](https://collection.cooperhewitt.org/view/objects/asitem/id/129014) | B.P. Grimaud, Paris, France | CC0 |
+| Three of Hearts from Set of "Jeu Imperia, 1858 (`mu_273`) | [Cooper Hewitt 1961-105-63-32](https://collection.cooperhewitt.org/view/objects/asitem/id/128995) | B.P. Grimaud, Paris, France | CC0 |
+| Four of Hearts from Set of "Jeu Imperial, 1858 (`mu_279`) | [Cooper Hewitt 1961-105-63-33](https://collection.cooperhewitt.org/view/objects/asitem/id/128996) | B.P. Grimaud, Paris, France | CC0 |
+| Great Artists, 1871 (`mu_267`) | [Cooper Hewitt 1923-51-10-2](https://collection.cooperhewitt.org/view/objects/asitem/id/39359) | Eugène Moreau, French, active 19th c. | CC0 |
+| Playing card, ca. 1855 (`mu_244`) | [Cooper Hewitt 1935-12-1-13](https://collection.cooperhewitt.org/view/objects/asitem/id/53538) | Unknown maker | CC0 |
+| Ace of Hearts, late 19th century (`mu_257`) | [Cooper Hewitt 1955-78-14-11](https://collection.cooperhewitt.org/view/objects/asitem/id/112817) | E. Le Tellier, French, active late 19th century | CC0 |
+| Two of Hearts, late 19th century (`mu_261`) | [Cooper Hewitt 1955-78-14-12](https://collection.cooperhewitt.org/view/objects/asitem/id/112818) | E. Le Tellier, French, active late 19th century | CC0 |
+| Ten of Spades, late 19th century (`mu_252`) | [Cooper Hewitt 1955-78-14-10](https://collection.cooperhewitt.org/view/objects/asitem/id/112816) | E. Le Tellier, French, active late 19th century | CC0 |
+| Valentine Greeting, ca. 1850 (`mu_774`) | [Cooper Hewitt 1961-105-38](https://collection.cooperhewitt.org/view/objects/asitem/id/128797) | Unknown maker | CC0 |
+| Christmas Greeting, ca. 1865 (`mu_787`) | [Cooper Hewitt 1961-105-57](https://collection.cooperhewitt.org/view/objects/asitem/id/128962) | Unknown maker | CC0 |
+| Valentine Greeting, ca. 1875 (`mu_751`) | [Cooper Hewitt 1961-105-47](https://collection.cooperhewitt.org/view/objects/asitem/id/128897) | Unknown maker | CC0 |
+| A Lady Greeting a Gentleman, 1820–30 (`mu_760`) | [Cooper Hewitt 1957-166-194](https://collection.cooperhewitt.org/view/objects/asitem/id/118824) | Unknown maker | CC0 |
+| Valentine Greeting, ca. 1825 (`mu_761`) | [Cooper Hewitt 1961-105-44](https://collection.cooperhewitt.org/view/objects/asitem/id/128864) | Unknown maker | CC0 |
+| Authorization For the Appointment of a M, 1768–88 (`mu_992`) | [Cooper Hewitt 1962-87-20](https://collection.cooperhewitt.org/view/objects/asitem/id/213478) | William Pitt, 1768 – 1788 | CC0 |
+| Section of a Deed for Land, 1498–1759 (`mu_998`) | [Cooper Hewitt 1962-87-6](https://collection.cooperhewitt.org/view/objects/asitem/id/213482) | Unknown maker | CC0 |
+| Decorated Capital Letter B, 1715 (`mu_996`) | [Cooper Hewitt 1907-7-18-b](https://collection.cooperhewitt.org/view/objects/asitem/id/15746) | Jakob Frey, Swiss, active Italy, 1681 - 1752 | CC0 |
+| The First Collection of Paintings by Fre, 1890 (`mu_1000`) | [Cooper Hewitt 1938-57-1070-48](https://collection.cooperhewitt.org/view/objects/asitem/id/57597) | Frederick Stuart Church, American, 1842–1924 | CC0 |
+| Mirror View, 1861–66 (`mu_1050`) | [Cooper Hewitt 1976-23-26](https://collection.cooperhewitt.org/view/objects/asitem/id/156123) | Carleton E. Watkins, American, 1829 – 1916 | CC0 |
+| Tasoye, 1861–66 (`mu_1054`) | [Cooper Hewitt 1976-23-14](https://collection.cooperhewitt.org/view/objects/asitem/id/156110) | Carleton E. Watkins, American, 1829 – 1916 | CC0 |
+| Mariposa Grove, 1861–66 (`mu_1044`) | [Cooper Hewitt 1976-23-15](https://collection.cooperhewitt.org/view/objects/asitem/id/156111) | Carleton E. Watkins, American, 1829 – 1916 | CC0 |
+| Washington Column, 1861–66 (`mu_1056`) | [Cooper Hewitt 1976-23-24](https://collection.cooperhewitt.org/view/objects/asitem/id/156121) | Carleton E. Watkins, American, 1829 – 1916 | CC0 |
+| Evening, 19th century (`mu_1042`) | [Cooper Hewitt 1917-17-5](https://collection.cooperhewitt.org/view/objects/asitem/id/21767) | Thomas Moran, American, b. Britain, 1837–1926 | CC0 |
+| The Domes, 1861–66 (`mu_1047`) | [Cooper Hewitt 1976-23-2](https://collection.cooperhewitt.org/view/objects/asitem/id/156116) | Carleton E. Watkins, American, 1829 – 1916 | CC0 |
+| Mural Design for Church Chancel, ca. 1895 (`mu_1058`) | [Cooper Hewitt 1914-38-326](https://collection.cooperhewitt.org/view/objects/asitem/id/20391) | Francis Augustus Lathrop, American, 1849–1909 | CC0 |
+| Border, 19th century (`mu_834`) | [Cooper Hewitt 1931-4-94](https://collection.cooperhewitt.org/view/objects/asitem/id/44504) | Unknown maker | CC0 |
+| Band, 16th–17th century (`mu_830`) | [Cooper Hewitt 1971-50-238](https://collection.cooperhewitt.org/view/objects/asitem/id/147897) | Unknown maker | CC0 |
+| Band, 17th century (`mu_844`) | [Cooper Hewitt 1971-50-313](https://collection.cooperhewitt.org/view/objects/asitem/id/147982) | Unknown maker | CC0 |
+| Band, late 17th–early 18th century (`mu_849`) | [Cooper Hewitt 1962-50-26](https://collection.cooperhewitt.org/view/objects/asitem/id/132831) | Unknown maker | CC0 |
+| Ornament, 19th century (`mu_854`) | [Cooper Hewitt 1896-27-1](https://collection.cooperhewitt.org/view/objects/asitem/id/5699) | Unknown maker | CC0 |
+| Border, 18th–19th century (`mu_857`) | [Cooper Hewitt 1939-66-21](https://collection.cooperhewitt.org/view/objects/asitem/id/71236) | Unknown maker | CC0 |
+| Border, 19th century (`mu_868`) | [Cooper Hewitt 1928-14-11-b](https://collection.cooperhewitt.org/view/objects/asitem/id/43510) | Unknown maker | CC0 |
+| Border, 18th century (`mu_878`) | [Cooper Hewitt 1950-121-35](https://collection.cooperhewitt.org/view/objects/asitem/id/101962) | Unknown maker | CC0 |
+| Border, 17th century (`mu_853`) | [Cooper Hewitt 1962-50-110](https://collection.cooperhewitt.org/view/objects/asitem/id/132656) | Unknown maker | CC0 |
+| Band, late 16th–early 17th century (`mu_873`) | [Cooper Hewitt 1950-121-28-b](https://collection.cooperhewitt.org/view/objects/asitem/id/101951) | Unknown maker | CC0 |
+| Fragment, 18th–19th century (`mu_880`) | [Cooper Hewitt 1933-1-55](https://collection.cooperhewitt.org/view/objects/asitem/id/53385) | Unknown maker | CC0 |
+| Cap streamer, 1700–1750 (`mu_870`) | [Cooper Hewitt 1962-50-50](https://collection.cooperhewitt.org/view/objects/asitem/id/132926) | Unknown maker | CC0 |
+| Border, late 17th–early 18th century (`mu_852`) | [Cooper Hewitt 1962-50-309](https://collection.cooperhewitt.org/view/objects/asitem/id/132888) | Unknown maker | CC0 |
+| Shawl, ca. 1860 (`mu_837`) | [Cooper Hewitt 1933-5-1](https://collection.cooperhewitt.org/view/objects/asitem/id/53454) | Unknown maker | CC0 |
+| Fragment, mid-19th century (`mu_836`) | [Cooper Hewitt 1942-8-4-a](https://collection.cooperhewitt.org/view/objects/asitem/id/77397) | Unknown maker | CC0 |
+| Ribbon, 17th century (`mu_286`) | [Cooper Hewitt 1902-1-890](https://collection.cooperhewitt.org/view/objects/asitem/id/12134) | Unknown maker | CC0 |
+| Ribbon, early 19th century (`mu_289`) | [Cooper Hewitt 1923-7-44](https://collection.cooperhewitt.org/view/objects/asitem/id/39612) | Unknown maker | CC0 |
+| Ribbon, late 19th century (`mu_296`) | [Cooper Hewitt 1916-33-246-c](https://collection.cooperhewitt.org/view/objects/asitem/id/21436) | Unknown maker | CC0 |
+| Ribbon samples, 1919 (`mu_298`) | [Cooper Hewitt 1938-82-116-a_h](https://collection.cooperhewitt.org/view/objects/asitem/id/60355) | Herman A. Elsberg, American, 1869–1938 | CC0 |
+| Ribbon, early 19th century (`mu_299`) | [Cooper Hewitt 1923-7-45](https://collection.cooperhewitt.org/view/objects/asitem/id/39613) | Unknown maker | CC0 |
+| Ribbon, late 19th century (`mu_300`) | [Cooper Hewitt 1938-57-1175-a](https://collection.cooperhewitt.org/view/objects/asitem/id/57839) | Unknown maker | CC0 |
+| Ribbon, 18th century (`mu_303`) | [Cooper Hewitt 1896-1-57](https://collection.cooperhewitt.org/view/objects/asitem/id/5479) | Unknown maker | CC0 |
+| Ribbon, 19th century (`mu_315`) | [Cooper Hewitt 1909-12-15](https://collection.cooperhewitt.org/view/objects/asitem/id/16890) | Unknown maker | CC0 |
+| Ribbon, late 19th century (`mu_316`) | [Cooper Hewitt 1916-33-257-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/21463) | Unknown maker | CC0 |
+| Fragments, late 18th century (`mu_1029`) | [Cooper Hewitt 1973-51-110-a_b](https://collection.cooperhewitt.org/view/objects/asitem/id/151681) | Unknown maker | CC0 |
