@@ -651,3 +651,133 @@ Flower watercolours, paintings, greeting cards, ornaments and candlesticks: Smit
 | Valentine (`sf_278`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/43936) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
 | Valentine Greeting (`sf_280`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/128797) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
 | Greeting Card (`sf_284`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/131610) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+
+## Added in v2.39.0 (`season2-*.json`)
+
+Torn-paper landscapes, patterns, month cards, seed packet, recipe card, postcard, ticket, gift tag, menu, strips and typed phrases (`k…_`) are original PFLEGIORA artwork; the lettering uses Special Elite (Apache 2.0).
+
+Flower watercolours, paintings and objects: Smithsonian Open Access (CC0), from the museums named below. Trimmed, backgrounds removed and given paper edges by PFLEGIORA.
+
+| Sticker | Object | Maker and museum | Licence |
+|---|---|---|---|
+| Pineland Blueberry (Vaccinium tenellum) (`sf_400`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26206) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| White Troutlily (Erythronium albidum) (`sf_404`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26569) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Lemon Columbine (Aquilegia flavescens) (`sf_408`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26101) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Downy Pinxter Bloom (Azalea rosea) (`sf_409`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25983) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Lily Twayblade (Liparis liliifolia) (`sf_413`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26105) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Saltmarsh Rosegentian (Sabbatia stellaris) (`sf_417`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26296) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Highbush Blackberry (Rubus argutus) (`sf_419`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26074) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Blue Lupine (Lupinus argenteus) (`sf_424`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25889) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Yellow Violet (Viola orbiculata) (`sf_425`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26600) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Closed Gentian (Gentiana andrewskii) (`sf_426`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25946) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| American Waterlily (Castalia odorata) (`sf_439`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25840) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Rose-Bay Rhododendron (Rhododendron carolinianum) (`sf_445`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26285) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Wake-Robin (Trillium sessile) (`sf_446`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26532) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| White Flowering Raspberry (Rubus parviflorus) (`sf_449`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26563) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Southern Bird's Foot Violet (Viola digitata) (`sf_463`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26353) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Pink Rose with Violet (`sf_466`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26456) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Wake-Robin (Trillium underwoodii) (`sf_468`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26534) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Lupine (Lupinus fornosus) (`sf_469`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26114) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Atamasco-Lily (Atamosco atamasco) (`sf_472`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25859) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Wake-Robin (Trillium grandiflorum) (`sf_482`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26531) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Anemone (Anemone zephyra) (`sf_487`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25843) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Cream Violet (Viola striata) (`sf_489`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25955) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Blue Columbine (Aquilegia caerulea) (`sf_496`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25847) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Northern Anemone (Anemone parviflora) (`sf_499`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26153) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Blossoms (`sf_541`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10643) | William Henry Holmes · Smithsonian American Art Museum | CC0 |
+| (Summer Scene) (`sf_527`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10695) | William Henry Holmes · Smithsonian American Art Museum | CC0 |
+| A Family of Birches (`sf_575`) | [link](https://americanart.si.edu/collections/search/artwork/?id=17355) | Willard L. Metcalf · Smithsonian American Art Museum | CC0 |
+| Untitled (Wood Scene with Birch Trees and Ducks) (`sf_549`) | [link](https://americanart.si.edu/collections/search/artwork/?id=1052) | Edward Mitchell Bannister · Smithsonian American Art Museum | CC0 |
+| Roses--Fancy Still Life, Still Life with Roses (`sf_585`) | [link](https://americanart.si.edu/collections/search/artwork/?id=7611) | Robert S. Duncanson · Smithsonian American Art Museum | CC0 |
+| Roses (`sf_548`) | [link](https://americanart.si.edu/collections/search/artwork/?id=22362) | Walter Shirlaw · Smithsonian American Art Museum | CC0 |
+| Roses (`sf_573`) | [link](https://americanart.si.edu/collections/search/artwork/?id=27331) | John Ferguson Weir · Smithsonian American Art Museum | CC0 |
+| Misty May Morn (`sf_569`) | [link](https://americanart.si.edu/collections/search/artwork/?id=24346) | John Henry Twachtman · Smithsonian American Art Museum | CC0 |
+| Spring (`sf_562`) | [link](https://americanart.si.edu/collections/search/artwork/?id=6777) | Thomas Wilmer Dewing · Smithsonian American Art Museum | CC0 |
+| Basket (`sf_617`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/58546) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| basket (`sf_642`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/101033) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Smooth Yellow Violet (Viola eriocarpa) (`sf_407`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26346) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Gentian (Gentiana holopetala) (`sf_410`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26028) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Cliffrose (Cowania stanshuriana) (`sf_421`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25945) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Lilac Mariposa (Calochortus splendens) (`sf_422`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26103) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Untitled (Lily) (`sf_428`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26471) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Evening Primrose (Pachyoplus hirsutus) (`sf_435`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25997) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Evening Primrose (Oenothera howardi) (`sf_456`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25995) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Prairie Aster (Aster campestris) (`sf_458`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26221) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Fringed Gentian (Gentiana elegana) (`sf_461`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26020) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Washington Lily (Lilium washingtonianum) (`sf_479`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26536) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Aster Engelmann (`sf_481`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25858) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Untitled (Calla Lily) (`sf_483`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26410) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Canada Lily (Lilium canadense) (`sf_484`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25927) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Yellow Lupine (Lupinis arboreus) (`sf_503`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26597) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| On the Beach below the Promenade des Anglais, Nice, France (`sf_531`) | [link](https://americanart.si.edu/collections/search/artwork/?id=9051) | Cass Gilbert · Smithsonian American Art Museum | CC0 |
+| The Island Garden (`sf_514`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10074) | Childe Hassam · Smithsonian American Art Museum | CC0 |
+| Poppies (`sf_558`) | [link](https://americanart.si.edu/collections/search/artwork/?id=426) | Eliphalet Fraser Andrews · Smithsonian American Art Museum | CC0 |
+| A Corner of the Garden (`sf_529`) | [link](https://americanart.si.edu/collections/search/artwork/?id=13958) | Daniel Kotz · Smithsonian American Art Museum | CC0 |
+| Summer, New England (`sf_567`) | [link](https://americanart.si.edu/collections/search/artwork/?id=20206) | Maurice Prendergast · Smithsonian American Art Museum | CC0 |
+| Birch-Clad Hills (`sf_516`) | [link](https://americanart.si.edu/collections/search/artwork/?id=8507) | Ben Foster · Smithsonian American Art Museum | CC0 |
+| Surf Breaking, Cranberry Island (`sf_572`) | [link](https://americanart.si.edu/collections/search/artwork/?id=24271) | Allen Tucker · Smithsonian American Art Museum | CC0 |
+| Sunset, San Giorgio, Venice (`sf_519`) | [link](https://americanart.si.edu/collections/search/artwork/?id=3083) | William Gedney Bunce · Smithsonian American Art Museum | CC0 |
+| Beach Umbrellas at Blue Point (`sf_570`) | [link](https://americanart.si.edu/collections/search/artwork/?id=9131) | William Glackens · Smithsonian American Art Museum | CC0 |
+| Up the River, Late Afternoon, October (`sf_564`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10090) | Childe Hassam · Smithsonian American Art Museum | CC0 |
+| Untitled (Summer Landscape) (`sf_518`) | [link](https://americanart.si.edu/collections/search/artwork/?id=118952) | Ida Josephine Burgess · Smithsonian American Art Museum | CC0 |
+| Maryland Wheat Fields (`sf_556`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10674) | William Henry Holmes · Smithsonian American Art Museum | CC0 |
+| A Morning in Summer (`sf_504`) | [link](https://americanart.si.edu/collections/search/artwork/?id=18939) | Leonard Ochtman · Smithsonian American Art Museum | CC0 |
+| Folding fan and case (`sf_638`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/41895) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Fan and case (`sf_651`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/76053) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Basket, lid and dish (`sf_644`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/192275) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Folding fan (`sf_647`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/285916) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Parasol cover (`sf_636`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/58090) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Ptarmiganberry (Arctous alpina) (`sf_406`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26233) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Red Pinesap (Hypopitys lanuginosa) (`sf_440`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26271) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Beauty Berry (Callicarpa americana) (`sf_443`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25872) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Canada Buffaloberry (Lepargyrea canadensis) (`sf_444`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25926) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Aster (Aster hirariifolius) (`sf_450`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25857) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Strawberry Bush-"Hearts Bustin' with Love" (Euonymus America (`sf_451`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26375) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Spicebush (Calycanthus occidentalis) (`sf_470`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26359) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Untitled (Autumn Leaves) (`sf_471`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26508) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Pacific Dogwood (Cornus nuttallii) (`sf_486`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26172) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Bourgeau Rose (Rosa bourgeauiana) (`sf_493`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25898) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Saskatoon (Amelanchier alnifolia) (`sf_495`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26502) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Untitled (Autumn Leaves) (`sf_500`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26411) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| The Birches of the Catskills (`sf_520`) | [link](https://americanart.si.edu/collections/search/artwork/?id=27658) | Worthington Whittredge · Smithsonian American Art Museum | CC0 |
+| Autumn in the Meadow Edge (`sf_535`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10640) | William Henry Holmes · Smithsonian American Art Museum | CC0 |
+| Autumn at Arkville (`sf_517`) | [link](https://americanart.si.edu/collections/search/artwork/?id=28281) | Alexander H. Wyant · Smithsonian American Art Museum | CC0 |
+| November (`sf_534`) | [link](https://americanart.si.edu/collections/search/artwork/?id=24253) | Dwight W. Tryon · Smithsonian American Art Museum | CC0 |
+| Autumn (`sf_557`) | [link](https://americanart.si.edu/collections/search/artwork/?id=5931) | Bruce Crane · Smithsonian American Art Museum | CC0 |
+| Still Life--Apples and Bottle (`sf_505`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10693) | William Henry Holmes · Smithsonian American Art Museum | CC0 |
+| October (`sf_582`) | [link](https://americanart.si.edu/collections/search/artwork/?id=17526) | Robert C. Minor · Smithsonian American Art Museum | CC0 |
+| Roses Still Life (`sf_546`) | [link](https://americanart.si.edu/collections/search/artwork/?id=7612) | Robert S. Duncanson · Smithsonian American Art Museum | CC0 |
+| Coffee or Spice Mill (`sf_688`) | [link](https://www.si.edu/object/NMAH-AHB2013q097366) | Smithsonian National Museum of American History | CC0 |
+| Teapot (`sf_691`) | [link](https://www.si.edu/object/NMAH-AHB2014q060277) | Smithsonian National Museum of American History | CC0 |
+| Snowberry (Symphoricarpos albus) (`sf_402`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26347) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Bunchberry (Cornus canadensis) (`sf_403`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25909) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Crowberry (Empetrum nigrum) (`sf_412`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25960) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Bristle-Cone Pine (Pinus aristata) (`sf_431`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25901) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Partridgeberry (Mitchella repens) (`sf_432`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26182) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Snow Plant (Sarcodes sanguinea) (`sf_436`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26349) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Whitebark Pine (Pinus albicaulis) (`sf_460`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26556) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Partridgeberry (Mitchella repena) (`sf_474`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26181) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Winterberry (Ilex verticillata) (`sf_497`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26577) | Mary Vaux Walcott · Smithsonian American Art Museum | CC0 |
+| Untitled (Trees in Snow) (`sf_530`) | [link](https://americanart.si.edu/collections/search/artwork/?id=3426) | George Elbert Burr · Smithsonian American Art Museum | CC0 |
+| Woods in Winter (`sf_544`) | [link](https://americanart.si.edu/collections/search/artwork/?id=114183) | John F. Carlson · Smithsonian American Art Museum | CC0 |
+| Winter Sunset (`sf_579`) | [link](https://americanart.si.edu/collections/search/artwork/?id=9980) | Birge Harrison · Smithsonian American Art Museum | CC0 |
+| Untitled (transfer drawing for November) (`sf_577`) | [link](https://americanart.si.edu/collections/search/artwork/?id=3408) | George Elbert Burr · Smithsonian American Art Museum | CC0 |
+| Pine Tree (`sf_565`) | [link](https://americanart.si.edu/collections/search/artwork/?id=21597) | Sandow, n.d. · Smithsonian American Art Museum | CC0 |
+| Pines, Public Garden (`sf_508`) | [link](https://americanart.si.edu/collections/search/artwork/?id=3274) | George Elbert Burr · Smithsonian American Art Museum | CC0 |
+| Sketch for Pines in Wind, Estes Park (`sf_560`) | [link](https://americanart.si.edu/collections/search/artwork/?id=3303) | George Elbert Burr · Smithsonian American Art Museum | CC0 |
+| Candlestick (`sf_612`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17643) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Lantern (`sf_630`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/106339) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Candlestick (`sf_624`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/185576) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Winter Skating in New Jersey (`sf_578`) | [link](https://americanart.si.edu/collections/search/artwork/?id=75122) | Régis François Gignoux, French · Smithsonian American Art Museum | CC0 |
+| Water color; A fruit stall in Naples at Christmas (`sf_600`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/49070) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Christmas Belles (`sf_589`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/96703) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| New Years At the Temple (`sf_598`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/74631) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| 1845 - 1852 Baltimore Album Quilt (`sf_664`) | [link](https://www.si.edu/object/NMAH-73-4263) | Smithsonian National Museum of American History | CC0 |
+| 1850 - 1875 Elenor Dolen's Quilt Top (`sf_652`) | [link](https://www.si.edu/object/NMAH-89-10653) | Smithsonian National Museum of American History | CC0 |
+| Ornament, Christmas (`sf_602`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114824) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Ornament, Christmas tree (`sf_603`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114829) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Ornament, Christmas tree (`sf_609`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114828) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Candlestick (One of a Pair) (`sf_648`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/194964) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Coffeepot (`sf_680`) | [link](https://www.si.edu/object/NMAH-AHB2014q060261) | Smithsonian National Museum of American History | CC0 |
+| Folding fan (`sf_618`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/24939) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
+| Jenny Lind Paper Doll Costume, Valentine from the opera "Die (`sf_599`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/106450) | Cooper Hewitt, Smithsonian Design Museum | CC0 |
