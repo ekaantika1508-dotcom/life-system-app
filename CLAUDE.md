@@ -57,3 +57,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Every scrapbook theme has a kit `K` in the v2.44 block (pictures, plants, objects, papers). 32 layouts `LY` turn each kit into example pages with the keys `h_<theme>_<0-31>`. A new theme needs a kit, `TPAL`, `darkAcc`, tapes in `TT` and texts in 11 languages.
 - Realistic tapes: `data/tapes.json` (`tp`: 120 px high tiles that repeat sideways), used as `pt:'R'+key`. Groups tgBloom, tgPat, tgLace, tgWashi, tgPaper. Fabrics, lace and plants only from pieces already credited in `data/PHOTO-CREDITS.md`.
 - Classics (`cl*`): own arrangements of works by composers dead for more than 100 years, never a recording.
+
+## Shopping and spending (v2.45)
+- The list is `S.L.grocery` (`{id,t,a,q,c,d,p,bd}`: estimate, quantity, category, bought, paid price each, date). A bought item with a price has exactly one expense `x`+id in `S.L['var|YYYY-MM']` (`link(e)` keeps both in step). Clearing bought items keeps the expenses.
+- Expenses carry `c` (category key) and `dt`. `S.shm` remembers category and last price per name. Never count an item without a price.
