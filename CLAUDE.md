@@ -212,3 +212,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner rule (23 Dec 2026): nothing with an odd or ugly shape, nothing childish; the market is adults. After any change to kits or layouts, render the example pages of every theme touched and look at them before the release.
 - Colour fields in the layouts are drawn as the shape `torn` (`TORN(e)`: torn edge, light rim, shadow, always the same for one id), fields at the page edge run over it. Layouts 63, 64, 65, 68, 69 and 74 are no longer offered (keys keep working). `LYS` lets paper pages and pages with colour take turns.
 - `BAD66` lists pieces that are not used in example pages: heads without a body, toys, plain discs, blurred or unclear objects. Judge a new piece at full size before it goes into a kit.
+
+## Sports themes and craft material (v2.67)
+- Owner's wish (23 Dec 2026): winter and summer sports in the scrapbook, and always more stickers, tapes and supporting material from new free sources. Themes `icerink`, `skisnow`, `court`, `canoe`, `street`, `trail`, `surf`, `ribbons`, `oldkeys`; pictures `ma_q_6000` to `ma_q_8999` in `data/atlas11-15.json` (6000 and 7000: Smithsonian CC0, 8000: CC0 photos from Wikimedia Commons).
+- Tapes from real ribbons (`v_`, group tgRib), lace (`l_7xxx`, tgLace) and wallpaper or fabric (`q_`, tgBord) are in `data/tapes2.json`; new tapes are added at the end of `TM`. `TT[theme]` decides which tapes come first.
+- `XG67`: sticker groups with their own name that belong to a theme (patterned papers, empty frames, stamps, buttons, tassels, fans, desk, cards). A new group needs a name in 11 languages and a place in `FIRST`.
+- Keys, buckles and frames must be see-through where there is a hole: check cut-outs on a coloured ground.

@@ -2038,3 +2038,399 @@ Works and objects released as CC0 by the Smithsonian, and photos released as CC0
 | Bread Food (`ma_q_5033`) | StockSnap | [link](https://stocksnap.io/photo/bread-food-46VCPZQ87W) | Hans Vivek | CC0 |
 | Food Bread (`ma_q_5037`) | StockSnap | [link](https://stocksnap.io/photo/food-bread-32D65F2056) | Jay Mantri | CC0 |
 | Burger Food (`ma_q_5008`) | StockSnap | [link](https://stocksnap.io/photo/burger-food-BN2YAQSIU1) | Sebastián LP | CC0 |
+
+## Added in v2.67.0 (`atlas11.json` to `atlas15.json`, `tapes2.json`)
+
+Works and objects released as CC0 by the Smithsonian, and photos released as CC0 on Wikimedia Commons. PFLEGIORA only cut them out, cropped them, gave them a torn paper edge or made a repeating strip for a tape. Naming a person or a museum does not mean that they endorse this app.
+
+| Work | From | Source | Artist | Licence |
+|---|---|---|---|---|
+| Textile (`ma_q_7193`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/12162) | Maker not recorded, 16th century | CC0 |
+| Textile (`ma_q_7194`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/102384) | Maker not recorded, 1850–70 | CC0 |
+| Textile (`ma_q_7197`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/24678) | Maker not recorded, 17th century | CC0 |
+| Textile (`ma_q_7201`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44485) | Maker not recorded, early 19th century | CC0 |
+| Textile (`ma_q_7208`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/293750) | Unknown, ca. 1900 | CC0 |
+| Textile (`ma_q_7213`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/209280) | Maker not recorded, early 19th century | CC0 |
+| Textile (`ma_q_7214`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/19471) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_7219`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/120075) | Maker not recorded, ca. 1825 | CC0 |
+| Textile (`ma_q_7220`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/115560) | Maker not recorded, late 19th century | CC0 |
+| Textile (`ma_q_7225`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/167055) | Maker not recorded, ca. 1784 | CC0 |
+| Textile (`ma_q_7242`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/110219) | Maker not recorded, early 18th–early 19th century | CC0 |
+| Textile (`ma_q_7246`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151656) | Maker not recorded, ca. 1825 | CC0 |
+| Textile (`ma_q_7253`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/216980) | Maker not recorded, 1800–1850 | CC0 |
+| Sidewall sample (`ma_q_7263`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/284605) | Maker not recorded, 1880–90 | CC0 |
+| Sidewall (`ma_q_7264`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161629) | Middleton Paper Company, 1905–1915 | CC0 |
+| Sidewall - sample (`ma_q_7268`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182720) | Maker not recorded, 1906–08 | CC0 |
+| Sidewall (`ma_q_7270`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283896) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall (`ma_q_7273`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161461) | Maker not recorded, 1905–1915 | CC0 |
+| Sidewall - sample (`ma_q_7278`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182656) | Maker not recorded, 1906–07 | CC0 |
+| Sidewall (`ma_q_7279`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161261) | Maker not recorded, 1905–1915 | CC0 |
+| Sidewall (`ma_q_7282`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/176365) | Maker not recorded, 1875–99 | CC0 |
+| Sidewall (`ma_q_7290`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283924) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall (`ma_q_7297`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283933) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall (`ma_q_7300`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160480) | S.A. Maxwell & Co., 1905–1915 | CC0 |
+| Sidewall - sample (`ma_q_7301`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182616) | Maker not recorded, 1906–07 | CC0 |
+| Sidewall (`ma_q_7303`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/112523) | Einbeck Herting, 1860–70 | CC0 |
+| Sidewall sample (`ma_q_7305`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/284637) | Maker not recorded, 1880–90 | CC0 |
+| Sidewall (`ma_q_7307`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/146561) | Jones and Erwin, Inc., 1820–30 | CC0 |
+| Sidewall (`ma_q_7309`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/79871) | M.H. Birge & Sons Co., 1834, 1912 | CC0 |
+| Sidewall (`ma_q_7311`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148386) | York Wall Paper Company, 1895, 1895–1905 | CC0 |
+| Sidewall (`ma_q_7312`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/60060) | Maker not recorded, 1840s | CC0 |
+| Sidewall - sample (`ma_q_7316`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148357) | M.H. Birge & Sons Co., 1834, 1890–1910 | CC0 |
+| Sidewall (`ma_q_7318`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151597) | Maker not recorded, 1885–1905 | CC0 |
+| Sidewall (`ma_q_7321`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/176358) | Maker not recorded, 1875–1900 | CC0 |
+| Sidewall (`ma_q_7323`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283930) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall - sample (`ma_q_7327`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182716) | Maker not recorded, 1906–08 | CC0 |
+| Sidewall (`ma_q_7329`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/60149) | Maker not recorded, 1850–60 | CC0 |
+| Album of Prints: Ornaments, Cartouches, and Frames by Cuvilliés père (`ma_q_7337`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/278809) | François de Cuvilliés the Elder, Belgian, 1695 - 1768; Franz Xaver Andreas Jungwierth, Ger, 1738 | CC0 |
+| Button (`ma_q_7487`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/279793) | Maker not recorded, late 18th century | CC0 |
+| Button (`ma_q_7494`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/47127) | Maker not recorded, 19th century | CC0 |
+| Button (`ma_q_7498`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/45601) | Maker not recorded, 19th century | CC0 |
+| Buttons (`ma_q_7502`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/41155) | Maker not recorded, late 19th century | CC0 |
+| Buttons (`ma_q_7509`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/46128) | Maker not recorded, 19th century | CC0 |
+| Buttons (2) (`ma_q_7521`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/75951) | Maker not recorded, ca. 1880 | CC0 |
+| Steel button (`ma_q_7522`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/46659) | Maker not recorded, 19th century | CC0 |
+| Brooch (`ma_q_7532`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/132566) | Maker not recorded, 1750–1800 | CC0 |
+| Brooch (`ma_q_7554`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/78483) | Maker not recorded, 19th century | CC0 |
+| Stud and buttons (`ma_q_7577`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/78506) | Maker not recorded, 19th century | CC0 |
+| Brooch (`ma_q_7586`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/146083) | Carlo Giuliano, Italian, 1831 - 1895, ca. 1890 | CC0 |
+| Locket (`ma_q_7633`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/197343) | Maker not recorded, ca. 1866 | CC0 |
+| Buckle (`ma_q_7514`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/77303) | Maker not recorded, 19th century | CC0 |
+| Pair of silver knee buckles (`ma_q_7627`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/119114) | Maker not recorded, 18th century | CC0 |
+| Cameo (`ma_q_7529`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/101468) | Maker not recorded, mid-19th century | CC0 |
+| Cameo (`ma_q_7620`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/132103) | Maker not recorded, ca. 1900 | CC0 |
+| [Pendant/brooch with portrait of a man] (`ma_q_7691`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=118345) | Unidentified; Portrait male, ca. 1848 | CC0 |
+| Irish Brooch, 1800s (`ma_q_7656`) | National Museum of American History | record NMAH-JN2016-03233-000001 | Maker not recorded, 1840-1870 | CC0 |
+| Medallions (`ma_q_7617`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/277468) | Maker not recorded, late 18th century | CC0 |
+| Tassel (`ma_q_7068`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/226540) | Maker not recorded, 17th century | CC0 |
+| Tassel (`ma_q_7092`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/15936) | Maker not recorded, 18th–19th century | CC0 |
+| Tassel (`ma_q_7120`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21571) | Maker not recorded, 17th century | CC0 |
+| Tassel (`ma_q_7133`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/133018) | Maker not recorded, 17th century | CC0 |
+| Bell pull (`ma_q_7574`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105958) | Thomas Bentley, English, 1730 – 1780; Josiah Wedgwood, English, 1730 – 1795, ca. 1780 | CC0 |
+| Fringe (`ma_q_7080`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/13994) | Maker not recorded, 16th century | CC0 |
+| Fringe (`ma_q_7116`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/13952) | Maker not recorded, 17th century | CC0 |
+| Trimming (`ma_q_7131`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/12222) | Maker not recorded, 19th century | CC0 |
+| Fringe (`ma_q_7103`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21514) | Maker not recorded, early 19th century | CC0 |
+| Fringe (`ma_q_7086`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/13999) | Maker not recorded, 17th century | CC0 |
+| Fringe (`ma_q_7098`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/14027) | Maker not recorded, 18th century | CC0 |
+| Fringe (`ma_q_7090`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/14052) | Maker not recorded, 18th century | CC0 |
+| Pleated fan (`ma_q_7489`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/47279) | Maker not recorded, 1900–1910 | CC0 |
+| Brisé fan and case (`ma_q_7515`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/53761) | Maker not recorded, 1820–1830 | CC0 |
+| Pleated fan and case (`ma_q_7551`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105712) | Maker not recorded, early 20th century | CC0 |
+| Fan leaf (`ma_q_7566`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/276764) | Maker not recorded, late 19th–19th century | CC0 |
+| Brisé fan (`ma_q_7568`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105702) | Maker not recorded, ca. 1840 | CC0 |
+| Pleated fan and case (`ma_q_7603`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105722) | Maker not recorded, ca. 1895 | CC0 |
+| Fan (`ma_q_7690`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=30077) | Unidentified (French), 1800-1900 | CC0 |
+| Brisé fan (`ma_q_7542`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39169) | Maker not recorded, ca. 1830 | CC0 |
+| Miniature brisé fan (`ma_q_7621`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/120918) | Maker not recorded, 19th century | CC0 |
+| Brisé fan (`ma_q_7538`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/41896) | Maker not recorded, 1780–1800 | CC0 |
+| Key (`ma_q_7575`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105767) | Maker not recorded, 18th century | CC0 |
+| Key (`ma_q_7576`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105576) | Maker not recorded, 18th century | CC0 |
+| Key (`ma_q_7583`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17701) | Maker not recorded, 1725–75 | CC0 |
+| Key (`ma_q_7593`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105715) | Maker not recorded, 18th century | CC0 |
+| key (`ma_q_7651`) | National Museum of American History | record NMAH-MAH-48005H | Lincoln, Abraham | CC0 |
+| Chamberlain's Key (`ma_q_7508`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/139288) | Maker not recorded, 18th century | CC0 |
+| Lock and key (`ma_q_7563`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105651) | Maker not recorded, early 19th century | CC0 |
+| Escutcheon (`ma_q_7505`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/20038) | Maker not recorded, ca. 1740–50 | CC0 |
+| Keyhole escutcheon (`ma_q_7513`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/12537) | Maker not recorded, early 19th century | CC0 |
+| Keyhole escutcheon (`ma_q_7561`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/13516) | Maker not recorded, early 19th century | CC0 |
+| Escutcheon (`ma_q_7582`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/155183) | A.W.N. Pugin, English, 1812–1852, ca. 1845 | CC0 |
+| Escutcheon (`ma_q_7584`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/13761) | Maker not recorded, ca. 1785 | CC0 |
+| Keyhole escutcheon (`ma_q_7590`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/13510) | Maker not recorded, ca. 1810–30 | CC0 |
+| Escutcheon (`ma_q_7591`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/20029) | Maker not recorded, ca. 1700 | CC0 |
+| Escutcheon (`ma_q_7623`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/20036) | Maker not recorded, ca. 1710 | CC0 |
+| Keyhole escutcheon (`ma_q_7569`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/12538) | Maker not recorded, early 19th century | CC0 |
+| Frame (`ma_q_7609`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/13726) | Maker not recorded, ca. 1820 | CC0 |
+| [Pendant/brooch with portrait of a man] (`ma_q_7703`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=118377) | Unidentified; Portrait male, 1850s | CC0 |
+| Tea and Coffee Service with Rose Medallion (`ma_q_7614`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/294462) | Fürstenberg Porcelain Manufactory, German, established 1747, early 19th century | CC0 |
+| Cartouche Design (`ma_q_7330`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/28835) | Pierre-Philippe Choffard, French, 1730–1809; Geneviève-Marguerite Chéreau, French, active, ca.1760–75 | CC0 |
+| Cartouche (Framing) Designs (`ma_q_7354`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/30982) | Jean-Baptiste Girard, French, active ca.1750 – ca.1771; Jean-Baptiste Girard, French, acti, 1754-69 | CC0 |
+| Frame, Cartouche, Bracket, and Paneling Designs (`ma_q_7357`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/30959) | Jean-Baptiste Girard, French, active ca.1750 – ca.1771; Jean-Baptiste Girard, French, acti, 1754–69 | CC0 |
+| Cartouche Design (`ma_q_7358`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/28819) | Pierre-Philippe Choffard, French, 1730–1809; Geneviève-Marguerite Chéreau, French, active, ca.1760–75 | CC0 |
+| Cartouche Design (`ma_q_7367`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/31413) | Nicolas-Jean-Baptiste Poilly, de, French, 1707 – 1780; Nicolas-Jean-Baptiste Poilly, de, F, mid- 18th century | CC0 |
+| Escutcheon, Plate 6 of Cahier de Cartouches, Set C (`ma_q_7374`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/26321) | Pierre-Philippe Choffard, French, 1730–1809, ca. 1760 | CC0 |
+| Cartouche Topped by Open Crown (`ma_q_7370`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/29179) | François de Cuvilliés the Elder, Belgian, 1695 - 1768; Franz Xaver Andreas Jungwierth, Ger, 1738 | CC0 |
+| Pair of white figure skates worn by Debi Thomas (`ma_q_6171`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2016.38.2ab) | Dr. Debra Janine Thomas, American, born 1967; Harlick Skating Boots, American, founded 193, 1980s | CC0 |
+| sled, child's (`ma_q_6001`) | National Museum of American History | record NMAH-AHB2014q058848 | Maker not recorded | CC0 |
+| Sled Decorated with Stars and Stripes (`ma_q_6111`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=31592) | Unidentified, late 19th century | CC0 |
+| Mittens (`ma_q_6027`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/159870) | Maker not recorded, 19th century | CC0 |
+| Sleigh (`ma_q_6028`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/56475) | Maker not recorded, 1853–73 | CC0 |
+| Girl Skating (`ma_q_6107`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=80645) | Abastenia St. Léger Eberle, born Webster City, IA 1878-died New York City 1942, modeled 1906 | CC0 |
+| Knitted Mittens (`ma_q_6005`) | National Museum of American History | record NMAH-79-7965 | Maker not recorded, early 19th century | CC0 |
+| Winter Skating in New Jersey (`ma_q_6109`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=75122) | Régis François Gignoux, French, born Lyon, France 1816-died Paris, France 1882; active USA, ca. 1847 | CC0 |
+| Central Park, N.Y. Winter Sports (`ma_q_6006`) | National Museum of American History | record NMAH-2003-19657 | Schile, Henry, ca 1870 | CC0 |
+| Winter Pleasure in the Country (`ma_q_6007`) | National Museum of American History | record NMAH-2003-24604-000001 | Kimmel and Forster, ca 1865 | CC0 |
+| Winter in the Country (`ma_q_6008`) | National Museum of American History | record NMAH-2003-24690-000001 | Haskell & Allen, n.d. | CC0 |
+| Winter's Enjoyment in Central Park (`ma_q_6035`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/131429) | George Blair, active United States, 19th c., ca. 1890 | CC0 |
+| Skating at Boston, from Harper's Weekly, March 13, 1859 (`ma_q_6104`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=36975) | Winslow Homer, born Boston, MA 1836-died Prout's Neck, ME 1910, 1859 | CC0 |
+| Skating on the Ladies' Skating Pond--Central Park, from Harper's Weekly, January 28, 1860 (`ma_q_6105`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=37052) | Winslow Homer, born Boston, MA 1836-died Prout's Neck, ME 1910, 1860 | CC0 |
+| The Sleighing Season--The Upset, from Harper's Weekly, January 14, 1860 (`ma_q_6106`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=36981) | Winslow Homer, born Boston, MA 1836-died Prout's Neck, ME 1910, 1860 | CC0 |
+| The Skating Season--1862, from Harper's Weekly, January 18, 1862 (`ma_q_6108`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=36989) | Winslow Homer, born Boston, MA 1836-died Prout's Neck, ME 1910, 1862 | CC0 |
+| The Sleigh Ride, Albany, NY (`ma_q_6110`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=123256) | Thomas Van Zandt, born Albany, NY 1814-died Albany, NY 1886, 1860 | CC0 |
+| Winter Scene in New Haven, Connecticut (`ma_q_6123`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=7645) | George Henry Durrie, born New Haven, CT 1820-died New Haven, CT 1863, ca. 1858 | CC0 |
+| Winter, Monadnock (`ma_q_6124`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=23961) | Abbott Handerson Thayer, born Boston, MA 1849-died Dublin, NH 1921, ca. 1900 | CC0 |
+| Winter Sunset (`ma_q_6126`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=9980) | Birge Harrison, born Philadelphia, PA 1854-died Woodstock, NY 1929, ca. 1890 | CC0 |
+| Winter Scene in Fairmount Park, Philadelphia (`ma_q_6132`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=34378) | James Bartlett Rich, born Philadelphia, PA 1866-died 1942, ca. 1910 | CC0 |
+| Path in the Snow (`ma_q_6114`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=34348) | William B. Post, born New York City 1857-died Fryeburg, ME 1925, ca. 1897 | CC0 |
+| Winter (No. 1) (`ma_q_6120`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=3456) | George Elbert Burr, born Monroe Falls, OH 1859-died Phoenix, AZ 1939, ca. 1914 | CC0 |
+| A Winter Morning--Shovelling Out, from Every Saturday, January 14, 1871 (`ma_q_6131`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=37117) | Winslow Homer, born Boston, MA 1836-died Prout's Neck, ME 1910, 1871 | CC0 |
+| Sailing Ship--off Coast of Maine (`ma_q_6145`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=18866) | William E. Norton, born Boston, MA 1843-died New York City 1916, 1876 | CC0 |
+| Ski boots worn by Seba Johnson (`ma_q_6170`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2011.163.8ab) | Raichle, Swiss, 1909 - 1999; Seba Johnson, born 1973, ca. 1988 | CC0 |
+| Valley in the Alps (`ma_q_6047`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/22425) | Frederic Edwin Church, American, 1826–1900, June–September 1868 | CC0 |
+| Bavarian Alps at Sunset, Germany (`ma_q_6050`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23701) | Frederic Edwin Church, American, 1826–1900, July 1868 | CC0 |
+| Distant Alps (`ma_q_6051`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23434) | Frederic Edwin Church, American, 1826–1900, June - August, 1868 | CC0 |
+| Sunrise over the Bernese Alps, Switzerland (`ma_q_6055`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/22966) | Frederic Edwin Church, American, 1826–1900, August 1868 | CC0 |
+| Alpine Glacier (`ma_q_6056`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23435) | Frederic Edwin Church, American, 1826–1900, June - September, 1868 | CC0 |
+| Great Aletsch Glacier, Switzerland (`ma_q_6058`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/22965) | Frederic Edwin Church, American, 1826–1900, August 1868 | CC0 |
+| Alps (`ma_q_6061`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/98814) | Arnold William Brunner, American, 1857–1925, 1883 | CC0 |
+| Winter Scene (`ma_q_6063`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/74628) | Ando Hiroshige, Japanese, 1797–1858, 1797-1858 | CC0 |
+| Hudson Valley in Winter from Church's Farm, New York (`ma_q_6037`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23419) | Frederic Edwin Church, American, 1826–1900, 1865–75 | CC0 |
+| Winter Landscape at Sunset, Hudson, New York (`ma_q_6039`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23111) | Frederic Edwin Church, American, 1826–1900, 1870–75 | CC0 |
+| Winter Sunset Across the Hudson Valley, Hudson, New York (`ma_q_6044`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/22903) | Frederic Edwin Church, American, 1826–1900, 1870–80 | CC0 |
+| Kambara, Snow at Twilight, in The Fifty-Three Stations of the Tokaido Road (Tokaido Gojusan Tsugi-no Uchi) (`ma_q_6065`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/97945) | Ando Hiroshige, Japanese, 1797–1858, ca. 1834 | CC0 |
+| Woods in Winter (`ma_q_6129`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=114183) | John F. Carlson, born Kolsebro, Sweden 1874-died New York City 1945, ca. 1912 | CC0 |
+| Snow in the Foothills (`ma_q_6130`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=17356) | Willard L. Metcalf, born Lowell, MA 1858-died New York City 1925, ca. 1920-1925 | CC0 |
+| The Vernal and Nevada Falls, from Glacier Point, Yosemite (`ma_q_6112`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=34467) | Carleton E. Watkins, born Oneonta, NY 1829-died Imola, CA 1916; Isaiah West Taber, born Be, ca. 1870, printed ca. 1875 | CC0 |
+| Capitol in Winter (`ma_q_6116`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=11336) | Bertha E. Jaques, born Covington, OH 1863-died Chicago IL 1941, n.d. | CC0 |
+| Untitled (Trees in Snow) (`ma_q_6128`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=3426) | George Elbert Burr, born Monroe Falls, OH 1859-died Phoenix, AZ 1939, 1883 | CC0 |
+| Winter Morning (`ma_q_6117`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=3458) | George Elbert Burr, born Monroe Falls, OH 1859-died Phoenix, AZ 1939, ca. 1916 | CC0 |
+| Snowboards used in agriculture (`ma_q_8000`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Snowboards_used_in_agriculture.jpg) | Syced | CC0 |
+| Austin Neill 2017-02-22 (Unsplash UEWIfiHGxxQ) (`ma_q_8001`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Austin_Neill_2017-02-22_(Unsplash_UEWIfiHGxxQ).jpg) | Austin Neill arstyy | CC0 |
+| Austin Neill 2017-02-22 (Unsplash WNdN495Ub0w) (`ma_q_8002`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Austin_Neill_2017-02-22_(Unsplash_WNdN495Ub0w).jpg) | Austin Neill arstyy | CC0 |
+| Johannes Waibel 2014 (Unsplash) (`ma_q_8005`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Johannes_Waibel_2014_(Unsplash).jpg) | Johannes Waibel jwaibel | CC0 |
+| Snowboarder at resort (Unsplash) (`ma_q_8007`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Snowboarder_at_resort_(Unsplash).jpg) | Joshua Reddekopp joshuaryanphoto | CC0 |
+| Germina ski logo (`ma_q_8009`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Germina_ski_logo.JPG) | Bananenfalter | CC0 |
+| Val Thorens, France (Unsplash RCF- l7vITo) (`ma_q_8013`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Val_Thorens,_France_(Unsplash_RCF-_l7vITo).jpg) | Urban Sanden urre | CC0 |
+| Carina Tysvær 2015 (Unsplash) (`ma_q_8016`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Carina_Tysv%C3%A6r_2015_(Unsplash).jpg) | Carina Tysvær dagny | CC0 |
+| Flipping skier (Unsplash) (`ma_q_8019`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Flipping_skier_(Unsplash).jpg) | Nick Smith nicksmith | CC0 |
+| Mt Baker Ski Area Chair 5 and Gabl's run (`ma_q_8020`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Mt_Baker_Ski_Area_Chair_5_and_Gabl%27s_run.jpg) | SherpardH1239a | CC0 |
+| Cross Country Skiing (Unsplash) (`ma_q_8025`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Cross_Country_Skiing_(Unsplash).jpg) | Alec Moore alecmmoore | CC0 |
+| Cross-country skiing with clear sky (`ma_q_8026`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Cross-country_skiing_with_clear_sky.jpg) | Martin Eklund | CC0 |
+| 500px photo (4400830) (`ma_q_8028`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:500px_photo_(4400830).jpeg) | Alexander Khomutov | CC0 |
+| Stella Caraman 2015 (Unsplash) (`ma_q_8032`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stella_Caraman_2015_(Unsplash).jpg) | Stella Caraman stellacaraman | CC0 |
+| Arc 1950 and Arc 2000 seen from the south (`ma_q_8061`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Arc_1950_and_Arc_2000_seen_from_the_south.jpg) | DimiTalen | CC0 |
+| Chamonix mountains (Unsplash) (`ma_q_8062`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Chamonix_mountains_(Unsplash).jpg) | Chris Biron biron | CC0 |
+| Cristian Grecu 2017-05-23 (Unsplash) (`ma_q_8063`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Cristian_Grecu_2017-05-23_(Unsplash).jpg) | Cristian Grecu taguwan | CC0 |
+| Tennis racket used by Althea Gibson (`ma_q_6158`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2014.205.2.1) | Wilson Sporting Goods Co., American, founded 1914; Althea Gibson, American, 1927 - 2003, ca. 1960 | CC0 |
+| Badminton racket from the Rock Rest Tourist Home (`ma_q_6162`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2011.12.47.2) | Victoria; Clayton Sinclair, American; Hazel Sinclair, American; Rock Rest Tourist Home, Am, mid 20th century | CC0 |
+| Kourt King croquet game set mallets from Rock Rest Tourist Home (`ma_q_6163`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2011.12.32.3.1-.6) | Indiana Handle Company, Inc., American, founded 1932; Clayton Sinclair, American; Hazel Si, mid 20th century | CC0 |
+| Kourt King croquet game set balls from Rock Rest Tourist Home (`ma_q_6164`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2011.12.32.2.1-.6) | Indiana Handle Company, Inc., American, founded 1932; Clayton Sinclair, American; Hazel Si, mid 20th century | CC0 |
+| Interworld Marketing Inc. badminton racket from the Rock Rest Tourist Home (`ma_q_6165`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2011.12.47.1) | Interworld Marketing Inc., American, founded 1970; Clayton Sinclair, American; Hazel Sincl, after 1970 | CC0 |
+| Trophy awarded to the Texas Southern University Debate Team (`ma_q_6166`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2015.233) | A.C. Rehberger Company, American, founded 1912; Texas Southern University, American, found, 1967 | CC0 |
+| Tennis racquet used by Althea Gibson (`ma_q_6167`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2014.205.3.1) | Althea Gibson, American, 1927 - 2003, mid 20th century - late 20th century | CC0 |
+| Kourt King croquet game set stakes from Rock Rest Tourist Home (`ma_q_6161`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2011.12.32.4.1-.2) | Indiana Handle Company, Inc., American, founded 1932; Clayton Sinclair, American; Hazel Si, mid 20th century | CC0 |
+| Golf tees belonging to Ethel Funches (`ma_q_6159`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2015.249.7.1-.2) | Ethel Funches, American, 1913 - 2010, late 20th century | CC0 |
+| Trophy cup given by the Grand United Order of Odd Fellows (`ma_q_6169`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2011.89.1) | Rockford Silver Plate Company, founded, 1882; Grand United Order of Odd Fellows, American,, 1907 | CC0 |
+| Croquet Player (`ma_q_6100`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/129850) | Charles Dana Gibson, American, 1867–1944, ca. 1900 | CC0 |
+| Wooden paddle (`ma_q_6157`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2017.108.27.1) | Unidentified, 19th or 20th century | CC0 |
+| Black cotton bathing shoes with white laces (`ma_q_6156`) | National Museum of African American History and Culture | [link](https://nmaahc.si.edu/object/nmaahc_2007.3.859ab) | Unidentified; Black Fashion Museum, American, 1979 - 2007, ca. 1910 | CC0 |
+| Four Rowboats with Children (`ma_q_6075`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/18820) | Winslow Homer, American, 1836–1910, 1880 | CC0 |
+| Canoe with Three Men (`ma_q_6080`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/19045) | Winslow Homer, American, 1836–1910, 1897 | CC0 |
+| Canoe with Two Men (`ma_q_6086`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/19046) | Winslow Homer, American, 1836–1910, 1895 | CC0 |
+| Two Girls in a Rowboat (`ma_q_6090`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/18957) | Winslow Homer, American, 1836–1910, 1880 | CC0 |
+| Two ladies in a rowboat (`ma_q_6103`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/103727) | Léon Marie Coutil, French, 1856 - 1943, 1881 | CC0 |
+| The Canoe (`ma_q_6139`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=24525) | Unidentified, n.d. | CC0 |
+| Untitled (sailboat in river) (`ma_q_6141`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=1045) | Edward Mitchell Bannister, born St. Andrews, New Brunswick, Canada 1828-died Providence, R, 1876 | CC0 |
+| Canoe Race Near Sault Ste. Marie (`ma_q_6144`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=3983) | George Catlin, born Wilkes-Barre, PA 1796-died Jersey City, NJ 1872, 1836-1837 | CC0 |
+| Children Swimming in the Summer (`ma_q_6102`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/74630) | Ando Hiroshige, Japanese, 1797–1858, 1797-1858 | CC0 |
+| Kayaker on the Speed River in Riverside Park 1 (`ma_q_8100`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Kayaker_on_the_Speed_River_in_Riverside_Park_1.jpg) | Terry.grignon | CC0 |
+| Kayaker on the Speed River in Riverside Park 2 (`ma_q_8101`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Kayaker_on_the_Speed_River_in_Riverside_Park_2.jpg) | Terry.grignon | CC0 |
+| Anna Marie Island Kayaking (`ma_q_8103`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Anna_Marie_Island_Kayaking.jpg) | Kurt Kaiser | CC0 |
+| Plimpton roller skate (`ma_q_6004`) | National Museum of American History | record NMAH-2004-11287 | Maker not recorded | CC0 |
+| 2010 Bowl Skateboarding Corner Indy (8420189509) (`ma_q_8068`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:2010_Bowl_Skateboarding_Corner_Indy_(8420189509).jpg) | Wendelin Jacober from Luzern, Schweiz | CC0 |
+| In The Zone (157931507) (`ma_q_8069`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:In_The_Zone_(157931507).jpeg) | Mohamed Hayibor | CC0 |
+| Jevgenij Voronov 2016 (Unsplash) (`ma_q_8071`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Jevgenij_Voronov_2016_(Unsplash).jpg) | Jevgenij Voronov jevgenijvoronov | CC0 |
+| Jordan McQueen 2014-10-02 (Unsplash) (`ma_q_8072`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Jordan_McQueen_2014-10-02_(Unsplash).jpg) | Jordan McQueen jordanfmcqueen | CC0 |
+| Man-person-street-sidewalk (24218589762) (`ma_q_8073`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Man-person-street-sidewalk_(24218589762).jpg) | www.Pixel.la Free Stock Photos | CC0 |
+| Mike Wilson 2016-05-08 (Unsplash) (`ma_q_8074`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Mike_Wilson_2016-05-08_(Unsplash).jpg) | Mike Wilson mkwlsn | CC0 |
+| Pietrasanta, Italy (Unsplash) (`ma_q_8077`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Pietrasanta,_Italy_(Unsplash).jpg) | Bob Daamen bobdaamen | CC0 |
+| Racing skaters (Unsplash) (`ma_q_8079`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Racing_skaters_(Unsplash).jpg) | Alternate Skate alternateskate | CC0 |
+| Atardeskate (15926277795) (`ma_q_8082`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Atardeskate_(15926277795).jpg) | Papa Pic from Eldorado, Argentina | CC0 |
+| Samm Escobar 2017 (Unsplash) (`ma_q_8084`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Samm_Escobar_2017_(Unsplash).jpg) | Samm Escobar sammescobar | CC0 |
+| Surf Pounding Against the Rocky Maine Coast (`ma_q_6097`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/22388) | Frederic Edwin Church, American, 1826–1900, 1862 | CC0 |
+| Maine Surf, Mt. Desert Island (`ma_q_6099`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23639) | Frederic Edwin Church, American, 1826–1900, 1850 | CC0 |
+| Surf (`ma_q_6138`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=20874) | William Trost Richards, born Philadelphia, PA 1833-died Newport, RI 1905, 1870 | CC0 |
+| Surf (`ma_q_6142`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=31658) | Eva Auld Watson, born TX 1888-died New York City 1948, n.d. | CC0 |
+| Surf Breaking, Cranberry Island (`ma_q_6147`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=24271) | Allen Tucker, born Brooklyn, NY 1866-died New York City 1939, 1913 | CC0 |
+| Inlet with Sailboat, Maine (`ma_q_6146`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=20202) | Maurice Prendergast, born St. John's, Newfoundland 1858-died New York City 1924, ca. 1913-1915 | CC0 |
+| Adam Horton 2015 (Unsplash) (`ma_q_8085`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Adam_Horton_2015_(Unsplash).jpg) | Adam Horton adamoutdoors | CC0 |
+| Biarritz, France (Unsplash 8qYThFAxsCs) (`ma_q_8087`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Biarritz,_France_(Unsplash_8qYThFAxsCs).jpg) | Léa Dubedout leadbt | CC0 |
+| CaliBeach (Unsplash) (`ma_q_8088`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:CaliBeach_(Unsplash).jpg) | Parker Gibbs parkergibbsmccullough | CC0 |
+| Calm blue sea surfing (Unsplash) (`ma_q_8089`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Calm_blue_sea_surfing_(Unsplash).jpg) | Seth Doyle sethdoylee | CC0 |
+| Henriette Welz 2015-12-02 (Unsplash) (`ma_q_8092`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Henriette_Welz_2015-12-02_(Unsplash).jpg) | Henriette Welz henriettewelz | CC0 |
+| Iván (173983283) (`ma_q_8093`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Iv%C3%A1n_(173983283).jpeg) | San Dta | CC0 |
+| Jeremy Bishop 2016-04-04 (Unsplash PJGOSjPZVuI) (`ma_q_8094`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Jeremy_Bishop_2016-04-04_(Unsplash_PJGOSjPZVuI).jpg) | Jeremy Bishop tidesinourveins | CC0 |
+| Julian Summa 2017 (Unsplash) (`ma_q_8095`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Julian_Summa_2017_(Unsplash).jpg) | Julian Summa adventureoriented | CC0 |
+| Magnezis magnestic 2016 (Unsplash) (`ma_q_8096`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Magnezis_magnestic_2016_(Unsplash).jpg) | magnezis magnestic agneska | CC0 |
+| Marcus Dall Col 2014-10-01 (Unsplash Slq6WuNVeAc) (`ma_q_8097`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Marcus_Dall_Col_2014-10-01_(Unsplash_Slq6WuNVeAc).jpg) | Marcus Dall Col marcusdallcol | CC0 |
+| Tricycle, Patent Model (`ma_q_6021`) | National Museum of American History | record NMAH-MAH-784D | Fowler, Francis; Fowler, Francis, 1880; 1880-02-03 | CC0 |
+| Velocipede Patent Model (`ma_q_6022`) | National Museum of American History | record NMAH-MAH-784A | Hammelmann, Charles, 1800; 1880-03-02 | CC0 |
+| Bullitt Yellow Vintage (`ma_q_8112`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Bullitt_Yellow_Vintage.jpg) | DantieH | CC0 |
+| Woman on Bicycle (`ma_q_6150`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=71615) | Unidentified, after 1895 | CC0 |
+| Bicyclists (`ma_q_6151`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=71616) | Unidentified, after 1895 | CC0 |
+| Bearings, the Cycling Magazine (`ma_q_6153`) | Smithsonian American Art Museum | [link](https://americanart.si.edu/collections/search/artwork/?id=5840) | Charles Arthur Cox, ca. 1895-1896 | CC0 |
+| Brioche d'automne (`ma_q_8110`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Brioche_d%27automne.jpg) | Meuhwee | CC0 |
+| Fat Chance Kicker Mountain Bike (`ma_q_8129`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Fat_Chance_Kicker_Mountain_Bike.jpg) | Craigrelish | CC0 |
+| Dsc 0107 Jpg (167918899) (`ma_q_8124`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Dsc_0107_Jpg_(167918899).jpeg) | Vtx | CC0 |
+| Building-vintage-bike-monument (24325493685) (`ma_q_8111`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Building-vintage-bike-monument_(24325493685).jpg) | www.Pixel.la Free Stock Photos | CC0 |
+| Dans les herbes hautes (`ma_q_8120`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Dans_les_herbes_hautes.jpg) | Meuhwee | CC0 |
+| Bike Lane Sign (`ma_q_8104`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Bike_Lane_Sign.jpg) | Sabatoj | CC0 |
+| Black Bicycle (`ma_q_8107`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Black_Bicycle.jpg) | Galaxypengu0 | CC0 |
+| F-Orts Training-106 (`ma_q_8127`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:F-Orts_Training-106.jpg) | BCF-gebruiker | CC0 |
+| End cap derailleur shift cable (`ma_q_8125`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:End_cap_derailleur_shift_cable.jpg) | Jberkel | CC0 |
+| BMX & VTT (`ma_q_8108`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:BMX_%26_VTT.jpg) | Mathious Ier | CC0 |
+| Patrick Hendry 2016-10-01 (Unsplash) (`ma_q_8029`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Patrick_Hendry_2016-10-01_(Unsplash).jpg) | Patrick Hendry worldsbetweenlines | CC0 |
+| Snuff box (`ma_q_7492`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/19312) | Maker not recorded, early 19th century | CC0 |
+| matchsafe (`ma_q_7516`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/162042) | Maker not recorded, 19th century | CC0 |
+| Matchsafe (`ma_q_7518`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/158570) | Theodore B. Starr, 1905–15 | CC0 |
+| Casket with hinged lid (`ma_q_7526`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/112185) | Maker not recorded, mid–late 18th century | CC0 |
+| Snuff Box (`ma_q_7634`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/139273) | Maker not recorded, ca. 1750 | CC0 |
+| Snuffbox (`ma_q_7570`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/47440) | Pierre Fromery, French, 1655–1738; Christian Frederich Herold, German, 1700–1779; Fromery, ca. 1750 | CC0 |
+| Candlestick and socket (`ma_q_7540`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160220) | Maker not recorded, late 18th–early 19th century | CC0 |
+| Candlestick (`ma_q_7559`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/271252) | Maker not recorded, 1750–65 | CC0 |
+| Candlestick (One of a Pair) (`ma_q_7546`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/194963) | Volkstedt-Rudolstadt Porcelain Manufactory, German, established 1762, 18th century | CC0 |
+| Candlestick (`ma_q_7604`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/159260) | Maker not recorded, late 18th century | CC0 |
+| Perfume Bottle from Traveling Dressing Case (`ma_q_7533`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/181399) | Thomas Whitehouse, British, active 1848-98; Asprey & Son Co., London, England, 1872 - 1879, 1875 | CC0 |
+| Matchsafe (`ma_q_7512`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/178901) | Maker not recorded, 1882–96 | CC0 |
+| Inkwell and stand (`ma_q_7543`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/155493) | Maker not recorded, 18th century | CC0 |
+| Teapot with Rose Medallion (`ma_q_7594`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/58912) | Fürstenberg Porcelain Manufactory, German, established 1747, early 19th century | CC0 |
+| Cup and Saucer with Putti Medallion (`ma_q_7616`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/58664) | Gotha Porcelain Factory, German, established ca. 1757, 1860–1885 | CC0 |
+| Locket with dictionary (`ma_q_7602`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/139057) | Maker not recorded, 19th century | CC0 |
+| Matchsafe Depicting Train Ticket and View of Monte Carlo (`ma_q_7618`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/158338) | Maker not recorded, late 19th century | CC0 |
+| Tooth Key (`ma_q_7641`) | National Museum of American History | record NMAH-AHB2011q44006 | Maker not recorded | CC0 |
+| Pen used to sign the Woman Suffrage Joint Resolution, 1919 (`ma_q_7642`) | National Museum of American History | record NMAH-JN2019-00457-000001 | Marshall, Thomas R., June 4, 1919; June 5, 1919 | CC0 |
+| Bell Jar (`ma_q_7675`) | National Museum of American History | record NMAH-ET2014-03905-000001 | Priestley, Joseph | CC0 |
+| Hand Bell (`ma_q_7644`) | National Museum of American History | record NMAH-AHB2013q101204 | Maker not recorded, 19th century | CC0 |
+| Clip (`ma_q_7571`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/140444) | Maker not recorded, ca. 1900 | CC0 |
+| Bobbins for lace making (`ma_q_7027`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/71182) | Maker not recorded, 18th–19th century | CC0 |
+| Spetsmönstret (Lace pattern) (`ma_q_7046`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/198125) | Rörstrand Porcelain Factory, Founded in Sweden, 1726, ca. 1885 | CC0 |
+| 5c Russell, Morgan and Company revenue stamp single (`ma_q_7425`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_1998.2013.5420.1) | Maker not recorded, 1881 | CC0 |
+| 1c Jas. L. Clark revenue stamp single (`ma_q_7428`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_1998.2013.5108.1) | Maker not recorded, 1873 | CC0 |
+| Postage Due Stamp (`ma_q_7433`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_2005.2001.313) | Bureau of Engraving and Printing, 1895 | CC0 |
+| 3c Washington with Waterbury, CT Valentine's Day on piece (`ma_q_7446`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_0.260305.156.78.13) | Maker not recorded, c. 1870 | CC0 |
+| 4c Perry Davis and Son revenue stamp single (`ma_q_7456`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_1998.2013.5226.1) | Maker not recorded, 1869 | CC0 |
+| Postage Due Stamp (`ma_q_7472`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_2005.2001.319) | Bureau of Engraving and Printing, 1895 | CC0 |
+| 1c W.D. Curtis Matches revenue stamp single (`ma_q_7474`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_1998.2013.5112.1) | Maker not recorded, 1869 | CC0 |
+| Postage Due Stamp (`ma_q_7476`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_2005.2001.300) | Bureau of Engraving and Printing, 1894 | CC0 |
+| 1c Dr. D. Jayne and Son revenue stamp single (`ma_q_7432`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_1998.2013.5272.1) | Maker not recorded, 1863 | CC0 |
+| 2c Dr. D. Jayne and Son revenue stamp single (`ma_q_7458`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_1998.2013.5273.1) | Maker not recorded, 1863 | CC0 |
+| $5,000 Washington Documentary Persian Rug revenue stamp trial color essay (`ma_q_7484`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_0.203453(1).18.27.1) | Maker not recorded, 1871 | CC0 |
+| Post office box rental receipt (`ma_q_7466`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_2002.2005.2) | Maker not recorded, January 1 - April 1, 1898 | CC0 |
+| $50 Documentary Internal Revenue revenue stamp single (`ma_q_7435`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_1998.2013.3257.1) | Maker not recorded, 1862 | CC0 |
+| 1c Ives Matches revenue stamp single (`ma_q_7419`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_1998.2013.5135.1) | Maker not recorded, 1867 | CC0 |
+| 10c Washington Valentine cover (`ma_q_7429`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_2003.2019.2.1) | Rawdon, Wright, Hatch & Edson, 1848-1851 | CC0 |
+| Presbyterian Board of Foreign Missions stampless folded letter (`ma_q_7416`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_0.288856.1) | Maker not recorded, August 5, 1846 | CC0 |
+| Stampless Cover (`ma_q_7421`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_1984.0531.702) | Maker not recorded, 1849 | CC0 |
+| Stampless Cover (`ma_q_7442`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_1977.0322.4) | Maker not recorded, 1850 | CC0 |
+| 25c single letter rate more than 400 miles Arkansas Territory stampless cover (`ma_q_7443`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_2007.2004.6.1) | Maker not recorded, March 3, 1832 | CC0 |
+| Stampless Cover (`ma_q_7453`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_2007.2004.42) | Maker not recorded, 1851-1855 | CC0 |
+| Graf Zeppelin Test Flight postcard (`ma_q_7473`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_0.222097.2.14.1) | Maker not recorded, 1929 | CC0 |
+| Post office box rental receipt (`ma_q_7481`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_2002.2005.1) | Maker not recorded, October 1 - January 1, 1897 | CC0 |
+| Postcard (`ma_q_7469`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_0.214896.68) | Maker not recorded, 1918 | CC0 |
+| 4c Dr. John Bull revenue stamp single (`ma_q_7464`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_1998.2013.5201.1) | Maker not recorded, 1866 | CC0 |
+| Post Office seal (`ma_q_7441`) | National Postal Museum | [link](https://postalmuseum.si.edu/object/npm_2011.2004.18) | Maker not recorded, 1892 | CC0 |
+| Minchiate (Tarot) Playing Card (`ma_q_7333`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17419) | Maker not recorded, 17th century | CC0 |
+| Minchiate (Tarot) Playing Card (`ma_q_7338`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17404) | Maker not recorded, 17th century | CC0 |
+| Minchiate (Tarot) Playing Card (`ma_q_7339`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17488) | Maker not recorded, 17th century | CC0 |
+| Minchiate (Tarot) Playing Card (`ma_q_7346`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17497) | Maker not recorded, 17th century | CC0 |
+| Minchiate (Tarot) Playing Card (`ma_q_7356`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17478) | Maker not recorded, 17th century | CC0 |
+| Minchiate (Tarot) Playing Card (`ma_q_7360`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17395) | Maker not recorded, 17th century | CC0 |
+| Playing card (`ma_q_7350`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/53550) | Maker not recorded, ca. 1855 | CC0 |
+| Playing card (`ma_q_7363`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/53542) | Maker not recorded, ca. 1855 | CC0 |
+| Membership Certificate, "Decatur Fire Company" (`ma_q_7400`) | National Museum of American History | record NMAH-AHB2011q00973 | Duval, Peter S., ca 1871 | CC0 |
+| Membership Certificate, "Phoenix Hose, Hook and Ladder Co. No. 1. Phoenixville" (`ma_q_7391`) | National Museum of American History | record NMAH-AHB2011q00963 | Mayer & Merkel, ca 1878 | CC0 |
+| Membership Certificate, "Friendship Fire Company, We Strive to Save in Time of Need" (`ma_q_7380`) | National Museum of American History | record NMAH-AHB2011q00990 | Haehnlen, Jacob, ca 1868 | CC0 |
+| Membership Certificate, "San Francisco Fire Department" (`ma_q_7404`) | National Museum of American History | record NMAH-AHB2011q00994 | Nahl, Charles, ca 1855 | CC0 |
+| Ribbon (`v_7051`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21452) | Maker not recorded, mid-19th century | CC0 |
+| Band (`v_7054`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/133400) | Maker not recorded, 16th century | CC0 |
+| Trimming (`v_7061`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17124) | Maker not recorded, 19th century | CC0 |
+| Trimming (`v_7063`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17300) | Maker not recorded, 19th century | CC0 |
+| Ribbon (`v_7064`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/40132) | Maker not recorded, 1887 | CC0 |
+| Trimming (`v_7065`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17144) | Maker not recorded, 19th century | CC0 |
+| Trimming (`v_7067`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17134) | Maker not recorded, 19th century | CC0 |
+| Trimming (`v_7070`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17336) | Maker not recorded, 19th century | CC0 |
+| Trimming (`v_7073`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17339) | Maker not recorded, 19th century | CC0 |
+| Trimming (`v_7075`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17120) | Maker not recorded, 19th century | CC0 |
+| Band (`v_7082`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148289) | Maker not recorded, 16th–17th century | CC0 |
+| Band (`v_7083`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/59497) | Maker not recorded, 17th century | CC0 |
+| Band (`v_7088`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/110476) | Maker not recorded, 17th century | CC0 |
+| Band (`v_7093`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/102371) | Maker not recorded, late 16th–early 17th century | CC0 |
+| Trimming (`v_7097`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17282) | Maker not recorded, 19th century | CC0 |
+| Trimming (`v_7107`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17100) | Maker not recorded, 19th century | CC0 |
+| Band (`v_7109`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/152041) | Maker not recorded, 16th century | CC0 |
+| Trimming (`v_7110`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17136) | Maker not recorded, 19th century | CC0 |
+| Trimming (`v_7117`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17295) | Maker not recorded, 19th century | CC0 |
+| Trimming (`v_7119`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/78434) | Maker not recorded, 18th century | CC0 |
+| Trimming (`v_7126`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17320) | Maker not recorded, 19th century | CC0 |
+| Trimming (`v_7127`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17342) | Maker not recorded, 19th century | CC0 |
+| Band (`v_7132`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148305) | Maker not recorded, 16th–17th century | CC0 |
+| Trimming (`v_7134`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17294) | Maker not recorded, 19th century | CC0 |
+| Band (`v_7135`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148237) | Maker not recorded, 17th century | CC0 |
+| Trimming (`v_7139`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17287) | Maker not recorded, ca. 1830 | CC0 |
+| Livery trimming (`v_7060`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/14125) | Maker not recorded, 17th century | CC0 |
+| Textile (`v_7211`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44565) | Maker not recorded, early 19th century | CC0 |
+| Textile (`v_7252`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151815) | Maker not recorded, ca. 1800 | CC0 |
+| Trimming fragment (`v_7124`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/7041) | Maker not recorded, 19th century | CC0 |
+| Trimming (`v_7058`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/102391) | Maker not recorded, 18th century | CC0 |
+| Band (`l_7066`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/53245) | Maker not recorded, 18th century | CC0 |
+| Band (`l_7096`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/101932) | Maker not recorded, 1740–55 | CC0 |
+| Band (`l_7100`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182774) | Maker not recorded, early 17th century | CC0 |
+| Band (`l_7101`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/113971) | Maker not recorded, 1600–1650 | CC0 |
+| Band (`l_7108`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/132975) | Maker not recorded, early 18th century | CC0 |
+| Band (`l_7115`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/95015) | Maker not recorded, 1550–1600 | CC0 |
+| Band (`l_7118`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/71117) | Maker not recorded, late 19th–early 20th century | CC0 |
+| Edging (`l_7007`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/45236) | Maker not recorded, 19th century | CC0 |
+| Edging (`l_7025`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/101953) | Maker not recorded, late 16th–early 17th century | CC0 |
+| Edging (`l_7048`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/59511) | Maker not recorded, 19th century | CC0 |
+| Border (`l_7146`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148102) | Maker not recorded, 18th century | CC0 |
+| Border (`l_7156`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105370) | Maker not recorded, late 19th century | CC0 |
+| Border (`l_7161`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/132727) | Maker not recorded, mid-18th century | CC0 |
+| Border (`l_7178`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/132852) | Maker not recorded, 1600–1650 | CC0 |
+| Bobbin Lace 2 (`l_7044`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/59494) | Maker not recorded, 17th century | CC0 |
+| Band (`l_7106`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44670) | Maker not recorded, 19th century | CC0 |
+| Band (`l_7094`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/53327) | Maker not recorded, 17th–18th century | CC0 |
+| Edging (`l_7029`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/59524) | Maker not recorded, 19th century | CC0 |
+| Frieze (`q_7140`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160872) | Maker not recorded, 1905–1915 | CC0 |
+| Border (`q_7143`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/43626) | Maker not recorded, 1795–1805 | CC0 |
+| Frieze (`q_7144`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161030) | Hobbs, Benton & Heath, Hoboken, New Jersey, 1905–1915 | CC0 |
+| Frieze (`q_7147`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161243) | Potter Wall Paper Mills, 1905–1915 | CC0 |
+| Frieze (`q_7155`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160760) | Hitchner and Yerkes, 1905–1915 | CC0 |
+| Border (`q_7158`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/216052) | Maker not recorded, ca. 1850 | CC0 |
+| Border (`q_7160`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/72420) | Maker not recorded, 1850–65 | CC0 |
+| Frieze (`q_7172`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161680) | Standard Wall-Paper Company, Standard Wall-Paper Company, Sandy Hill, New York, 1905–1915 | CC0 |
+| Frieze (`q_7173`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161103) | S.A. Maxwell & Co., 1905–1915 | CC0 |
+| Frieze (`q_7179`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/71079) | William Burges, 1827 – 1881; James Shoolbred & Co., ca. 1875 | CC0 |
+| Frieze (`q_7180`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161152) | York Card & Paper Co., 1891, 1905–1915 | CC0 |
+| Border (`q_7181`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149119) | Maker not recorded, 1825–40 | CC0 |
+| Frieze (`q_7182`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160650) | Cresswell & Washburn Ltd, Philadelphia, Pennsylvania, 1880 - 1900, 1905–1915 | CC0 |
+| Frieze (`q_7184`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161611) | Robert Graves Co., New York, New York, 1905–1915 | CC0 |
+| Frieze (`q_7189`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160768) | Wm. Campbell Wall Paper Company, 1872, 1905–1915 | CC0 |
+| Frieze (`q_7142`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148846) | Maker not recorded, 1870–1900 | CC0 |
+| Textile (`q_7194`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/102384) | Maker not recorded, 1850–70 | CC0 |
+| Textile (`q_7208`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/293750) | Unknown, ca. 1900 | CC0 |
+| Textile (`q_7213`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/209280) | Maker not recorded, early 19th century | CC0 |
+| Textile (`q_7219`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/120075) | Maker not recorded, ca. 1825 | CC0 |
+| Textile (`q_7220`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/115560) | Maker not recorded, late 19th century | CC0 |
+| Textile (`q_7225`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/167055) | Maker not recorded, ca. 1784 | CC0 |
+| Textile (`q_7242`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/110219) | Maker not recorded, early 18th–early 19th century | CC0 |
+| Textile (`q_7246`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151656) | Maker not recorded, ca. 1825 | CC0 |
+| Textile (`q_7197`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/24678) | Maker not recorded, 17th century | CC0 |
+| Sidewall sample (`q_7263`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/284605) | Maker not recorded, 1880–90 | CC0 |
+| Sidewall (`q_7264`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161629) | Middleton Paper Company, 1905–1915 | CC0 |
+| Sidewall (`q_7270`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283896) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall - sample (`q_7278`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182656) | Maker not recorded, 1906–07 | CC0 |
+| Sidewall (`q_7279`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161261) | Maker not recorded, 1905–1915 | CC0 |
+| Sidewall (`q_7282`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/176365) | Maker not recorded, 1875–99 | CC0 |
+| Sidewall (`q_7290`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283924) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall (`q_7297`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283933) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall (`q_7300`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160480) | S.A. Maxwell & Co., 1905–1915 | CC0 |
+| Sidewall sample (`q_7305`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/284637) | Maker not recorded, 1880–90 | CC0 |
+| Sidewall (`q_7307`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/146561) | Jones and Erwin, Inc., 1820–30 | CC0 |
+| Sidewall (`q_7311`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148386) | York Wall Paper Company, 1895, 1895–1905 | CC0 |
+| Sidewall - sample (`q_7316`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148357) | M.H. Birge & Sons Co., 1834, 1890–1910 | CC0 |
+| Sidewall (`q_7318`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151597) | Maker not recorded, 1885–1905 | CC0 |
+| Sidewall (`q_7323`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283930) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall - sample (`q_7327`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182716) | Maker not recorded, 1906–08 | CC0 |
+| Album of Prints: Ornaments, Cartouches, and Frames by Cuvilliés père (`q_7337`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/278809) | François de Cuvilliés the Elder, Belgian, 1695 - 1768; Franz Xaver Andreas Jungwierth, Ger, 1738 | CC0 |
+| Textile (`q_7201`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44485) | Maker not recorded, early 19th century | CC0 |
+| Sidewall (`q_7265`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151599) | Maker not recorded, ca. 1880 | CC0 |
