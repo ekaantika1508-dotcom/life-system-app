@@ -126,3 +126,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - View `#exam`, only for nursing workers and nursing students (`TIERX()===2`), like `#plib`. Data `data/pquiz.json`: `q` `[id, source, question, [right, wrong, wrong, wrong], reason]`, `c` cases, `src` sources, `info` facts about the exam with the section of the PflAPrV. First letter of the id = competence area (a to e = I to V). All texts `German|English|Indonesian`; the right answer always stands first in the file and is shuffled on screen.
 - A new question needs a source that was really read (law, DNQP extract, guideline, RKI, gesund.bund.de), our own wording, three plausible wrong answers of similar length and no doses. Never copy real exam questions, never call them official. Do not reuse an id: progress is stored under it.
 - `S.pqz[id]` = `[times, 1 if right last time, date]`, `S.pqd` exam date, `S.pqt` translation shown. Own answers to cases are notes `S.pln['x:<case>:<n>']`.
+
+## Tester codes (v2.55)
+- Settings card `#tcCard` and invitation link `…/#test=CODE`. Table `vouchers` (hash of `lifesystem-voucher|CODE`, label, kind, max_devices, active) and `voucher_uses`; RPC `redeem_voucher(code, device)` answers `tester`, `bad` or `full`. Only hashes are stored; never write a code into the repository.
+- `S.tst` marks a tester. Testers have their own account and role and never get the developer view (`S.devb`). The app is open to everyone at the moment, so a code unlocks nothing extra yet; if content is limited later, check it on the server.
