@@ -167,3 +167,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - No AI is built in. The person copies a request into an AI app of their choice and pastes lines `Q: R: W: E:` back. Built-in AI needs the owner's decision (costs, data protection) and a new consent.
 - Files: PDF (PDF.js), .docx and .pptx (own small ZIP reader with a size limit), text. No OCR: do not promise reading scans or photos.
 - The exam date is mirrored into `S.L.exam` as `pr`+id, so month and year show it.
+
+## Varied themes (v2.60)
+- Owner rule (23 Dec 2026): themes must be varied, creative and keep growing; no repeating the same theme or the same page in other colours. A picture is used in at most three kits, and two themes share at most about 20 % of their pictures.
+- `ST60[theme]` = own shape and own title font. `LYS[theme]` = the pages a theme offers (13 signature + 8 paper + 6 tracker layouts, a different choice for each theme, signature pages first). All keys `h_<theme>_<0-75>` keep working for saved pages. A new theme needs an entry in `ST60`.
+- Layouts 52 to 75 (72 and 73 are spreads) are drawn by `D60`: letters Y (shape), G (piece without tape), N (words), H (lines), U (tape), `R <frame>`; colours are places in the palette `TPAL[theme][4]`; text picks a readable colour for what lies under it.
+- Pictures `ma_q_*` (`q:` in the kits) in `data/atlas4-7.json`, all Smithsonian CC0.
