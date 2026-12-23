@@ -260,3 +260,10 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Themes `glaze`, `screens`, `nouveau`, `openair`; pictures `ma_q_9xxx` (a letter at the end = another crop of the same work) in `data/atlas16-19.json`, all Smithsonian CC0. Stencil patterns belong to the group `xgPaper`.
 - `HXS` lists stickers that no menu offers any more (heads without a body, cut-off animals, paper dolls, private letters, syringes, weapons, unclear objects), `HT` in the last block before the events does the same for old example pages. The pictures stay in `data/`, because saved pages use them. Never put them back; add a key there instead of deleting a picture.
 - Never offer a stamp, letter or photo with signs of a hateful regime or a private address: read what is written on old post before using it.
+
+## Newspaper cuttings, sticky notes, groups that fit (v2.75)
+- Owner rule (23 Dec 2026): a sticker group holds only what its name says. `RG` in the v2.75 block moves a key to its right group for every menu; check each new picture against the group name (all 11 languages) and add a key there when needed.
+- `ma_nw_<en|de|id>_*` (`data/news-*.json`, groups nwEn, nwDe, nwId) are drawn newspaper cuttings with our own sentences; `ma_nt_*` (`data/notes.json`, ntA, ntW) are sticky notes. They show in every theme, the person's language first. Generator: `/mnt/project-files/app/v2.75/clip/`. Never quote a real newspaper or a modern author.
+- Drawn tapes `x_*` in `data/tapes3.json`, own designs.
+- `render()` keeps the place on the page when the same page is drawn again; do not add a `scrollTo(0,0)` to an action that stays on its page.
+- New poems: check the wording in at least one printed or public source before adding a line; Indonesian pantun are traditional.

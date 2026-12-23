@@ -2668,3 +2668,6 @@ Works released as CC0 by the Smithsonian. PFLEGIORA only cut them out, cropped t
 | The Mouth of the River (`ma_q_9555`) | National Museum of Asian Art | [link](https://asia.si.edu/object/F1902.171a-b/) | James McNeill Whistler (1834-1903), 1881-1883 | CC0 |
 | Blue and Emerald: Coal Mine (`ma_q_9556`) | National Museum of Asian Art | [link](https://asia.si.edu/object/F1902.153a-b/) | James McNeill Whistler (1834-1903), 1883 or 1884 | CC0 |
 | Palette-Shaped Butter Dish (`ma_q_9600`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/200036) | Meriden Silver Plate Company, Meriden, Connecticut, 1869–1898, ca. 1880 | CC0 |
+
+## Newspaper cuttings, sticky notes and drawn tapes (v2.75)
+- `data/news-en.json`, `data/news-de.json`, `data/news-id.json`, `data/notes.json`, `data/tapes3.json`: own artwork and own texts, set in SIL OFL fonts. The small pictures in the cuttings are the pieces `ma_q_2434`, `ma_q_120`, `ma_q_6021` and `ma_t_180` credited above (Smithsonian, CC0).
