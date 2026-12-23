@@ -235,3 +235,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner rule (23 Dec 2026): pixel art only where the pet is small. Large views (`#mfull`, `#restov`, lock screen) use `SMOOTH.draw(ctx, size, pet, scene, seconds)`: soft vector drawing with paws that do the work. Any `<canvas class="pt70">` shows the current pet and scene by itself.
 - A new scene needs an entry in `SC` inside `SMOOTH` (place `p`, behind `b`, front `f`, in the hand `g`, paws `a`, eyes `e`) and three small pixel pictures in `POSE`. A new pet needs ears `E`, `tail`, `mark` and a row in `LIFE` (4 kinds of work, 6 games, 2 foods, 2 ways to rest). A scene lasts 24 seconds and must not come twice in one round (`poolOf`).
 - In the timer sheet the link to the focus room stands at the top (owner, 23 Dec 2026).
+
+## Indonesian course (v2.71)
+- View `#indo`, `#indo/<n>` for everyone (texts `X71`, 11 languages). Data `data/indo.json`, a list of lessons in order: `l` level, `t` [Indonesian title, de, en], `g` grammar [de, en], `w` words `[Indonesian, de, en]`, `d` conversation `[speaker, Indonesian, de, en]`, `c` culture tip [de, en]. Explanations only in German or English (`S.idl`).
+- A word is the key of its progress (`S.idw[word]` = [box 0 to 6, day it is due]): each word only once in the course, do not rename it. Lessons done `S.ido[n]` = best result in percent, by position: add new lessons at the END of the list or move the saved progress with them. Own sentences: field `indo|n`.
+- Listening uses the voice of the device (`speechSynthesis`, id-ID). Without an Indonesian voice the page says so and leaves out the listening tasks. Never use another language's voice.
+- Our own wording. Never promise native level from the app alone: the note about real conversations stays.
