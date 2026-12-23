@@ -170,7 +170,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 
 ## Varied themes (v2.60)
 - Owner rule (23 Dec 2026): themes must be varied, creative and keep growing; no repeating the same theme or the same page in other colours. A picture is used in at most three kits, and two themes share at most about 20 % of their pictures.
-- `ST60[theme]` = own shape and own title font. `LYS[theme]` = the pages a theme offers (13 signature + 8 paper + 6 tracker layouts, a different choice for each theme, signature pages first). All keys `h_<theme>_<0-75>` keep working for saved pages. A new theme needs an entry in `ST60`.
+- `ST60[theme]` = own shape and own title font. `LYS[theme]` = the pages a theme offers (13 signature + 8 paper + 6 tracker layouts, a different choice for each theme, signature pages first). All keys `h_<theme>_<0-86>` keep working for saved pages. A new theme needs an entry in `ST60`.
 - Layouts 52 to 75 (72 and 73 are spreads) are drawn by `D60`: letters Y (shape), G (piece without tape), N (words), H (lines), U (tape), `R <frame>`; colours are places in the palette `TPAL[theme][4]`; text picks a readable colour for what lies under it.
 - Pictures `ma_q_*` (`q:` in the kits) in `data/atlas4-7.json`, all Smithsonian CC0.
 
@@ -249,3 +249,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Days: `S.idd[day]` = bits (1 review, 2 lesson, 4 conversation, 8 speed round); one free day in seven does not break the row. Never add guilt, hearts or lost points.
 - Own voice: `MediaRecorder`, only in memory, deleted when the person goes on, never saved, uploaded or judged. Do not promise a pronunciation check.
 - A word moves up at most once a day (`mark`).
+
+## Every page checked by eye (v2.73)
+- Owner rule (23 Dec 2026, "always remember"): every example page, template and sticker is really looked at before a release. Nothing odd, ugly or unclear may go live. After any change to kits, layouts or colours render all offered pages of the themes touched and look at them.
+- Layouts 76 to 86 replace 54, 56, 60, 61, 62, 66, 70 and 75, which are no longer offered (keys keep working). New layouts go to the END of `LY`, with a title in 11 languages, and into `G` in `LYS`.
+- Notes stand on white or cream paper only; butter, blue and other tones are layers behind. Large colour fields are dusty shades (`D60`, letter Y).
+- When a kit has no unused piece left, `pick` borrows from the sister list (P and V, F and O) before it repeats one. Aim for at least five pieces in F and O together that people recognise at once.
