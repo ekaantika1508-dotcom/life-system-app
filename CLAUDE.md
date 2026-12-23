@@ -130,3 +130,10 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 ## Tester codes (v2.55)
 - Settings card `#tcCard` and invitation link `…/#test=CODE`. Table `vouchers` (hash of `lifesystem-voucher|CODE`, label, kind, max_devices, active) and `voucher_uses`; RPC `redeem_voucher(code, device)` answers `tester`, `bad` or `full`. Only hashes are stored; never write a code into the repository.
 - `S.tst` marks a tester. Testers have their own account and role and never get the developer view (`S.devb`). The app is open to everyone at the moment, so a code unlocks nothing extra yet; if content is limited later, check it on the server.
+
+## Where an account lives (v2.55.1)
+- Owner rule (23 Dec 2026): a new account syncs automatically. The required tick at sign-up (`LGX[0]`) is the consent to encrypted online storage and is never pre-ticked; `name=local` is the opt-out. If the server is not reachable, `S.syw` keeps the wish and it is retried. An older device-only account cannot sign in elsewhere: the message `SX[23]` and the card `#syHub` on Start say so.
+- The app never sends emails. A forgotten password needs the recovery code or an open device; the code can be sent to one's own address by the mail app (`mailto:`).
+
+## Help questions (v2.55.1)
+- Every release also checks the questions in `R1[lang].faq` (page `#help`): does an answer no longer fit, or does the new feature need a question? The guide step of a changed feature is rewritten as a whole, not extended by one more sentence.

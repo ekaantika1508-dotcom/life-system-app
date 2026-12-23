@@ -11,7 +11,7 @@ for (const vp of [{width:390,height:844},{width:1280,height:860}]) {
   const f = p.locator('#authForm');
   await f.locator('[name=nm]').fill('Test'); await f.locator('[name=em]').fill('t@e.com');
   await f.locator('[name=pw]').fill('Planner2027abc'); await f.locator('[name=pw2]').fill('Planner2027abc');
-  await f.locator('[name=ok]').check(); await f.locator('button.btn').click(); await p.waitForTimeout(800);
+  await f.locator('[name=ok]').check();if(await p.locator('[name=local]').count())await p.locator('[name=local]').check(); await f.locator('button.btn').click(); await p.waitForTimeout(800);
   await p.locator('#onbGo').click({timeout:3000}).catch(()=>{}); await p.waitForTimeout(400);
   await p.locator('#gEnd').click({timeout:3000}).catch(()=>{});
   for (const lang of langs) {
