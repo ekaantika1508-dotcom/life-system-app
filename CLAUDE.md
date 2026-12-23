@@ -137,3 +137,10 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 
 ## Help questions (v2.55.1)
 - Every release also checks the questions in `R1[lang].faq` (page `#help`): does an answer no longer fit, or does the new feature need a question? The guide step of a changed feature is rewritten as a whole, not extended by one more sentence.
+
+## Blocks, ten more themes, fonts and frames (v2.56)
+- Element `type:'block'` `{k,ti,tx,d,n,mo,mk,c,bk,pal,hd,fo}`: `k` one of 16 kinds (`KINDS`), `d` = filled cells, `tx` = lines (one per row, `|` between table columns, `;` inside week and four fields), `mo` = month, `mk` = mark. It is drawn 1000 units wide by `body()` and scaled. Cells carry `data-bc`; a tap (not a drag, not in pen mode) goes to `tapCell`. A new kind needs an entry in `KINDS`, `RATIO`, `ROWS`, `SAMPLE`, `body()` and a name in `J56[lang].b` in 11 languages.
+- Layouts 32 to 51 in `LY` use the letter `K` (block). 46 and 47 are spreads (`TWO` and the pattern in `lzFill`). Group `gTrk` shows each of them in five themes.
+- Pictures `ma_t_<nr>` in `data/atlas1-3.json` (`m:` in the kits), groups `at_*`, all Smithsonian CC0, credits in `data/PHOTO-CREDITS.md`.
+- Photo frames with their own outline: `FR56`; looks: `LOOK` (colour matrix, `e.lo`); shapes: `SH56`; `e.fl` = mirrored.
+- Fonts: key in `CRFONTS`, file in `fontFiles`, `@font-face`, licence file in `fonts/` and the list on the Legal page. They load when used, they are not in `ASSETS`.

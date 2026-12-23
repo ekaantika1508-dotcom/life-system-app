@@ -1073,3 +1073,307 @@ Nature and European seasons. Works from Cooper Hewitt and the Smithsonian Americ
 | Beach Scene with People and Fishing Boats, Cullercoats, England (`ma_n_boats`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/18997) | Winslow Homer, American, 1836–1910 | CC0 |
 | A Merry Christmas (`ma_n_xmerry`) | [link](https://americanart.si.edu/collections/search/artwork/?id=9913) | Thomas Handforth, born Tacoma, WA 1897-died Los Angeles, CA 1948 | CC0 |
 | Study, Tree, Santa Barbara, California (`ma_n_treeink`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/71974) | Samuel Colman, American, 1832–1920 | CC0 |
+
+## Added in v2.56.0 (`atlas1.json`, `atlas2.json`, `atlas3.json`)
+
+Works and objects released as CC0 by the Smithsonian (National Museum of Asian Art, Cooper Hewitt, American Art Museum, American History, Air and Space, Natural History, Portrait Gallery, African American History and Culture, Postal Museum). PFLEGIORA only cut them out, cropped them or gave them a torn paper edge. Naming an artist or a museum does not mean that they endorse this app.
+
+| Work | Source | Artist | Licence |
+|---|---|---|---|
+| Hagi ware tea bowl (`ma_t_2`) | [link](https://asia.si.edu/object/F1898.88/) | Maker not recorded, 18th-mid 19th century; Edo period | CC0 |
+| Tea bowl (`ma_t_8`) | [link](https://asia.si.edu/object/F1898.134/) | Maker not recorded, late 18th-19th century; Edo period | CC0 |
+| Kyoto ware tea bowl inscribed with poem about Sumiyoshi Shrine (`ma_t_17`) | [link](https://asia.si.edu/object/F1897.8/) | Maker not recorded, 19th century; Edo period | CC0 |
+| Tea bowl, named "Omokage" (Memory), unknown Raku ware workshop (`ma_t_22`) | [link](https://asia.si.edu/object/F1898.443/) | Maker not recorded, 18th century; Edo period | CC0 |
+| White Satsuma ware tea bowl (`ma_t_24`) | [link](https://asia.si.edu/object/F1898.30/) | Maker not recorded, 1690-1750; Edo period | CC0 |
+| Tea bowl with reserve design of fans (`ma_t_27`) | [link](https://asia.si.edu/object/F1898.466/) | Nonomura Ninsei (active ca. 1646-77), mid-17th century; Edo period | CC0 |
+| Arita ware tea bowl with design of phoenix (`ma_t_30`) | [link](https://asia.si.edu/object/F1899.23/) | Maker not recorded, 1670-1700; Edo period | CC0 |
+| Arita ware tea bowl (`ma_t_42`) | [link](https://asia.si.edu/object/F1898.492/) | Maker not recorded, 1660-1670; Edo period | CC0 |
+| Taizan ware sake bottle for domestic Shinto shrine (`ma_t_13`) | [link](https://asia.si.edu/object/F1898.129/) | Taizan Yohei, 1800-1868; Edo period | CC0 |
+| Sake bottle, Bizen ware, Imbe type (`ma_t_20`) | [link](https://asia.si.edu/object/F1898.34/) | Maker not recorded, late 17th-early 18th century; Edo period | CC0 |
+| Sake bottle (`ma_t_25`) | [link](https://asia.si.edu/object/F1892.26/) | Decoration attributed to Kano Tangen (1679-1767), 18th century; Edo period | CC0 |
+| A makimono box decorated with scenes from the Genji romance (`ma_t_21`) | [link](https://asia.si.edu/object/F1905.307a-b/) | Maker not recorded, 16th century; Momoyama period | CC0 |
+| Pleated fan (`ma_t_46`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/107600) | Maker not recorded, ca. 1820 | CC0 |
+| Brisé fan (`ma_t_49`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/47681) | Sarah Cooper Hewitt, American, 1859–1930; Eleanor Garnier Hewitt, American, 1864–1924, 18th century | CC0 |
+| Pleated fan and case (`ma_t_51`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105695) | J. Creven; Ernest Kees Fabrique d'Eventail, Paris, France, late 19th–early 20th century | CC0 |
+| Pleated cabriolet fan (`ma_t_52`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/47266) | Maker not recorded, 1760–80 | CC0 |
+| Pleated mourning fan (`ma_t_61`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105711) | Duvelleroy, Paris, France, founded 1827, 1885–90 | CC0 |
+| Brisé fan and case (`ma_t_65`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105704) | Maker not recorded, early 18th century | CC0 |
+| Folding Fan Sticks (`ma_t_70`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/53764) | Maker not recorded, 1740–1750 | CC0 |
+| Pleated fan and box (`ma_t_71`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105757) | Maker not recorded, late 19th century | CC0 |
+| Inro (`ma_t_57`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105927) | Maker not recorded, 19th century | CC0 |
+| Kinchaku (purse) with netsuke and ojime on chord (`ma_t_72`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/45083) | Maker not recorded, ca. 1750 | CC0 |
+| Fan case and bag (`ma_t_79`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/78504) | Maker not recorded, 19th century | CC0 |
+| Kimono (`ma_t_58`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44479) | Maker not recorded, ca. 1800 | CC0 |
+| Child's kimono (`ma_t_64`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/115562) | Maker not recorded, late 18th century | CC0 |
+| Blossoming wisteria on a bamboo trellis (`ma_t_5`) | [link](https://asia.si.edu/object/F1897.26/) | Style of Kano Eitoku 狩野永徳 (1543-1590), 16th-17th century; Momoyama period | CC0 |
+| Red Sea Bream (<em>Tai</em>) on Bamboo Leaves (`ma_t_14`) | [link](https://asia.si.edu/object/F1897.30/) | Ogawa Ritsuo (1663-1747), 18th century; Edo period | CC0 |
+| On one side mandarin ducks; on the other, poems, bamboos, storks, etc (`ma_t_16`) | [link](https://asia.si.edu/object/F1903.141/) | Maker not recorded, 1615-1868; Edo period | CC0 |
+| Three cranes under a tree (`ma_t_23`) | [link](https://asia.si.edu/object/F1902.243/) | Maker not recorded, 1615-1868; Edo period | CC0 |
+| Chrysanthemums (`ma_t_35`) | [link](https://asia.si.edu/object/F1909.368/) | Attributed to Hon'ami Koetsu 本阿弥光悦 (1558-1637), 1615-1868; Edo period | CC0 |
+| Plum and bamboo (`ma_t_44`) | [link](https://asia.si.edu/object/F1905.225/) | Attributed to Hon'ami Koetsu 本阿弥光悦 (1558-1637), 1615-1868; Edo period | CC0 |
+| Kimono fragment (`ma_t_59`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/115565) | Maker not recorded, late 18th century | CC0 |
+| Design for a Fan (`ma_t_74`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/109094) | Mary Morison Brownson, American; Cooper Union Art School, 1894 | CC0 |
+| The Violet Kimono (`ma_t_81`) | [link](https://americanart.si.edu/collections/search/artwork/?id=20690) | Robert Reid, born Stockbridge, MA 1862-died Clifton Springs, NY 1929, ca. 1910 | CC0 |
+| Moon Bridge at Kameido (`ma_t_321`) | [link](https://americanart.si.edu/collections/search/artwork/?id=33033) | Helen Hyde, born Lima, NY 1868-died Pasadena, CA 1919, 1914 | CC0 |
+| Pentaptych: Five girls with theater puppets (`ma_t_678`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/74556) | Utagawa Kuniyasu, Japanese, 1794 – 1832, 1805–20 | CC0 |
+| Swimming carp (`ma_t_11`) | [link](https://asia.si.edu/object/F1904.427/) | Katsushika Hokusai 葛飾北斎 (1760-1849), 1760-1849; Edo period | CC0 |
+| Fan mounted as an album leaf (`ma_t_34`) | [link](https://asia.si.edu/object/F1909.245i/) | Maker not recorded, 1368-1644; Ming dynasty | CC0 |
+| Pineapple (`ma_t_808`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/143680) | Hannah Davis, 1784 – 1863, 1840 | CC0 |
+| Street Lamppost Letterbox (`ma_t_82`) | [link](https://postalmuseum.si.edu/object/npm_1990.0473.1) | Corbin Lock Company; Willard D. Doremus, 1889 | CC0 |
+| Inkwell (`ma_t_137`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/193569) | Charles Greber, 1853–1935, ca. 1900 | CC0 |
+| Inkwell stand and lid (`ma_t_141`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/45120) | Maker not recorded, ca. 1780 | CC0 |
+| Portrait of a Carpenter holding a Mitre-Box Saw (`ma_t_162`) | [link](None) | Maker not recorded, ca 1840s | CC0 |
+| George W. N. Yost Typewriter Patent Model (`ma_t_173`) | [link](None) | Yost, George W. N., 1885; 1885-03-17 | CC0 |
+| Civil War Cover (`ma_t_84`) | [link](https://postalmuseum.si.edu/object/npm_2017.2004.1) | Maker not recorded, February 16, 1861 | CC0 |
+| DeAutremont train robbery disaster cover (`ma_t_86`) | [link](https://postalmuseum.si.edu/object/npm_1985.0344.1) | Hugh DeAutremont, American, 1904 - 1959; Ray Charles DeAutremont, American, 1899 - 1984; R, Postmark: Portland / Oregon / Oct 9 1923 / 7 PM | CC0 |
+| Congress of the Confederation delegate folded letter (`ma_t_87`) | [link](https://postalmuseum.si.edu/object/npm_2023.2003.4) | Maker not recorded, July 25,1785 | CC0 |
+| British Maritime Cover (`ma_t_89`) | [link](https://postalmuseum.si.edu/object/npm_1995.2049.18) | Maker not recorded, 1834 | CC0 |
+| 1c Franklin Glastonbury, CT precancel cover (`ma_t_90`) | [link](https://postalmuseum.si.edu/object/npm_2005.2004.1763.3.4) | Maker not recorded, 1879-1880 | CC0 |
+| Letter to Clara Barton's Office from Rachel Walters with reply on reverse (`ma_t_100`) | [link](https://postalmuseum.si.edu/object/npm_1991.0291.64) | Maker not recorded, July 21, 1866 | CC0 |
+| Folded letter to Nicholas Gilman from Timothy Pickering (`ma_t_102`) | [link](https://postalmuseum.si.edu/object/npm_0.293996.233) | Maker not recorded, October 16, 1792 | CC0 |
+| Military express folded letter (`ma_t_108`) | [link](https://postalmuseum.si.edu/object/npm_2023.2003.3) | Maker not recorded, April 10,1781 | CC0 |
+| Taussig US first airmail flight signed by Woodrow Wilson cover and letter (`ma_t_113`) | [link](https://postalmuseum.si.edu/object/npm_1978.0014.1) | Woodrow Wilson, American, 1856 - 1924, May 15, 1918 | CC0 |
+| Stampless Cover (`ma_t_114`) | [link](https://postalmuseum.si.edu/object/npm_2007.2004.32) | Maker not recorded, 1818-1823 | CC0 |
+| Folded letter by US Navy Surgeon David Shelton Edwards (`ma_t_120`) | [link](https://postalmuseum.si.edu/object/npm_1978.0652.10) | David Shelton Edwards, American, died 1874, August 1-5, 1835 | CC0 |
+| ??American Letter Mail Company broadside (`ma_t_121`) | [link](https://postalmuseum.si.edu/object/npm_2023.2014.1) | Maker not recorded, January 20, 1844 | CC0 |
+| Transatlantic cover to France (`ma_t_125`) | [link](https://postalmuseum.si.edu/object/npm_1995.2049.6) | Maker not recorded, December 7, 1850 | CC0 |
+| Parsonsfield, Massachusetts (Maine) election tally folded letter (`ma_t_126`) | [link](https://postalmuseum.si.edu/object/npm_2023.2003.18) | Maker not recorded, April 2, 1792 | CC0 |
+| Design for the Letter D of a Pictorial Alphabet: Dieu (God) (`ma_t_128`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/59002) | Victor Vincent Adam, French, 1801 – 1866, ca. 1830 | CC0 |
+| Decorative Monogram Design: Letter F (`ma_t_131`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/34044) | Pierre Ranson, French, 1736–1786; Etienne Claude Voysard, French, 1746 - 1812; Jacques-Fra, ca. 1780 | CC0 |
+| Design for the letter B of a pictorial alphabet: Bienfaisance (Charity) (`ma_t_143`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/58999) | Victor Vincent Adam, French, 1801 – 1866, ca. 1830 | CC0 |
+| Design for the letters V and X of a Pictoral Alphabet: Victoire/Xystus (Victory in the Xystus) (`ma_t_145`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/59018) | Victor Vincent Adam, French, 1801 – 1866, ca. 1830 | CC0 |
+| Decorated Capital Letter Q (`ma_t_148`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/15763) | Jakob Frey, Swiss, active Italy, 1681 - 1752; Giovanni Passari, Italian, ca. 1715 | CC0 |
+| Design for the letters Y and Z of a primer: Yacht/ Zéphir (Yachts driven by Zephyrs) (`ma_t_153`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/59019) | Victor Vincent Adam, French, 1801 – 1866, ca. 1830 | CC0 |
+| Decorated Capital Letter U (`ma_t_156`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/15769) | Jakob Frey, Swiss, active Italy, 1681 - 1752; Giovanni Passari, Italian, ca. 1715 | CC0 |
+| Letter to a young gentleman at school (`ma_t_169`) | [link](None) | Copp Family, 1792-01-17 | CC0 |
+| Cup and Saucer (`ma_t_178`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/19151) | Meissen Porcelain Manufactory, German, active from 1710 to the present, mid- 18th century | CC0 |
+| Black Basalt Teapot with Sybil Finial (`ma_t_180`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44723) | Wedgwood, English, established 1759, 18th century | CC0 |
+| Coffeepot (`ma_t_182`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/57972) | Sèvres Porcelain Manufactory, French, established 1756, ca. 1859–1867 | CC0 |
+| Teapot and cover (`ma_t_184`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/58459) | John Turner, Lane End, Staffordshire, England, 1759 - 1780, ca. 1785 | CC0 |
+| Creamer and lid (`ma_t_185`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/120899) | Imperial Porcelain Manufactory, St. Petersburg, Russia, 1767–70 | CC0 |
+| Teapot (Théière) (`ma_t_187`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/58866) | Mennecy Porcelain Manufactory, French, active 1735 – 1773, 1755–1765 | CC0 |
+| Sugar Bowl and Stand (`ma_t_191`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/157264) | Mennecy Porcelain Manufactory, French, active 1735 – 1773, mid- 18th century | CC0 |
+| Cup and Saucer, from a Tea Service (`ma_t_193`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/194984) | Spode Ceramic Works, English, established 1776, 19th century | CC0 |
+| Cup and Saucer with Wheat Stalks (`ma_t_194`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/108017) | Royal Porcelain Manufactory, Berlin, German, established 1763, 1795–1815 | CC0 |
+| Cup and Saucer, from a "Topographical" Dinner or Dessert Service ("A Vedute") (`ma_t_200`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/99924) | Doccia Porcelain Factory, Italian, established 1735; Ferdinando Ammannati, Italian, before, ca. 1810–1820 | CC0 |
+| Teapot with Monogram and Diamond Lattice Pattern (`ma_t_201`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/194990) | Carl Thieme Potschappel Porcelain Manufactory, German, established 1872, ca. 1901 | CC0 |
+| Teapot (`ma_t_208`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/53973) | Cozzi Porcelain Factory, Italian, 1763 – 1812, ca. 1765 | CC0 |
+| Cup and Saucer with Urn Pattern (`ma_t_210`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/58880) | Fürstenberg Porcelain Manufactory, German, established 1747, 1780–1800 | CC0 |
+| Coffeepot with Grisaille Roses (with Milk Jug) (`ma_t_212`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44546) | Meissen Porcelain Manufactory, German, active from 1710 to the present, late 18th–early 19th century | CC0 |
+| Teapot with Urn Pattern (`ma_t_214`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/58879) | Fürstenberg Porcelain Manufactory, German, established 1747, 1780–1800 | CC0 |
+| No Stamp Act Teapot (`ma_t_226`) | [link](None) | unknown, 1766-1770 | CC0 |
+| Tea Caddy (`ma_t_247`) | [link](https://americanart.si.edu/collections/search/artwork/?id=30471) | Unidentified, 1750-1800 | CC0 |
+| Tea Canister (`ma_t_248`) | [link](https://americanart.si.edu/collections/search/artwork/?id=30483) | Unidentified, 1750-1800 | CC0 |
+| Tea Kettle (`ma_t_251`) | [link](https://americanart.si.edu/collections/search/artwork/?id=29722) | Unidentified (German), ca. 1900 | CC0 |
+| Tea Caddy (`ma_t_254`) | [link](https://americanart.si.edu/collections/search/artwork/?id=30487) | Unidentified, 1750-1800 | CC0 |
+| Coffeepot (`ma_t_220`) | [link](None) | Maker not recorded, 1830 - 1880 | CC0 |
+| Tea Caddy (`ma_t_256`) | [link](https://americanart.si.edu/collections/search/artwork/?id=30499) | Unidentified, 1760-1800 | CC0 |
+| Leaf-Moulded Sauceboat (`ma_t_469`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/58591) | Royal Worcester, English, established 1751, 1750–1760 | CC0 |
+| Design for a Painted Porcelain Plate, Café (Coffee) from the Service des Objets de Dessert (Dessert Service) (`ma_t_197`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/191010) | Jean Charles Develly, French, 1783 - 1849; Sèvres Porcelain Manufactory, French, establish, 1819–20 | CC0 |
+| Café scene (`ma_t_206`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/13005) | Robert Frederick Blum, American, 1857–1903, 1881 | CC0 |
+| Russian Tea (`ma_t_243`) | [link](https://americanart.si.edu/collections/search/artwork/?id=27697) | Irving R. Wiles, born Utica, NY 1861-died Peconic, NY 1948, ca. 1896 | CC0 |
+| Still Life with Fruit and Flowers (`ma_t_244`) | [link](https://americanart.si.edu/collections/search/artwork/?id=6394) | Cornelius de Beet, born Amsterdam, Netherlands ca. 1779-died Baltimore, MD 1840, 1824 | CC0 |
+| Luncheon Still Life (`ma_t_245`) | [link](https://americanart.si.edu/collections/search/artwork/?id=8536) | John F. Francis, born Philadelphia, PA 1808-died Jeffersonville, PA 1886, ca. 1860 | CC0 |
+| Still Life with Fruit, Oysters, and Wine (`ma_t_257`) | [link](https://americanart.si.edu/collections/search/artwork/?id=14041) | Everhart Kuhn, n.d., ca. 1865 | CC0 |
+| Still Life with the NY Tribune (`ma_t_258`) | [link](https://americanart.si.edu/collections/search/artwork/?id=122802) | Morston Constantine Ream, born Lancaster, OH 1840-died New York City 1898, after 1868 | CC0 |
+| Still Life (`ma_t_265`) | [link](https://americanart.si.edu/collections/search/artwork/?id=3751) | Elizabeth W. Capron, born Worcester, MA 1803-died ?, ca. 1830-1848 | CC0 |
+| Lidded Jar with Full Moon and Birds (`ma_t_269`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/181623) | Rookwood Pottery, American, 1880 - 1967; Maria Longworth Nichols, American, 1849–1932; Alb, 1884 | CC0 |
+| Moon Face (`ma_t_276`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/158939) | George W. Shiebler & Co., American, 1876 - 1910, 1885–95 | CC0 |
+| sundial compass (`ma_t_277`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/118647) | Maker not recorded, late 18th–early 19th century | CC0 |
+| Sundial (`ma_t_311`) | [link](None) | Copp Family, ca 1750 | CC0 |
+| Planispheric Astrolabe Similar in Style to Those of Egnazio Danti (`ma_t_300`) | [link](None) | Maker not recorded, ca 1580 | CC0 |
+| Persian Planispheric Astrolabe (`ma_t_302`) | [link](None) | Maker not recorded, ca 1660 | CC0 |
+| English Planispheric Astrolabe (`ma_t_303`) | [link](None) | Maker not recorded, ca 1300-1450; ca 1325-1450; ca 1450 | CC0 |
+| Persian Planispheric Astrolabe (`ma_t_305`) | [link](None) | Maker not recorded, ca 1715 | CC0 |
+| Persian Planispheric Astrolabe (`ma_t_307`) | [link](None) | Maker not recorded, 1656 | CC0 |
+| Persian Planispheric Astrolabe (`ma_t_313`) | [link](None) | Maker not recorded, 1801 | CC0 |
+| Equatorial Sextant (`ma_t_309`) | [link](None) | Burt, William A., 1856 | CC0 |
+| Sextant, Brandis, with Willson Bubble Telescope, Early (`ma_t_346`) | [link](http://n2t.net/ark:/65665/nv93006ed4c-b40c-4e74-a78d-5e7fe8d8bde3) | Brandis & Sons Inc., ca. 1919 | CC0 |
+| Sixteen-Pointed Star (`ma_t_272`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/55930) | Maker not recorded, ca. 1780 | CC0 |
+| Full Moon over a Winter Landscape at Twilight, Hudson, New York (`ma_t_274`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23535) | Frederic Edwin Church, American, 1826–1900, 1870–80 | CC0 |
+| Moonrise over the Alps, Bavaria (`ma_t_275`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/22439) | Frederic Edwin Church, American, 1826–1900, July 1868 | CC0 |
+| Dr. John Herschels neueste Entdeckungen in der Mondwelt (Dr. John Herschel's newest discovery on the moon) (`ma_t_279`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/118574) | Maker not recorded, ca. 1835 | CC0 |
+| Moonlit Coast, Mt. Desert Island (`ma_t_285`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/22445) | Frederic Edwin Church, American, 1826–1900, possibly September 1860 | CC0 |
+| The Moon, from The Seven Planets (`ma_t_288`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/102031) | Hans Sebald Beham, German, 1500–1550, 1539 | CC0 |
+| Moonflower (`ma_t_289`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105218) | Arthur Wilcock, ca. 1890 | CC0 |
+| Hooked Rug with Stars, Crescent and Fret (`ma_t_319`) | [link](https://americanart.si.edu/collections/search/artwork/?id=31606) | Unidentified, after 1850 | CC0 |
+| Lone Star (`ma_t_320`) | [link](https://americanart.si.edu/collections/search/artwork/?id=112089) | Unidentified (Pennsylvania), ca. 1850-1875 | CC0 |
+| Sheepyard, Moonlight (`ma_t_323`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26620) | Horatio Walker, born Listowel, Ontario 1858-died Ile d'Orleans, Quebec 1938, 1906 | CC0 |
+| The Moonrise (`ma_t_327`) | [link](https://americanart.si.edu/collections/search/artwork/?id=28049) | Henry Wolf, born Eckwersheim, Alsace 1852-died New York City 1916, 1910 | CC0 |
+| Untitled (sunset with quarter moon and farmhouse) (`ma_t_337`) | [link](https://americanart.si.edu/collections/search/artwork/?id=1048) | Edward Mitchell Bannister, born St. Andrews, New Brunswick, Canada 1828-died Providence, R, 1883 | CC0 |
+| Stag in the Moonlight (`ma_t_340`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10978) | William Morris Hunt, born Brattleboro, VT 1824-died Appledore, NH 1879; Phillips and Samps, ca. 1857 | CC0 |
+| Ceiling Design with Fretwork Balcony and Open Sky, possibly for Conservatory/ Music Room, or Dining Room (`ma_t_150`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/98547) | Frederick Crace, English, 1779–1859, ca. 1820 | CC0 |
+| Button (`ma_t_351`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/46184) | Maker not recorded, late 18th century | CC0 |
+| Buttons (`ma_t_373`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/46530) | Maker not recorded, 18th century | CC0 |
+| Medallion button (`ma_t_401`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/41739) | Maker not recorded, late 18th century | CC0 |
+| Ribbon ornament (`ma_t_357`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/18676) | Maker not recorded, 19th century | CC0 |
+| Book with embroidered cover (`ma_t_382`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/180729) | Maker not recorded, 1635 | CC0 |
+| Patchwork fragment (`ma_t_410`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/70948) | Maker not recorded, mid- 19th century | CC0 |
+| 1850 - Frederick R. Robinson's Patent Model of a Sewing Machine (`ma_t_413`) | [link](None) | Robinson, Frederick R., before 1850-12-10; 1850-12-10 | CC0 |
+| Scissors (`ma_t_421`) | [link](None) | Maker not recorded, 1725 - 1775 | CC0 |
+| 1851 Grover and Baker's Patent Model of a Sewing Machine (`ma_t_422`) | [link](None) | Grover, William O.; Baker, William E., before 1851-02-11; 1851-02-11 | CC0 |
+| 1852 - Christopher Hodgkin's Patent Model of a Sewing Machine (`ma_t_424`) | [link](None) | Hodgkins, Christopher, before 1852-11-02; 1852-11-02 | CC0 |
+| Chinese Made Torchon Bobbin Lace Sample (`ma_t_425`) | [link](None) | Amoy Lace Guild, 1905-1912; 1900-1912 | CC0 |
+| Design for an Embroidered Horizontal Border of the "Fabrique de St. Ruf," Unfinished (`ma_t_353`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/19971) | Fabrique de Saint Ruf, Lyon, France, 1795–1815 | CC0 |
+| Embroidery sample (`ma_t_354`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/52878) | Maker not recorded, 1790–1800 | CC0 |
+| Design for the Embroidery of a Man's Waistcoat (`ma_t_355`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/14456) | Maker not recorded, 1775–1785 | CC0 |
+| Design for an Embroidered or Woven Horizontal Border of the "Fabrique de St. Ruf" (`ma_t_356`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/25067) | Fabrique de Saint Ruf, Lyon, France, 1800–1815 | CC0 |
+| Design for an Embroidered Border of the "Fabrique de St. Ruf" (`ma_t_359`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/25436) | Fabrique de Saint Ruf, Lyon, France, 1800–1825 | CC0 |
+| Design for Embroidered Floral Motifs of the "Fabrique de St. Ruf" (`ma_t_360`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/25537) | Fabrique de Saint Ruf, Lyon, France, 1785–1795 | CC0 |
+| Embroidered picture (`ma_t_362`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/75208) | Maker not recorded, late 18th century | CC0 |
+| Design for an Embroidery (`ma_t_368`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/19945) | Maker not recorded, 1775–1790 | CC0 |
+| Design for an Embroidery or Woven Fabric of the "Fabrique de St. Ruf" (`ma_t_371`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/25048) | Fabrique de Saint Ruf, Lyon, France, 1800–1815 | CC0 |
+| Family register sampler (`ma_t_374`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/75254) | Abigail Barnard, American, 1806 - 1885, 1833 | CC0 |
+| Design for a Motif off a Woven or Embroidery Fabric (`ma_t_380`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17059) | Maker not recorded, 1825–1850 | CC0 |
+| Map sampler (`ma_t_386`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/75381) | Maker not recorded, 18th century | CC0 |
+| Design for an Embroidered Vertical Border of the "Fabrique de St. Ruf" (`ma_t_388`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/25717) | Fabrique de Saint Ruf, Lyon, France, 1775–1790 | CC0 |
+| Design for an Embroidery Border Motif (`ma_t_397`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/19951) | Maker not recorded, 1775–1800 | CC0 |
+| Wool Embroidery Design (Berlin Wool Work) (`ma_t_400`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/96164) | T. P. Devrient, active ca. 1860, ca. 1860 | CC0 |
+| Design for Embroidery (`ma_t_406`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/14464) | Maker not recorded, 1780–1790 | CC0 |
+| Project for an embroidered vertical border (`ma_t_411`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/40684) | Maker not recorded, ca. 1808 | CC0 |
+| Ohio Star (`ma_t_317`) | [link](https://americanart.si.edu/collections/search/artwork/?id=112084) | Unidentified, ca. 1880 | CC0 |
+| Untitled (Stars) (`ma_t_322`) | [link](https://americanart.si.edu/collections/search/artwork/?id=110057) | Unidentified, 1900-1910 | CC0 |
+| Postage Stamp Variation with Center Stars (`ma_t_324`) | [link](https://americanart.si.edu/collections/search/artwork/?id=86621) | Unidentified, ca. 1875 | CC0 |
+| Pieced quilt (Ohio Star) (`ma_t_326`) | [link](https://americanart.si.edu/collections/search/artwork/?id=36885) | Unidentified, ca. 1845 | CC0 |
+| Virginia Star (`ma_t_338`) | [link](https://americanart.si.edu/collections/search/artwork/?id=112053) | Unidentified, ca. 1876-1900 | CC0 |
+| Pieced quilt (Variable Star) (`ma_t_339`) | [link](https://americanart.si.edu/collections/search/artwork/?id=36882) | Unidentified, ca. 1840 | CC0 |
+| 1790 - 1810 Copp Family's Framed Center Pieced Quilt (`ma_t_435`) | [link](None) | Copp Family, 1790-1810 | CC0 |
+| Large Purple Fringe-Orchid (Habenaria grandiflora) (`ma_t_489`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26097) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1926 | CC0 |
+| Lloyd's Strawberry Cactus (Echinocereus lloydii) (`ma_t_490`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26108) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1925 | CC0 |
+| Cucumbertree (Magnolia acuminata) (`ma_t_496`) | [link](https://americanart.si.edu/collections/search/artwork/?id=25963) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1922 | CC0 |
+| One-Leaf-Bog-Orchid (Habenaria obtusata) (`ma_t_497`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26162) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1922 | CC0 |
+| Green Strawberry Cactus (Echinocereus viridiflorus) (`ma_t_498`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26059) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1925 | CC0 |
+| Orchid (Epidendrum cochleatum) (`ma_t_500`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26166) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1919 | CC0 |
+| Yellow Fringe Orchid (Habenaria ciliaris) (`ma_t_502`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26594) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1926 | CC0 |
+| Rosebud Orchid (Pogonia divaricata) (`ma_t_509`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26287) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1926 | CC0 |
+| Sweetbay (Magnolia virginiana) (`ma_t_513`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26382) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1927 | CC0 |
+| Water Lilies (Castalia odorata) (`ma_t_516`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26538) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1879 | CC0 |
+| Parrot Pitcherplant (Sarracenia psittacina) (`ma_t_815`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26180) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1925 | CC0 |
+| Rose Mallow (Hibiscus moscheutos) (`ma_t_816`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26289) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1878 | CC0 |
+| Wild Pineapple (Tillandsia fasciculata) (`ma_t_820`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26394) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1921 | CC0 |
+| Ragged Fringe-orchid (Habenaria lacera) (`ma_t_822`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26256) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1918 | CC0 |
+| Showy Orchids (Orchis spectabilis) (`ma_t_824`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26323) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1885 | CC0 |
+| Wood Skullcap (Scutellaria serrata) (`ma_t_591`) | [link](https://americanart.si.edu/collections/search/artwork/?id=26584) | Mary Vaux Walcott, born Philadelphia, PA 1860-died St. Andrews, New Brunswick, Canada 1940, 1917 | CC0 |
+| Study of foliage (`ma_t_450`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/108325) | William Trost Richards, American, 1833–1905, July 6, 1877 | CC0 |
+| Stage Design: Garden Scene with a Fountain, Part V, Plate 8, "Architettura e Prospettive," Augsburg (`ma_t_458`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/120305) | Giuseppe Galli Bibiena, Italian, 1696–1756; Johann Andréas Pfeffel, German, 1674–1748, 1740–44 | CC0 |
+| Tree Fern, Jamaica (`ma_t_477`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23443) | Frederic Edwin Church, American, 1826–1900, July 1865 | CC0 |
+| Trophy with Instruments of Gardening, Plate 2 from "Suite de différentes Attributs, Trophées, et Groupes de fleurs," Suite II (`ma_t_480`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/51805) | Pierre Ranson, French, 1736–1786; Etienne Claude Voysard, French, 1746 - 1812, 1778 | CC0 |
+| Jungle Foliage, Jamaica (`ma_t_487`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23550) | Frederic Edwin Church, American, 1826–1900, May–September 1865 | CC0 |
+| Garden Flowers (`ma_t_491`) | [link](https://americanart.si.edu/collections/search/artwork/?id=19268) | Margaret Jordan Patterson, born Soerabaija, Java 1867-died Boston, MA 1950, ca. 1920 | CC0 |
+| Water Lily (`ma_t_492`) | [link](https://americanart.si.edu/collections/search/artwork/?id=19270) | Margaret Jordan Patterson, born Soerabaija, Java 1867-died Boston, MA 1950, 1916 | CC0 |
+| Water Lily in Sunlight (`ma_t_495`) | [link](https://americanart.si.edu/collections/search/artwork/?id=14203) | John La Farge, born New York City 1835-died Providence, RI 1910, ca. 1883 | CC0 |
+| A Garden Path (`ma_t_499`) | [link](https://americanart.si.edu/collections/search/artwork/?id=14883) | Robert Henry Logan, born Waltham, MA 1874-died 1942, 1896 | CC0 |
+| Woman in a Garden (`ma_t_501`) | [link](https://americanart.si.edu/collections/search/artwork/?id=27494) | Sarah P. Wells, active 19th century, 19th century | CC0 |
+| Leaves (`ma_t_506`) | [link](https://americanart.si.edu/collections/search/artwork/?id=2477) | Solon H. Borglum, born Ogden, UT 1868-died Stamford, CT 1922, 1919 | CC0 |
+| Garden of Flowers (set design for Alice-in-Wonderland, 1915) (`ma_t_508`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10263) | William Penhallow Henderson, born Medford, MA 1877-died Tesuque, NM 1943, 1915 | CC0 |
+| Copperhead Snake on Dead Leaves, study for book Concealing Coloration in the Animal Kingdom (`ma_t_511`) | [link](https://americanart.si.edu/collections/search/artwork/?id=23943) | Abbott Handerson Thayer, born Boston, MA 1849-died Dublin, NH 1921, ca. 1910-1915 | CC0 |
+| Magnolia (`ma_t_514`) | [link](https://americanart.si.edu/collections/search/artwork/?id=23030) | Charles Walter Stetson, born Tiverton, RI 1858-died Rome, Italy 1911, 1895 | CC0 |
+| Garden Flowers (`ma_t_518`) | [link](https://americanart.si.edu/collections/search/artwork/?id=10756) | Edna Boies Hopkins, born Hudson, MI 1872/73-died New York City 1937, ca. 1915 | CC0 |
+| Design for a clock (`ma_t_526`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/48669) | Maker not recorded, 1800–1825 | CC0 |
+| Design for clock (`ma_t_536`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/47592) | Lefebvre Manufactory, Tournai, 1800–1825 | CC0 |
+| Clock Patent Model (`ma_t_577`) | [link](None) | Maker not recorded, 1839; 1839-06-27 | CC0 |
+| Metamorphic library table-steps (`ma_t_534`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/139050) | Thomas Sheraton, English, 1751 - 1806, ca. 1795 | CC0 |
+| sundial compass (`ma_t_552`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/118646) | Maker not recorded, possibly 18th century | CC0 |
+| Pocket compass from the Lewis and Clark Expedition, 1804-1806 (`ma_t_559`) | [link](None) | Clark, William; Whitney, Thomas, ca 1804 | CC0 |
+| Surveyor's Vernier Compass (`ma_t_562`) | [link](None) | Rittenhouse, David, ca 1785 | CC0 |
+| Microscope (`ma_t_556`) | [link](None) | Maker not recorded, 1730-1760 | CC0 |
+| Microscope Case (`ma_t_570`) | [link](None) | Maker not recorded, 1829 | CC0 |
+| Spectacles (`ma_t_558`) | [link](None) | Copp Family, ca 1820 | CC0 |
+| Spectacles (`ma_t_585`) | [link](None) | Copp Family, ca 1750 | CC0 |
+| Composite Violin (`ma_t_567`) | [link](None) | Maker not recorded, 1800-1899 | CC0 |
+| Nicolò Amati Violin: the "Florian Zajic" (`ma_t_583`) | [link](None) | Amati, Nicolo, 1672 | CC0 |
+| Surveyor’s Compass (`ma_t_571`) | [link](None) | Maker not recorded, ca 1800-1850 | CC0 |
+| Keys to the Abraham Lincoln Conspirators Prison Cells (`ma_t_580`) | [link](None) | Lincoln, Abraham, 1865 | CC0 |
+| The Favored Scholar (`ma_t_611`) | [link](https://americanart.si.edu/collections/search/artwork/?id=21145) | John Rogers, born Salem, MA 1829-died New Canaan, CT 1904, patented 1873 | CC0 |
+| An Outline Map of the World for Ladies Needlework and Young Students of Geography (`ma_t_395`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/139887) | Maker not recorded, 1798 | CC0 |
+| Map of the British Isles (`ma_t_541`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/128354) | John Speede, 1552 – 1629, ca. 1770 | CC0 |
+| Plate in Nouveaux Livre de Paysages (New Book of Landscapes) (`ma_t_545`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/189147) | Daniel Marot, French, active in the Netherlands and England, 1661–1752, ca. 1700 | CC0 |
+| Map sampler (`ma_t_550`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/75309) | Elizabeth Milner, English; Mrs. Watson, 1797 | CC0 |
+| Album of Ornament Prints: Designs for Girondoles, Candlesticks, Candelabras, Chandeliers, Clocks, Barometers, and Boxes (Caskets) (`ma_t_554`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/278390) | Jean François Forty, active 1775 – 1790; A. Colinet, French, active 18th century; Augustin, 1774–94 | CC0 |
+| Chestnutting, from Every Saturday: An Illustrated Journal of Choice Reading, October 29, 1870 (`ma_t_594`) | [link](https://americanart.si.edu/collections/search/artwork/?id=37115) | Winslow Homer, born Boston, MA 1836-died Prout's Neck, ME 1910, 1870 | CC0 |
+| Woman Reading (`ma_t_600`) | [link](https://americanart.si.edu/collections/search/artwork/?id=27458) | J. Alden Weir, born West Point, NY 1852-died New York City 1919, ca. 1887-1893 | CC0 |
+| Elias Hicks Bookplate (`ma_t_603`) | [link](https://americanart.si.edu/collections/search/artwork/?id=16604) | Peter Maverick, born New York City 1780-died New York City 1831, ca. 1820 | CC0 |
+| Book of Pictures (`ma_t_606`) | [link](https://americanart.si.edu/collections/search/artwork/?id=5847) | Kenyon Cox, born Warren, OH 1856-died New York City 1919, 1910-1917 | CC0 |
+| John Flaxman Modeling the Bust of William Hayley (`ma_t_610`) | [link](https://americanart.si.edu/collections/search/artwork/?id=27969) | Henry Wolf, born Eckwersheim, Alsace 1852-died New York City 1916; George Romney, English,, 1899 | CC0 |
+| Album of Hand Fan and Panel Designs (`ma_t_77`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/282543) | Bellay, French, active from 1734; Gabriel Huquier, French, 1695–1772; Gabriel Huquier, Fre, ca. 1734-49 | CC0 |
+| Album of Prints: Vases, Medallions, and Trophies Designed by T. Bertren (`ma_t_645`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/282568) | Théodore Bertren, active in France, 18th century; P. J. Bertren, active 18th century; Théo, 1765-1772 | CC0 |
+| Album of Prints: Album of Vases Designed in the Antique Taste by Joseph Marie Vien and Engraved by Marie Thérèse Reboul (`ma_t_662`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/282682) | Joseph Marie Vien, French, 1716–1809; Marie Thérèse Reboul-Vien, French, 1735–1805; Joseph, 1760 | CC0 |
+| Pineapple (`ma_t_903`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/154931) | Louis Comfort Tiffany, American, 1848–1933; Tiffany & Company, American, established 1853, ca. 1900 | CC0 |
+| Vase (`ma_t_615`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/185547) | Maker not recorded, 1875–1900 | CC0 |
+| Vase (One of a Pair) (`ma_t_621`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/190833) | Sèvres Porcelain Manufactory, French, established 1756; Jules-Constant-Jean-Baptiste Peyre, ca. 1868 | CC0 |
+| Brooch and box (`ma_t_627`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/95291) | Maker not recorded, ca. 1880 | CC0 |
+| Pendant (`ma_t_638`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/95262) | Maker not recorded, ca. 1870 | CC0 |
+| Vase with Porcelain Flower Appliqués (`ma_t_654`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/42069) | Maker not recorded, ca. 1840–60 | CC0 |
+| Pair of Potpourri Vases (`ma_t_655`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/108042) | Meissen Porcelain Manufactory, German, active from 1710 to the present, ca. 1760 | CC0 |
+| Peineta (Comb) (`ma_t_660`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/290517) | Maker not recorded, 19th century | CC0 |
+| Perfume Burner (Cassolette) (`ma_t_663`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/157270) | Mennecy Porcelain Manufactory, French, active 1735 – 1773, 1750–1765 | CC0 |
+| Cassolette (perfume burner or essence vessel) (`ma_t_665`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/115879) | Maker not recorded, ca. 1785–90 | CC0 |
+| Vase Mounted as Ewer (`ma_t_673`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/231564) | Maker not recorded, mid-19th century | CC0 |
+| Brooch (`ma_t_674`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/42346) | Maker not recorded, 1865–70 | CC0 |
+| Jeweled Collar in the Shape of a Peacock Feather (`ma_t_686`) | [link](https://americanart.si.edu/collections/search/artwork/?id=17314) | Mellerio dits Meller, French, n.d., 1900 | CC0 |
+| Peacocks and Peonies II (`ma_t_693`) | [link](https://americanart.si.edu/collections/search/artwork/?id=14199) | John La Farge, born New York City 1835-died Providence, RI 1910, 1882 | CC0 |
+| Frame with mirror inset (`ma_t_694`) | [link](https://americanart.si.edu/collections/search/artwork/?id=86286) | Unidentified, ca. 1880 | CC0 |
+| Design for Mosaic or Stained Glass Window in Honor of a Painter (“Palmam Qui Meruit Ferat”) (`ma_t_462`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/20406) | Francis Augustus Lathrop, American, 1849–1909, ca. 1890 | CC0 |
+| Design for Six Brooches (`ma_t_625`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/68389) | Girolamo Venturi, 1739 | CC0 |
+| Writing Example from Spieghel der Schrijfkonste. Tweede Deel (The Mirror of Art Writing, Second Part) (`ma_t_629`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/110557) | Jan van de Velde I, Netherlandish, 1569–1623; Simon Weynouts Frisius, Flemish, ca. 1580–16, 1609 | CC0 |
+| Flowers in a Vase (`ma_t_630`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/41215) | Mathurin Duchesne, 1630/48 – ?; Unknown, French, 1650–75 | CC0 |
+| Design for a Pendant (`ma_t_641`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/69255) | Maker not recorded, 1785–90 | CC0 |
+| Theater Interior with Boxes (`ma_t_642`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/154950) | Maker not recorded, 19th century | CC0 |
+| Design for a Panel with Two Mirrors (`ma_t_644`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/18220) | Gilles-Marie Oppenord, French, 1672–1742, before 1742 | CC0 |
+| Design for Three Brooches (`ma_t_664`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/66113) | Maker not recorded, 1825–50 | CC0 |
+| Ornament Design with Vase (`ma_t_671`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/164068) | Michel Angelo Pergolesi, Italian, active ca. 1760–1801, 1777 | CC0 |
+| Design for a Comb, Earring and Necklace (`ma_t_680`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/68543) | Maker not recorded, early 19th century | CC0 |
+| The Pantheon, Paris (`ma_t_682`) | [link](https://americanart.si.edu/collections/search/artwork/?id=19760) | George T. Plowman, born Le Sueur, MN 1869-died Cambridge, MA 1932, 1912 | CC0 |
+| Landscape, Paris (`ma_t_683`) | [link](https://americanart.si.edu/collections/search/artwork/?id=21706) | H. Lyman Saÿen, born Philadelphia, PA 1875-died Philadelphia, PA 1918, 1912-1914 | CC0 |
+| Rooftops, Paris (`ma_t_689`) | [link](https://americanart.si.edu/collections/search/artwork/?id=21715) | H. Lyman Saÿen, born Philadelphia, PA 1875-died Philadelphia, PA 1918, 1909-1912 | CC0 |
+| Spanish Dancer Wearing a Lace Mantilla (`ma_t_692`) | [link](https://americanart.si.edu/collections/search/artwork/?id=3835) | Mary Cassatt, born Allegheny City, PA 1844-died Mesnil-Theribus, France 1926; unidentified, 1873 | CC0 |
+| La Parisienne en 1906 (`ma_t_705`) | [link](https://americanart.si.edu/collections/search/artwork/?id=7990) | Maurice Éliot, French, born Paris, France 1862/64-died Epinay, France 1945, 1915 | CC0 |
+| The Mirror (`ma_t_707`) | [link](https://americanart.si.edu/collections/search/artwork/?id=20689) | Robert Reid, born Stockbridge, MA 1862-died Clifton Springs, NY 1929, ca. 1910 | CC0 |
+| Quartz (var. agate) (`ma_t_713`) | [link](http://n2t.net/ark:/65665/30fb4b15d-9114-432b-899a-6db9e5647c14) | Quartz (var. agate) - Primary Mineral | CC0 |
+| Azurite (`ma_t_714`) | [link](http://n2t.net/ark:/65665/3324b6aeb-3cce-45b6-a0a0-94d7939bbe6b) | Azurite - Primary Mineral; Malachite - Associated Mineral | CC0 |
+| Beryl (var. green beryl) (`ma_t_716`) | [link](http://n2t.net/ark:/65665/31c5c2879-4930-49a3-847f-eed010adfdfd) | Beryl (var. green beryl) - Primary | CC0 |
+| Calcite (`ma_t_717`) | [link](http://n2t.net/ark:/65665/3ba577261-0bf4-4cb3-874f-44bb60b762b3) | Calcite - Primary Mineral | CC0 |
+| Quartz (var. amethyst) (`ma_t_718`) | [link](http://n2t.net/ark:/65665/376c356ba-38ff-490b-8723-da334eca3334) | Quartz (var. amethyst) - Primary Mineral | CC0 |
+| Garnet (`ma_t_723`) | [link](http://n2t.net/ark:/65665/3c0b70688-47da-49d5-bcfe-48385df5d0ff) | Idaho; Garnet - Primary Gem | CC0 |
+| Beryl (var. emerald) (`ma_t_724`) | [link](http://n2t.net/ark:/65665/3e56354f4-e079-4065-957e-421adf8f1765) | Beryl (var. emerald) - Primary Gem | CC0 |
+| Quartz (var. ametrine) (`ma_t_726`) | [link](http://n2t.net/ark:/65665/3e3660b72-df1e-4f3e-ae56-7778524243c0) | Quartz (var. ametrine) - Primary Gem | CC0 |
+| Uncle Sam diamond (`ma_t_727`) | [link](http://n2t.net/ark:/65665/37ae8ce54-8fbf-4242-9011-cb40051310cc) | Diamond - Primary | CC0 |
+| Beryl (var. aquamarine) (`ma_t_728`) | [link](http://n2t.net/ark:/65665/329363029-f51d-4428-801e-836f8a0e9ff0) | Beryl (var. aquamarine) - Primary Mineral; Muscovite - Associated Mineral | CC0 |
+| Opal (`ma_t_729`) | [link](http://n2t.net/ark:/65665/3fe3597d9-0c4e-43be-bf34-bcdcce9d605b) | Opal - Primary Gem | CC0 |
+| Quartz (var. rock crystal) (`ma_t_732`) | [link](http://n2t.net/ark:/65665/32f9beb23-ef44-4de9-9408-fae18c084ee4) | Quartz (var. rock crystal) - Primary Mineral | CC0 |
+| Malachite (`ma_t_735`) | [link](http://n2t.net/ark:/65665/3f963103c-1c83-477b-9477-49d11ed64964) | Malachite - Primary Mineral | CC0 |
+| Albite (var. moonstone) (`ma_t_739`) | [link](http://n2t.net/ark:/65665/3b20c30b9-5238-4533-bf1b-16308b71c630) | Albite (var. moonstone) - Primary Gem | CC0 |
+| Quartz (var. fire agate) (`ma_t_740`) | [link](http://n2t.net/ark:/65665/35e46bab9-a2f9-4e5d-824d-6b2e7d09115e) | Quartz (var. fire agate) - Primary Gem | CC0 |
+| Shepard Diamond (`ma_t_741`) | [link](http://n2t.net/ark:/65665/380e83bff-b08e-4597-9cce-13c682693306) | Diamond - Primary Gem | CC0 |
+| Star of Asia (`ma_t_745`) | [link](http://n2t.net/ark:/65665/3213538e1-d0c3-4b5e-b212-63812b93b148) | Corundum (var. sapphire) - Primary Gem | CC0 |
+| Quartz (var. chalcedony) (`ma_t_746`) | [link](http://n2t.net/ark:/65665/362152040-03eb-413c-b6fb-c13ea0b3663c) | Quartz (var. chalcedony) - Primary Mineral | CC0 |
+| Lazurite (`ma_t_747`) | [link](http://n2t.net/ark:/65665/3a51a42b0-744f-4ab4-a2c1-416199fd0650) | Calcite - Associated Mineral; Lazurite - Primary Mineral; Nepheline - Associated Mineral; | CC0 |
+| DeYoung Pink Diamond (`ma_t_748`) | [link](http://n2t.net/ark:/65665/3fde174ec-3642-43f0-8980-34f5a5a29446) | Diamond - Primary Gem | CC0 |
+| Freedom Diamond (`ma_t_749`) | [link](http://n2t.net/ark:/65665/325f1a3c7-a1da-4549-b071-d667834efd63) | Diamond - Primary | CC0 |
+| Gachala Emerald (`ma_t_753`) | [link](http://n2t.net/ark:/65665/3d19e73ae-cfa7-4211-b293-faf2901717b4) | Beryl (var. emerald) - Primary Mineral | CC0 |
+| Corundum (var. ruby) (`ma_t_754`) | [link](http://n2t.net/ark:/65665/3d3aa63a9-db4e-4415-b656-e05d059236f5) | Corundum (var. ruby) - Primary Gem | CC0 |
+| Berns Quartz (`ma_t_756`) | [link](http://n2t.net/ark:/65665/339d51209-4960-4561-a950-0c517caa612d) | Quartz - Primary Mineral | CC0 |
+| Star of Bombay (`ma_t_758`) | [link](http://n2t.net/ark:/65665/38a5a3015-ee09-41e8-8e71-4ce70a955988) | Corundum (var. sapphire) - Primary Gem | CC0 |
+| Beryl (var. heliodor) (`ma_t_759`) | [link](http://n2t.net/ark:/65665/31ca2356c-d77d-4347-af63-069f95e8c6d9) | Ukraine; Beryl (var. heliodor) - Primary Gem | CC0 |
+| Shadow puppet (wayang kulit) (`ma_t_900`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/53742) | Maker not recorded, 19th century | CC0 |
+| The Sky Simulated by Red Flamingoes, study for book Concealing Coloration in the Animal Kingdom (`ma_t_608`) | [link](https://americanart.si.edu/collections/search/artwork/?id=23948) | Abbott Handerson Thayer, born Boston, MA 1849-died Dublin, NH 1921, ca. 1905-1909 | CC0 |
+| Geometric Pattern Imitating Warp Ikat (Kasuri) (`ma_t_762`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/155705) | Maker not recorded, mid 18th - early 19th century | CC0 |
+| Coconut Palm, Jamaica (`ma_t_772`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23444) | Frederic Edwin Church, American, 1826–1900, June 1865 | CC0 |
+| Hibiscus, maple and autumn wheat grass (`ma_t_774`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/155938) | Maker not recorded, mid 18th - early 19th century | CC0 |
+| Coconut Palm (`ma_t_778`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23558) | Frederic Edwin Church, American, 1826–1900, 1853–57 | CC0 |
+| Bird of Paradise among Jungle Undergrowth, Jamaica (`ma_t_787`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/22935) | Frederic Edwin Church, American, 1826–1900, June 1865 | CC0 |
+| Study of palm trees (`ma_t_789`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/39258) | Francis Hopkinson Smith, American, 1838–1915, ca. 1880 | CC0 |
+| Coconut Palm with Figure, Jamaica (`ma_t_790`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23549) | Frederic Edwin Church, American, 1826–1900, June 1865 | CC0 |
+| Fleurs Tropicales et Palmiers (Tropical Flowers and Palms) (`ma_t_792`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151675) | Oberkampf & Cie., Jouy-en-Josas, France, 1759–1815, ca. 1787 | CC0 |
+| Blossoms and Banana Leaves (`ma_t_793`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/155826) | Maker not recorded, mid 18th - early 19th century | CC0 |
+| Palm Trees and Housetops, Ecuador (`ma_t_797`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/22689) | Frederic Edwin Church, American, 1826–1900, May 1857 | CC0 |
+| Palm Trees, Jamaica (`ma_t_809`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23551) | Frederic Edwin Church, American, 1826–1900, June 1865 | CC0 |
+| Thatch Palm, Jamaica (`ma_t_812`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/23438) | Frederic Edwin Church, American, 1826–1900, May 1865 | CC0 |
+| A Group of Palms, from The Century Magazine, February 1887 (`ma_t_813`) | [link](https://americanart.si.edu/collections/search/artwork/?id=37155) | Winslow Homer, born Boston, MA 1836-died Prout's Neck, ME 1910, 1887 | CC0 |
+| In the Gardens of the Villa Palmieri (`ma_t_819`) | [link](https://americanart.si.edu/collections/search/artwork/?id=1712) | Carroll Beckwith, born Hannibal, MO 1852-died New York City 1917, 1910 | CC0 |
+| Java Sparrow on a berry branch (`ma_t_827`) | [link](https://asia.si.edu/object/F1909.245v/) | Maker not recorded, 15th century; Ming dynasty | CC0 |
+| Sarong (kain songket) (`ma_t_901`) | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/56661) | Maker not recorded, early 19th century | CC0 |
+| Hibiscus (part of a set, F1904.379-381) (`ma_t_909`) | [link](https://asia.si.edu/object/F1904.380/) | Kano Tsunenobu 狩野常信 (1636-1713), mid 17th-early 18th century; Edo period | CC0 |
+| A branch of flowering hibiscus (`ma_t_910`) | [link](https://asia.si.edu/object/F1892.29/) | Kano Tan'yu 狩野探幽 (1602-1674), 1667; Edo period | CC0 |
+| Javanese Temple in Ruins (`ma_t_911`) | [link](https://americanart.si.edu/collections/search/artwork/?id=21553) | Raden Saleh, Javanese, born Semarang, Java ca. 1814-died Buitenzorg, Java 1880, 1860 | CC0 |
+| Javanese Jungle (`ma_t_912`) | [link](https://americanart.si.edu/collections/search/artwork/?id=21552) | Raden Saleh, Javanese, born Semarang, Java ca. 1814-died Buitenzorg, Java 1880, ca. 1860 | CC0 |
