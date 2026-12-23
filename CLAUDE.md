@@ -230,3 +230,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - A new word needs a source that was really read, our own wording (two or three short sentences) and all three languages. The English name is the key of a saved word (`S.wks`): do not rename it. Own words `S.L.mywd` `{id,t,x}`.
 - Every link needs its host in `TR68`. Official or clearly named public sources only, no partnership, no affiliate links.
 - Numbers that change must be checked every January and July: minimum wage, mini-job limit, contribution ceilings, pension contribution (BMAS), deposit protection, PTKP. Then update the date in `u[14]`. Never doses, no diagnosis, no legal or tax advice.
+
+## Smooth pets (v2.70)
+- Owner rule (23 Dec 2026): pixel art only where the pet is small. Large views (`#mfull`, `#restov`, lock screen) use `SMOOTH.draw(ctx, size, pet, scene, seconds)`: soft vector drawing with paws that do the work. Any `<canvas class="pt70">` shows the current pet and scene by itself.
+- A new scene needs an entry in `SC` inside `SMOOTH` (place `p`, behind `b`, front `f`, in the hand `g`, paws `a`, eyes `e`) and three small pixel pictures in `POSE`. A new pet needs ears `E`, `tail`, `mark` and a row in `LIFE` (4 kinds of work, 6 games, 2 foods, 2 ways to rest). A scene lasts 24 seconds and must not come twice in one round (`poolOf`).
+- In the timer sheet the link to the focus room stands at the top (owner, 23 Dec 2026).
