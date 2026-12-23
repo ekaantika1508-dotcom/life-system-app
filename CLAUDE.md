@@ -29,7 +29,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Supabase project `fmffksbxgmdhlhfvfjeu` (Frankfurt, free plan; never enable a paid plan without the owner). Table `vaults`, RPC `push_vault`, private bucket `vault`, edge function `account` (sign-up, delete).
 - Only encrypted data is uploaded. The key comes from the password and never leaves the device; the server gets a separately derived sign-in value. Never add anything that sends readable planner data, the password or the key.
 - New settings that belong to one device only go into `DEV` in the sync block; everything else in `S` syncs by itself. Give list items an `id`, so that edits from two devices can be merged.
-- Forgotten password (v2.36): the recovery code lives only in the encrypted data (`S.rk`) and with the person. The box in `localStorage['ls27-rec']` / table `recovery` holds the key and the sign-in value locked with that code. Whenever the key changes, `mkBox()` must run, otherwise the code stops working.
+- Forgotten password (v2.36): the recovery code lives only in the encrypted data (`S.rk`) and with the person (and, with reset by email on, locked on the server, see v2.57). The box in `localStorage['ls27-rec']` / table `recovery` holds the key and the sign-in value locked with that code. Whenever the key changes, `mkBox()` must run, otherwise the code stops working.
 
 ## Theme colours (v2.38)
 - `TPAL` in the v2.38 block: one palette per scrapbook theme (background, paper, accent, book cover, 10 colours). `darkAcc` holds the accents for dark mode. A new theme needs an entry in both, with at least 4.5:1 contrast for text. A project keeps its theme in `p.mood`.
@@ -133,7 +133,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 
 ## Where an account lives (v2.55.1)
 - Owner rule (23 Dec 2026): a new account syncs automatically. The required tick at sign-up (`LGX[0]`) is the consent to encrypted online storage and is never pre-ticked; `name=local` is the opt-out. If the server is not reachable, `S.syw` keeps the wish and it is retried. An older device-only account cannot sign in elsewhere: the message `SX[23]` and the card `#syHub` on Start say so.
-- The app never sends emails. A forgotten password needs the recovery code or an open device; the code can be sent to one's own address by the mail app (`mailto:`).
+- Without reset by email (v2.57), a forgotten password needs the recovery code or an open device; the code can be sent to one's own address by the mail app (`mailto:`).
 
 ## Help questions (v2.55.1)
 - Every release also checks the questions in `R1[lang].faq` (page `#help`): does an answer no longer fit, or does the new feature need a question? The guide step of a changed feature is rewritten as a whole, not extended by one more sentence.
@@ -144,3 +144,10 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Pictures `ma_t_<nr>` in `data/atlas1-3.json` (`m:` in the kits), groups `at_*`, all Smithsonian CC0, credits in `data/PHOTO-CREDITS.md`.
 - Photo frames with their own outline: `FR56`; looks: `LOOK` (colour matrix, `e.lo`); shapes: `SH56`; `e.fl` = mirrored.
 - Fonts: key in `CRFONTS`, file in `fontFiles`, `@font-face`, licence file in `fonts/` and the list on the Legal page. They load when used, they are not in `ASSETS`.
+
+## Password reset by email (v2.57)
+- Owner's choice (23 Dec 2026): for everyone, can be turned off. `S.er` = 1 on, 0 off, undefined = account from before v2.57 that has not been asked (card `#erHub` on Start). New online accounts agree with the required tick at sign-up (`LGX[0]`). Never set `S.er` to 1 without that consent.
+- Edge function `mail` (`ready`, `keep`, `off`, `state`, `send`, `check`), tables `email_reset`, `email_codes`, `email_log`. The server keeps the recovery code locked with a key from the Supabase vault, emails 8 digits (30 minutes, 5 tries) and gives the code back in exchange. The new password never reaches the server. `send` always answers the same, so that nobody can find out who has an account.
+- Because of this, never write "only you can open your data" without "if reset by email is off". The privacy text on the Legal page says what the server keeps.
+- Emails go out through info@pflegiora.de (IONOS, port 465). The mailbox password is only in the Supabase secret `SMTP_PASS`; never write it anywhere else. Without it `ready` is false and the app shows the recovery code form only.
+- `localStorage['ls27-er']` remembers for 30 minutes that a code was asked for, because iOS may close the app while the person reads the email.
