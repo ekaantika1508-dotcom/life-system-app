@@ -163,7 +163,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 
 ## Exam preparation from own material (v2.59)
 - Owner's wish (23 Dec 2026): for every subject and job, not only nursing. View `#prep`, `#prep/<exam>`; texts `J59` (`u`, `pr` request for an AI app, `g` guide, `f` About). Shares labels with the nursing exam through `U54`.
-- `GEN(pages, known, n)` makes the questions on the device with rules (definitions, gaps, numbers, headings), for every language of the material. The file is never stored or uploaded; only the questions are (`S.L.prx`, `S.L.prq`, progress `S.prz`). Never call them checked or official: the note `u[44]` stays on the page.
+- `GEN(pages, known, n)` makes the questions on the device with rules (definitions, gaps, numbers, headings), for every language of the material. The file is never stored or uploaded; only the questions are (`S.L.prx`, `S.L.prq`, progress `S.prz`). Never call them checked or official: the note `u[44]` stays on the page, and so does the advice `u[46]` to compare with one's own textbook (owner, 23 Dec 2026: page, result, guide, FAQ).
 - No AI is built in. The person copies a request into an AI app of their choice and pastes lines `Q: R: W: E:` back. Built-in AI needs the owner's decision (costs, data protection) and a new consent.
 - Files: PDF (PDF.js), .docx and .pptx (own small ZIP reader with a size limit), text. No OCR: do not promise reading scans or photos.
 - The exam date is mirrored into `S.L.exam` as `pr`+id, so month and year show it.
