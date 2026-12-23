@@ -199,3 +199,11 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - `#mfull`: full-screen player with the moving pet. Lock screen widgets, Live Activities and full-screen moving artwork need an App Store app: do not promise them.
 - Tour `#tour` (texts `T64`): a few words on what each button opens, shown once after sign-up (`S.btw`), again from Help and the guide. A new or changed main button needs a step there, in 11 languages.
 - What's-new entries (`WN`): title and the news only; the button text is `WNOK`.
+
+## What the pets do (v2.65)
+- Owner rule (23 Dec 2026): the pets' activities must be very varied and suit the animal; in the break they sleep, eat their favourite food or relax. `LIFE[pet]` = work, games, food, rest; `POSE[scene]` = three pictures of `[x,y,w,h,colour]` on the 22 x 22 grid; `PLACE[scene]` = background. `poolOf` mixes them with what the person chose in the timer, `sceneNow()` changes about every 40 seconds and is the same on the lock screen, in the full-screen player and in the app.
+- A new pet needs an entry in `LIFE`, a new scene three pictures and, if it is not in the room, a `PLACE`.
+
+## Ready-made mixes and soft changes (v2.65)
+- `RM` `[id, colours, pieces]`, names `RN`, 11 languages; `S.pl.r` = id of the mix that stands for `'mix'`, empty = the person's own playlist. `ql()` is what plays, `pl().l` only the own list. `sea` changes with the season. `fit()` puts mixes for today's mood (`moodsN`) and the time of day first; a new mix should be added there.
+- Owner rule (23 Dec 2026): music comes and goes softly, never with a jolt. Pieces in a mix go from calm to livelier (sleep: the other way round). iOS does not let a page move the volume of an element, so fades are written into the sound: `blend()` (crossfade on "next"), `softEnd()` (stop, other piece); an automatic change waits for the quiet end of the 150 s file, so the minutes per piece are approximate.
