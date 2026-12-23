@@ -229,7 +229,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - View `#wiki` for everyone (texts `X69`, 11 languages). Data `data/wiki.json`: `s` sources `{key:[name, link]}`, `w` words `[topic, source, name de, en, id, explanation de, en, id]`, `d` places to look `[topic, link, name, de, en, id]`. Topics `TK69`.
 - A new word needs a source that was really read, our own wording (two or three short sentences) and all three languages. The English name is the key of a saved word (`S.wks`): do not rename it. Own words `S.L.mywd` `{id,t,x}`.
 - Every link needs its host in `TR68`. Official or clearly named public sources only, no partnership, no affiliate links.
-- Numbers that change must be checked every January and July: minimum wage, mini-job limit, contribution ceilings, pension contribution (BMAS), deposit protection, PTKP. Then update the date in `u[14]`. Never doses, no diagnosis, no legal or tax advice.
+- Numbers that change must be checked every January and July: minimum wage, mini-job limit, contribution ceilings, pension contribution (BMAS), deposit protection, PTKP, tax (basic allowance, employee deduction, commuter allowance, rates: the reform for 2027 was not passed when written on 23 Dec 2026), value of a pension point (every July). Then update the date in `u[14]`. Never doses, no diagnosis, no legal or tax advice.
 
 ## Smooth pets (v2.70)
 - Owner rule (23 Dec 2026): pixel art only where the pet is small. Large views (`#mfull`, `#restov`, lock screen) use `SMOOTH.draw(ctx, size, pet, scene, seconds)`: soft vector drawing with paws that do the work. Any `<canvas class="pt70">` shows the current pet and scene by itself.
