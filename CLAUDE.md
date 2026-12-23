@@ -255,3 +255,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Layouts 76 to 86 replace 54, 56, 60, 61, 62, 66, 70 and 75, which are no longer offered (keys keep working). New layouts go to the END of `LY`, with a title in 11 languages, and into `G` in `LYS`.
 - Notes stand on white or cream paper only; butter, blue and other tones are layers behind. Large colour fields are dusty shades (`D60`, letter Y).
 - When a kit has no unused piece left, `pick` borrows from the sister list (P and V, F and O) before it repeats one. Aim for at least five pieces in F and O together that people recognise at once.
+
+## Art themes and tidy menus (v2.74)
+- Themes `glaze`, `screens`, `nouveau`, `openair`; pictures `ma_q_9xxx` (a letter at the end = another crop of the same work) in `data/atlas16-19.json`, all Smithsonian CC0. Stencil patterns belong to the group `xgPaper`.
+- `HXS` lists stickers that no menu offers any more (heads without a body, cut-off animals, paper dolls, private letters, syringes, weapons, unclear objects), `HT` in the last block before the events does the same for old example pages. The pictures stay in `data/`, because saved pages use them. Never put them back; add a key there instead of deleting a picture.
+- Never offer a stamp, letter or photo with signs of a hateful regime or a private address: read what is written on old post before using it.
