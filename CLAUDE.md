@@ -97,3 +97,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - View `#skills`, texts in `data/skills.json` (`category, level, minutes, name de/en/id, materials de/en/id, steps de/en/id`). Own wording, never copied patterns or photos; US crochet terms in English. Same number of steps and materials in all three languages. Ticked steps `S.skd[key]`, preference `S.me.sk`.
 - Study tools in `V.study`: `S.sg` (grade goal), `S.L.srcs` (sources); the text for the talk timer is never saved. Work tools in `V.work`: `S.lv` (leave; days `V` in the shift plan count), `S.L.mtg` (meeting notes), messages in de/en/id.
 - Poems (`P49` data in the same block): original language only, authors dead for more than 70 years (Spain 80), and also free in the USA (published before 1931, or already free at home in 1996). Chairil Anwar is left out for that reason. Never a modern translation, never a line whose source is not certain. Always with the author's name.
+
+## Type or write by hand (v2.50)
+- Every large text field with a stable key (`data-f`, `data-d`, `data-snf=body`, `data-pln`, `data-bk=nt`, `data-pf`) gets the switch "Aa / pen" by itself (v2.50 block). A new textarea with one of these attributes needs nothing more; one with a new attribute goes into `SEL` and `keyOf`. Text boxes inside a `<form>` stay typing only.
+- `S.hw[key]={h,g,p}` (page height, line gap in 1/4000 of the width, paper) says that a field has handwriting; the strokes are in ink files `ink:<id>` listed in `S.hwd[bucket]` (half a month per file for days, 8 files for the rest, because an account has room for 300 files). They are encrypted, synced and backed up like the PDF ink (`INKX.ids/is/all/put`). Never put strokes into `S`.
+- `S.hwm` (a/t/h) and `S.hwf` (finger writes) belong to the device. Automatic = handwriting first once a pen was used on this device (`ls27-pen`).
+- Handwriting is never converted to text; do not promise it.
