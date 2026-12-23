@@ -267,3 +267,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Drawn tapes `x_*` in `data/tapes3.json`, own designs.
 - `render()` keeps the place on the page when the same page is drawn again; do not add a `scrollTo(0,0)` to an action that stays on its page.
 - New poems: check the wording in at least one printed or public source before adding a line; Indonesian pantun are traditional.
+
+## Fashion, school and season themes (v2.76)
+- Themes `modenow`, `retrofash`, `salon`, `campus`, `bloomrain`, `orchard`, `autumnart`, `fireside`; pictures `ma_q_10000` to `ma_q_14999` in `data/atlas20-27.json`, one file per theme, all Smithsonian CC0. A letter at the end = another version of the same work (`L` photo on torn paper, `s` fabric swatch with pinked edge, `b` cut out).
+- Hats from museum dummies are shown without the dummy head. No brand names, no names of private people, no pieces that make fun of a people: read labels and lettering before a new piece goes in.
+- Tapes `y_*` in `data/tapes4.json` are strips of real fabrics, quilts and book covers from the same works. Owner's wish: motifs of a new theme also come as stickers and tapes.
+- Typing on paper (owner, 24 Dec 2026: typed text must always fit its note exactly): `NB76(key)` gives the writing box of a sticker in 1/100 of the picture, for lined papers also first line, step and number of lines. `e.nt` text, `e.nf` font, `e.na` alignment, `e.nc` colour, `e.ns` largest size. `ntFit` picks the size so that everything stays inside. A new blank note, label or paper needs a box there (check it by eye), dark papers also go into `NDK`. Text boxes on a paper are kept inside by `keepOn` (`e.fm` = wished size, `e.br` = break long words).
