@@ -86,3 +86,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Check the edition years of the expert standards and the laws at least twice a year (DNQP overview PDF, gesetze-im-internet.de) and update the date in the note `X47[lang][4]`.
 - Care plans `S.L.npl` `{id,p,pr,rs,z,m,d,e}`: initials only, encrypted like everything else. Own notes `S.pln[key]`.
 - News: `.github/workflows/pflege-news.yml` runs `tools/pflege-news.mjs` every morning, which writes only title, date and link of nursing items from the RSS feed of the German health ministry to `data/pflege-news.json`.
+
+## World recipes and BMI (v2.48)
+- View `#recipes`, texts in `data/recipes.json` (`ing`: allergen flags + name in 11 languages; `r`: country, type, occasions, minutes, servings, name, de/en/id name, ingredients, steps de/en/id, waiting minutes). Own wording and simple home versions only, never copied recipe texts or photos. Flags `g e m n p s f c a` = gluten, egg, milk, nuts, peanut, soya, fish, shellfish, sesame; `x` = meat. A new recipe must have the same number of steps in all three languages; keep it free of pork and alcohol or say so clearly.
+- Occasions `x o r b n l p` = Christmas, Easter, Ramadan/Eid, birthday, New Year, Lunar New Year, party. Own recipes `S.L.myrec` `{id,n,ing,st,mi,sv}`, favourites `S.rfav`, preference from the start questions `S.me.rc`.
+- Ingredients go to `S.L.grocery` with the amount in `am`; ticked ones stay out.
+- BMI classes (`B48` data in the same block) follow the WHO; links only to WHO, German federal health pages, NHS and the Indonesian ministry of health. Never turn it into advice on losing weight.
