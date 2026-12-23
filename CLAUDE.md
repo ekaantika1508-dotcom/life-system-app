@@ -160,3 +160,10 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Goals: steps `e.ms` `[{id,t,d}]`; with steps `e.p` is worked out from them, without steps the slider sets it.
 - `#up58` (owner, 23 Dec 2026): arrow at the lower right, back to the top. It shows only after about one screen, and hides while someone types, over open sheets, in the scrapbook editor and the PDF planner.
 - "Move to today" takes open to-dos of the last 14 days out of their day; it can be undone.
+
+## Exam preparation from own material (v2.59)
+- Owner's wish (23 Dec 2026): for every subject and job, not only nursing. View `#prep`, `#prep/<exam>`; texts `J59` (`u`, `pr` request for an AI app, `g` guide, `f` About). Shares labels with the nursing exam through `U54`.
+- `GEN(pages, known, n)` makes the questions on the device with rules (definitions, gaps, numbers, headings), for every language of the material. The file is never stored or uploaded; only the questions are (`S.L.prx`, `S.L.prq`, progress `S.prz`). Never call them checked or official: the note `u[44]` stays on the page.
+- No AI is built in. The person copies a request into an AI app of their choice and pastes lines `Q: R: W: E:` back. Built-in AI needs the owner's decision (costs, data protection) and a new consent.
+- Files: PDF (PDF.js), .docx and .pptx (own small ZIP reader with a size limit), text. No OCR: do not promise reading scans or photos.
+- The exam date is mirrored into `S.L.exam` as `pr`+id, so month and year show it.
