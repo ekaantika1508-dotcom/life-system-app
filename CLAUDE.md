@@ -151,3 +151,12 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Because of this, never write "only you can open your data" without "if reset by email is off". The privacy text on the Legal page says what the server keeps.
 - Emails go out through info@pflegiora.de (IONOS, port 465). The mailbox password is only in the Supabase secret `SMTP_PASS`; never write it anywhere else. Without it `ready` is false and the app shows the recovery code form only.
 - `localStorage['ls27-er']` remembers for 30 minutes that a code was asked for, because iOS may close the app while the person reads the email.
+
+## Journal and Planner (v2.58)
+- Texts in `J58` (`u` labels, `p` 21 questions of the day, `s` ways to write), code in the block after it. All own wording, 11 languages with the same number of entries.
+- `fold(key,title,status,body,open)` makes a card that opens on tap. `S.fd` remembers it on this device (it is in `DEV`); keys starting with `w:` are kept only until the app closes. New long parts of Today, Week or Journal go into a `fold`, not into another open card.
+- A day counts as written with text in `S.days[d].journal` or ink in `S.hw['d:<date>#journal']`. Ink cannot be searched: never promise it.
+- Weekly review: `wrw|`, `wrc|`, `wrn|` + first day of the week; the old field `wrev|` still shows when it has content.
+- Goals: steps `e.ms` `[{id,t,d}]`; with steps `e.p` is worked out from them, without steps the slider sets it.
+- `#up58` (owner, 23 Dec 2026): arrow at the lower right, back to the top. It shows only after about one screen, and hides while someone types, over open sheets, in the scrapbook editor and the PDF planner.
+- "Move to today" takes open to-dos of the last 14 days out of their day; it can be undone.
