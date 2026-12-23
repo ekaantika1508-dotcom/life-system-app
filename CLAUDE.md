@@ -109,3 +109,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Recipes with a 15th field `[book, title in the book]` are written after a public-domain cookbook in `b` of `data/recipes.json` (title, author, years, Project Gutenberg number). Only authors dead for more than 70 years whose original text was read. Our own wording, metric amounts and oven temperatures; say in the steps what differs from the book (sugar, pork, alcohol, baking powder). The link goes to the book's page at Project Gutenberg, never to a file. Never use a translation whose translator is unknown.
 - `#dvBtn` sits in the top bar (sidebar from 901 px), never floating over content. Nothing new may float over forms.
 - `.add` rows: the button fills the line when it wraps.
+
+## Recipe page (v2.52)
+- A recipe opens as its own page inside `#recipes` (`history.state.r52` = recipe key, so the back gesture closes it). `page(r)` in the recipe block, helpers in `R52` before it.
+- Steps contain marks: `{i|word}` = amount of ingredient `i` before the word, `{i~|word}` = after it in brackets, `{i*|word}` = only bold, `{i^|word}` = raw weight of something served cooked (rice); a number directly before `{i*|` and amounts in ml/tbsp of water grow with the servings. Every ingredient must be marked once in de, en and id. `noun()` picks singular or plural.
+- Field 16 (`r[15]`) is the tip `de|en|id`, our own words. A new recipe needs one.
+- `R52.P`: our own rough euro prices per kg/l or piece, always shown as "approx." with the note, only when the currency is EUR. Never present them as shop prices. A new ingredient needs an entry.
