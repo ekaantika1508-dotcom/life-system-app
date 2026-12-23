@@ -241,3 +241,11 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - A word is the key of its progress (`S.idw[word]` = [box 0 to 6, day it is due]): each word only once in the course, do not rename it. Lessons done `S.ido[n]` = best result in percent, by position: add new lessons at the END of the list or move the saved progress with them. Own sentences: field `indo|n`.
 - Listening uses the voice of the device (`speechSynthesis`, id-ID). Without an Indonesian voice the page says so and leaves out the listening tasks. Never use another language's voice.
 - Our own wording. Never promise native level from the app alone: the note about real conversations stays.
+
+## Interactive course (v2.72)
+- Owner rule (23 Dec 2026): the course must be interactive and motivating. `#indo` opens with "Today": review, one part of the next lesson, one conversation; "Continue" starts the first one that is not done. Never compare the app with another language app in a text.
+- A lesson has three parts (`steps(n,p)`): two with new words, one with the conversation. `S.idp[n]` = parts done while a lesson is running, `S.ido[n]` = finished. Kinds of task: `i` text, `n` new word, `p` pairs, `f` gap, `d` listen and build, and `m o l t s w` as before.
+- Conversations and daily tasks: `data/indo-talk.json` (`t`: level, title, scene, `d` = lines `n` with three answers `o`; the first is right, the two others carry an explanation de/en; the last line has no answers. `m`: one task per lesson, same order). A new lesson needs a task. Results `S.idt[i]` by position: add at the END. Wrong answers must be real mistakes learners make, with a kind, short reason.
+- Days: `S.idd[day]` = bits (1 review, 2 lesson, 4 conversation, 8 speed round); one free day in seven does not break the row. Never add guilt, hearts or lost points.
+- Own voice: `MediaRecorder`, only in memory, deleted when the person goes on, never saved, uploaded or judged. Do not promise a pronunciation check.
+- A word moves up at most once a day (`mark`).
