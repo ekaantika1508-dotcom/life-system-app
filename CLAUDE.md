@@ -218,3 +218,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Tapes from real ribbons (`v_`, group tgRib), lace (`l_7xxx`, tgLace) and wallpaper or fabric (`q_`, tgBord) are in `data/tapes2.json`; new tapes are added at the end of `TM`. `TT[theme]` decides which tapes come first.
 - `XG67`: sticker groups with their own name that belong to a theme (patterned papers, empty frames, stamps, buttons, tassels, fans, desk, cards). A new group needs a name in 11 languages and a place in `FIRST`.
 - Keys, buckles and frames must be see-through where there is a hole: check cut-outs on a coloured ground.
+
+## Safety (v2.68)
+- IMPORTANT: the policy in the head of `index.html` allows only the one inline script with the right SHA-256. After ANY change to `index.html` run `node tools/csp.mjs --write`; a wrong value is a blank page for everyone. The App check and the release script run `node tools/csp.mjs`. One `<script>` only, no inline `on...` handlers, no `eval`, nothing from other servers.
+- Everything a person types or imports goes through `esc()` before it becomes HTML; addresses also through a check for `https?:`. Test hostile values (`"><img class=xss src=x>`) when a new field is shown anywhere.
+- Page `#safe` (texts `X68`): link check `CHK` (address only, on the device), rules, first steps, official help per country `HP68`. Phone numbers only from the official page itself, really read; check them twice a year. Turkey is missing because no official page could be read.
+- `guard` catches every tap on a link to another site: hosts in `TR68` open at once, all others show the real address first. A new link in the app or in `data/` needs its host in `TR68`, and only official, clearly named sources belong there. Never write that a link "is safe": the check can miss something.
