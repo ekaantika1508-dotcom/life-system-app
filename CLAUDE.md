@@ -178,3 +178,12 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner rule (23 Dec 2026): lots of variety in the timer music, also for men. Groups `mgLo2`, `mgJazz`, `mgSyn`, `mgWorld`, `mgSoft` in `MG` (names in `MGN`, same order). `GX` in the v2.61 music block plays a song from chord symbols, bass, drum pattern, melody and voices; the tracks are `g1*` to `g5*`, classics `cl*` in `G6`.
 - Only our own compositions, traditional tunes and composers dead for more than 100 years, always in our own arrangement, never a recording. A new track needs a name in 11 languages and a value in `LV` (measured loudness, about .036 RMS above 200 Hz like the older tracks).
 - Childish or flat drawn items are out of the menus (block "v2.61" before the events; earlier `HS`, `HT`): the drawings stay in the code because saved pages use them. Do not put them back into menus, lists or examples. The vibe question suggests themes from `VQT`; a new theme should be added there where it fits, and the answers must suit women and men.
+
+## Playing and stopping music (v2.62)
+- In the timer sheet and on `#focus` a tap plays at once, a second tap or Stop ends it. When the person ends it, use `MUS.quit()` (then the timer does not start it again in this round), never `musStop()` alone.
+- iOS can leave the audio engine dead after a call or a long time in the background: `musStart` makes a new one (`fresh()`), and a check after .9 s does the same when the clock of the engine stands still. Stopping also disconnects the piece, so that it is silent in any case. Test music changes in WebKit too, not only in Chromium.
+
+## Themes for everyone and food (v2.62)
+- Owner rule (23 Dec 2026): the scrapbook must suit women and men, and show food and all kinds of art as well as nature and animals. Themes `garage`, `sport`, `camp`, `radio`, `pharmacy`, `kitchen`, `bakery`, `grill`; pictures `ma_q_2000` and up in `data/atlas8-10.json`: Smithsonian CC0, CC0 photos from Wikimedia Commons (4000+) and StockSnap (5000+).
+- New themes go to the END of `K` (their place there decides which pages a theme offers; anything in front would change the older themes) and to the front of `NT` (order of the theme buttons).
+- Photos: no recognisable people, no brand names, no war pictures.
