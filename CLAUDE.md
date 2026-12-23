@@ -173,3 +173,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - `ST60[theme]` = own shape and own title font. `LYS[theme]` = the pages a theme offers (13 signature + 8 paper + 6 tracker layouts, a different choice for each theme, signature pages first). All keys `h_<theme>_<0-75>` keep working for saved pages. A new theme needs an entry in `ST60`.
 - Layouts 52 to 75 (72 and 73 are spreads) are drawn by `D60`: letters Y (shape), G (piece without tape), N (words), H (lines), U (tape), `R <frame>`; colours are places in the palette `TPAL[theme][4]`; text picks a readable colour for what lies under it.
 - Pictures `ma_q_*` (`q:` in the kits) in `data/atlas4-7.json`, all Smithsonian CC0.
+
+## Music engine and tidy menus (v2.61)
+- Owner rule (23 Dec 2026): lots of variety in the timer music, also for men. Groups `mgLo2`, `mgJazz`, `mgSyn`, `mgWorld`, `mgSoft` in `MG` (names in `MGN`, same order). `GX` in the v2.61 music block plays a song from chord symbols, bass, drum pattern, melody and voices; the tracks are `g1*` to `g5*`, classics `cl*` in `G6`.
+- Only our own compositions, traditional tunes and composers dead for more than 100 years, always in our own arrangement, never a recording. A new track needs a name in 11 languages and a value in `LV` (measured loudness, about .036 RMS above 200 Hz like the older tracks).
+- Childish or flat drawn items are out of the menus (block "v2.61" before the events; earlier `HS`, `HT`): the drawings stay in the code because saved pages use them. Do not put them back into menus, lists or examples. The vibe question suggests themes from `VQT`; a new theme should be added there where it fits, and the answers must suit women and men.
