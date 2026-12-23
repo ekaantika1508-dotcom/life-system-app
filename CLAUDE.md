@@ -207,3 +207,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 ## Ready-made mixes and soft changes (v2.65)
 - `RM` `[id, colours, pieces]`, names `RN`, 11 languages; `S.pl.r` = id of the mix that stands for `'mix'`, empty = the person's own playlist. `ql()` is what plays, `pl().l` only the own list. `sea` changes with the season. `fit()` puts mixes for today's mood (`moodsN`) and the time of day first; a new mix should be added there.
 - Owner rule (23 Dec 2026): music comes and goes softly, never with a jolt. Pieces in a mix go from calm to livelier (sleep: the other way round). iOS does not let a page move the volume of an element, so fades are written into the sound: `blend()` (crossfade on "next"), `softEnd()` (stop, other piece); an automatic change waits for the quiet end of the 150 s file, so the minutes per piece are approximate.
+
+## Scrapbook quality (v2.66)
+- Owner rule (23 Dec 2026): nothing with an odd or ugly shape, nothing childish; the market is adults. After any change to kits or layouts, render the example pages of every theme touched and look at them before the release.
+- Colour fields in the layouts are drawn as the shape `torn` (`TORN(e)`: torn edge, light rim, shadow, always the same for one id), fields at the page edge run over it. Layouts 63, 64, 65, 68, 69 and 74 are no longer offered (keys keep working). `LYS` lets paper pages and pages with colour take turns.
+- `BAD66` lists pieces that are not used in example pages: heads without a body, toys, plain discs, blurred or unclear objects. Judge a new piece at full size before it goes into a kit.
