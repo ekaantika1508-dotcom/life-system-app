@@ -114,4 +114,10 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - A recipe opens as its own page inside `#recipes` (`history.state.r52` = recipe key, so the back gesture closes it). `page(r)` in the recipe block, helpers in `R52` before it.
 - Steps contain marks: `{i|word}` = amount of ingredient `i` before the word, `{i~|word}` = after it in brackets, `{i*|word}` = only bold, `{i^|word}` = raw weight of something served cooked (rice); a number directly before `{i*|` and amounts in ml/tbsp of water grow with the servings. Every ingredient must be marked once in de, en and id. `noun()` picks singular or plural.
 - Field 16 (`r[15]`) is the tip `de|en|id`, our own words. A new recipe needs one.
-- `R52.P`: our own rough euro prices per kg/l or piece, always shown as "approx." with the note, only when the currency is EUR. Never present them as shop prices. A new ingredient needs an entry.
+
+## Food prices (v2.53)
+- `PD` in `R52`: per ingredient pack size (g, ml or pieces), pack price in Germany (EUR, ordinary supermarket level of December 2026) and in Indonesia (Rp), Eurostat food group 1 to 9 (`CP0111` to `CP0119`), 1 = usually at home, grams per piece. A new ingredient needs a row. The rows are our own estimates after published prices: always shown as "approx." with the note, never as a shop's price.
+- The bar shows what a purchase costs: whole packs for fresh food, only the used amount for things usually at home. The note shows used amounts only and everything bought new.
+- `data/prices.json`: `p` food price level by country (Eurostat, EU27 = 100, 2025; renew every summer), `i` change per group since 2026-11, `fx` ECB rates, `m` last month. `.github/workflows/food-prices.yml` runs `tools/food-prices.mjs` every Monday. Indonesia is not in Eurostat: check its prices by hand against PIHPS of Bank Indonesia and change the date in `note()` and in the texts.
+- Country: `S.pland`, otherwise the time zone. No figure for countries without official data. Check the German base prices at least twice a year.
+- Shopping list: `ap` = our estimate; it follows the amount until the person changes the price. The price a person last paid (`S.shm`) always wins.
