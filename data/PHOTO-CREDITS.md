@@ -3210,3 +3210,399 @@ Works released as CC0 by the Smithsonian. PFLEGIORA only cut them out, cropped t
 | Book paper (`tape y_bee`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/156339) | Maker not recorded, 1850 | CC0 |
 | Wallpapers of Merit, Book No. 3 (`tape y_grape`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/154946) | I. Lappin Wallpaper, 1917 | CC0 |
 | Scarf sample (`tape y_bandan`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/176455) | Maker not recorded, mid-19th century | CC0 |
+
+## Added in v2.77.0 (`atlas28.json`, `atlas29.json`, `tapes5.json`)
+
+Wallpapers, textiles and ribbons released as CC0 by Cooper Hewitt, Smithsonian Design Museum. PFLEGIORA only cropped them, gave them a torn or pinked edge, or took a strip as a repeating tape. Naming a person or a museum does not mean that they endorse this app.
+
+| Work | From | Source | Artist | Licence |
+|---|---|---|---|---|
+| Sidewall (`ma_q_15003`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148669) | Maker not recorded, 1875–85 | CC0 |
+| Sidewall (`ma_q_15006`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/213733) | Maker not recorded, ca. 1780 | CC0 |
+| Sidewall (`ma_q_15007`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/107477) | Cole and Son, Ltd., 1835–45 | CC0 |
+| Sidewall (`ma_q_15010`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283927) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall (`ma_q_15017`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/60087) | Maker not recorded, ca. 1830 | CC0 |
+| Sidewall (`ma_q_15018`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/96862) | Maker not recorded, 1860–1870 | CC0 |
+| Sidewall (`ma_q_15019`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161631) | Maker not recorded, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15021`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/210508) | Maker not recorded, 1840s | CC0 |
+| Sidewall (`ma_q_15025`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/99861) | Maker not recorded, ca. 1800 | CC0 |
+| Sidewall (`ma_q_15026`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160600) | Wm. Campbell Wall Paper Company, 1872, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15028`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/74221) | Maker not recorded, 1850–60 | CC0 |
+| Sidewall (`ma_q_15032`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161497) | Maxwell & Co., S.A., Chicago, Illinois, USA, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15034`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/194568) | M.H. Birge & Sons Co., 1834, 1900–1920 | CC0 |
+| Sidewall (`ma_q_15040`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149230) | Maker not recorded, 1880–1900 | CC0 |
+| Sidewall (`ma_q_15041`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151067) | York Card & Paper Co., 1891, 1885–1920 | CC0 |
+| Sidewall (`ma_q_15048`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/156351) | Maker not recorded, 1840–60 | CC0 |
+| Sidewall (`ma_q_15049`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160428) | Maker not recorded, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15050`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/60089) | Maker not recorded, 1820–30 | CC0 |
+| Sidewall (`ma_q_15053`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/106249) | Maker not recorded, 1765 | CC0 |
+| Sidewall (`ma_q_15054`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161258) | Maxwell & Co., S.A., Chicago, Illinois, USA, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15056`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/178159) | Jeffrey & Co., 1836–1930 London, England, 1875–1900 | CC0 |
+| Sidewall (`ma_q_15063`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44846) | Maker not recorded, 1815–25 | CC0 |
+| Sidewall (`ma_q_15065`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283948) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall (`ma_q_15069`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161260) | Maker not recorded, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15072`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283923) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall (`ma_q_15073`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/142018) | Maker not recorded, 1815–25 | CC0 |
+| Sidewall (`ma_q_15079`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161546) | Standard Wall-Paper Company, Standard Wall-Paper Company, Sandy Hill, New York, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15080`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/213687) | Maker not recorded, ca. 1820 | CC0 |
+| Sidewall (`ma_q_15082`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44787) | Maker not recorded, 1885–95 | CC0 |
+| Sidewall (`ma_q_15089`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/98054) | Maker not recorded, 1920 | CC0 |
+| Sidewall (`ma_q_15094`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149055) | Maker not recorded, 1840–70 | CC0 |
+| Sidewall (`ma_q_15098`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/74223) | Janeway & Carpender, New Brunswick, New Jersey, est. ca. 1872, 1890–1900 | CC0 |
+| Sidewall (`ma_q_15100`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/176355) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall (`ma_q_15104`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161677) | Gledhill Wall Paper Co., New York, New York, founded 1900, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15108`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148370) | M.H. Birge & Sons Co., 1834, 1890–1920 | CC0 |
+| Sidewall (`ma_q_15114`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/125405) | Maker not recorded, 1800–1835 | CC0 |
+| Sidewall (`ma_q_15115`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/79868) | M.H. Birge & Sons Co., 1834, 1920 | CC0 |
+| Sidewall (`ma_q_15116`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/60154) | Maker not recorded, ca. 1890 | CC0 |
+| Sidewall (`ma_q_15125`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161371) | Carey Bros. W.P. Mfg. Co., Philadelphia, Pennsylvania, founded 1882, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15127`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/136531) | Maker not recorded, ca. 1800 | CC0 |
+| Sidewall (`ma_q_15133`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/178207) | Maker not recorded, 1875–99 | CC0 |
+| Sidewall (`ma_q_15140`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148893) | Maker not recorded, 1870–1900 | CC0 |
+| Sidewall (`ma_q_15145`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283944) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall (`ma_q_15147`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/178176) | Zuber & Cie, Rixheim, Alsace, France, founded 1797, 1875–1900 | CC0 |
+| Sidewall (`ma_q_15149`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149045) | Maker not recorded, 1800–1825 | CC0 |
+| Sidewall (`ma_q_15150`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/210848) | Maker not recorded, ca. 1810 | CC0 |
+| Sidewall (`ma_q_15151`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/178162) | Zuber & Cie, Rixheim, Alsace, France, founded 1797, 1875–1900 | CC0 |
+| Sidewall (`ma_q_15157`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/216035) | Maker not recorded, ca. 1870 | CC0 |
+| Sidewall (`ma_q_15158`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149044) | Maker not recorded, 1810–30 | CC0 |
+| Sidewall (`ma_q_15162`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161274) | Maker not recorded, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15163`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/106066) | Maker not recorded, 1815–30 | CC0 |
+| Sidewall (`ma_q_15164`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/74216) | Maker not recorded, 1860–70 | CC0 |
+| Sidewall (`ma_q_15169`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161622) | Standard Wall-Paper Company, Standard Wall-Paper Company, Pittsburgh, Pennsylvania, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15171`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148361) | M.H. Birge & Sons Co., 1834, 1890–1920 | CC0 |
+| Sidewall (`ma_q_15179`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160532) | Gossler and Wilt Wall Paper Co., Philadelphia, Pennsylvania, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15181`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/106509) | Maker not recorded, 1850–1900 | CC0 |
+| Sidewall (`ma_q_15186`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/125350) | Maker not recorded, 1870–80 | CC0 |
+| Sidewall (`ma_q_15187`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/178214) | Maker not recorded, 1875–1900 | CC0 |
+| Sidewall (`ma_q_15188`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44810) | Maker not recorded, ca. 1785 | CC0 |
+| Sidewall (`ma_q_15189`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/176366) | Maker not recorded, 1755–65 | CC0 |
+| Sidewall (`ma_q_15190`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44788) | Maker not recorded, 1905–15 | CC0 |
+| Sidewall (`ma_q_15201`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44830) | Maker not recorded, 1850–60 | CC0 |
+| Sidewall (`ma_q_15207`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151586) | Maker not recorded, 1850–1900 | CC0 |
+| Sidewall (`ma_q_15212`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148886) | Becker, Smith & Page, Inc., founded 1899, 1900 | CC0 |
+| Sidewall (`ma_q_15213`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/113654) | Maker not recorded, 1780–90 | CC0 |
+| Sidewall (`ma_q_15220`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/216026) | Maker not recorded, 1800–1810 | CC0 |
+| Sidewall (`ma_q_15222`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/220163) | Maker not recorded, 1880–1900 | CC0 |
+| Sidewall (`ma_q_15226`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/110791) | Arthur Sanderson & Sons, Ltd., London, founded 1860, 1840s | CC0 |
+| Sidewall (`ma_q_15229`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/57055) | Maker not recorded, 1830–40 | CC0 |
+| Sidewall (`ma_q_15236`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/106247) | Maker not recorded, 1860 | CC0 |
+| Sidewall (`ma_q_15244`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/204270) | Janeway & Carpender, New Brunswick, New Jersey, est. ca. 1872, 1910–1920 | CC0 |
+| Sidewall (`ma_q_15247`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161256) | Ithaca Wall-Paper Mills, Ithaca Wall-Paper Mills, inc. 1900-1907, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15251`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/74238) | Maker not recorded, 1785–90 | CC0 |
+| Sidewall (`ma_q_15254`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/79570) | Becker, Smith & Page, Inc., founded 1899, 1900–1910 | CC0 |
+| Sidewall (`ma_q_15260`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148360) | M.H. Birge & Sons Co., 1834, 1890–1920 | CC0 |
+| Sidewall (`ma_q_15266`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/176348) | Maker not recorded, 1830–40 | CC0 |
+| Sidewall (`ma_q_15270`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148401) | M.H. Birge & Sons Co., 1834, 1892–1900 | CC0 |
+| Sidewall (`ma_q_15274`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/153157) | Maker not recorded, 1830–50 | CC0 |
+| Sidewall (`ma_q_15282`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/74465) | Maker not recorded, 1825–30 | CC0 |
+| Sidewall (`ma_q_15285`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/213681) | Maker not recorded, ca. 1825 | CC0 |
+| Sidewall (`ma_q_15287`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160738) | Alfred Peats Company, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15292`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/152995) | Standard Wall-Paper Company, Standard Wall-Paper Company, Pittsburgh, Pennsylvania, 1875–1900 | CC0 |
+| Sidewall (`ma_q_15295`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/150922) | M.H. Birge & Sons Co., 1834, 1890–1920 | CC0 |
+| Sidewall (`ma_q_15311`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161619) | York Card & Paper Co., 1891, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15312`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/60096) | Maker not recorded, 1840s | CC0 |
+| Sidewall (`ma_q_15313`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/74224) | Maker not recorded, 1870–80 | CC0 |
+| Sidewall (`ma_q_15319`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/98060) | Thomas Strahan & Co., Manufactory, 1920 | CC0 |
+| Sidewall (`ma_q_15321`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/194071) | Maker not recorded, ca. 1870 | CC0 |
+| Sidewall (`ma_q_15325`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/72854) | Maker not recorded, 1850–60 | CC0 |
+| Sidewall (`ma_q_15326`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44832) | Jean-Baptiste Réveillon, French, 1725–1811, ca. 1790 | CC0 |
+| Sidewall (`ma_q_15327`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/43629) | Maker not recorded, 1765–75 | CC0 |
+| Sidewall (`ma_q_15338`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/60088) | Maker not recorded, 1845–55 | CC0 |
+| Sidewall (`ma_q_15343`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/153148) | Maker not recorded, 1810–25 | CC0 |
+| Sidewall (`ma_q_15345`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160577) | Carey Bros. W.P. Mfg. Co., Philadelphia, Pennsylvania, founded 1882, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15346`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/101808) | Maker not recorded, ca. 1900 | CC0 |
+| Sidewall (`ma_q_15347`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/115234) | Robert Graves Co., New York, New York, 1907 | CC0 |
+| Sidewall (`ma_q_15349`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161471) | W.H. Mairs & Co., 1855, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15358`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148369) | M.H. Birge & Sons Co., 1834, 1890–1920 | CC0 |
+| Sidewall (`ma_q_15359`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/71073) | Maker not recorded, 1895–1905 | CC0 |
+| Sidewall (`ma_q_15362`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/113639) | Maker not recorded, 1850–1855 | CC0 |
+| Sidewall (`ma_q_15373`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161442) | Standard Wall-Paper Company, Standard Wall-Paper Company, Sandy Hill, New York, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15380`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/153152) | Maker not recorded, 1830–50 | CC0 |
+| Sidewall (`ma_q_15387`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/216022) | Maker not recorded, 1770–99 | CC0 |
+| Sidewall (`ma_q_15390`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161544) | Liberty Wall Paper Company, Schuylerville, New York, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15391`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148395) | Janeway & Carpender, New Brunswick, New Jersey, est. ca. 1872, 1890–1900 | CC0 |
+| Sidewall (`ma_q_15400`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161615) | Cresswell & Washburn Ltd, Philadelphia, Pennsylvania, 1880 - 1900, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15405`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283888) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall (`ma_q_15409`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149062) | Maker not recorded, 1830–50 | CC0 |
+| Sidewall (`ma_q_15411`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149061) | Maker not recorded, 1815–30 | CC0 |
+| Sidewall (`ma_q_15413`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/112529) | J. C. Arnold, Kassel, Germany, 1820 | CC0 |
+| Sidewall (`ma_q_15422`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/107475) | Cole and Son, Ltd., 1835–45 | CC0 |
+| Sidewall (`ma_q_15424`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160711) | Cresswell & Washburn Ltd, Philadelphia, Pennsylvania, 1880 - 1900, 1905–1915 | CC0 |
+| Sidewall (`ma_q_15427`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/153155) | Maker not recorded, 1830–50 | CC0 |
+| Sidewall (`ma_q_15428`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283928) | Maker not recorded, ca. 1880 | CC0 |
+| Textile (`ma_q_15433`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/56713) | Maker not recorded, 18th century | CC0 |
+| Textile (`ma_q_15436`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/78326) | Maker not recorded, ca. 1860 | CC0 |
+| Textile (`ma_q_15438`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/127674) | Maker not recorded, early 19th century | CC0 |
+| Textile (`ma_q_15443`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/138013) | Schwartz-Huguenin, 1851–63 | CC0 |
+| Textile (`ma_q_15444`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/138018) | Maker not recorded, 1851–63 | CC0 |
+| Textile (`ma_q_15447`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/122146) | Maker not recorded, 1785–90 | CC0 |
+| Textile (`ma_q_15451`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/99061) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15452`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/137984) | Schwartz-Huguenin, 1851–63 | CC0 |
+| Textile (`ma_q_15455`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151683) | Maker not recorded, 1750–99 | CC0 |
+| Textile (`ma_q_15456`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/142639) | Maker not recorded, 1850–1900 | CC0 |
+| Textile (`ma_q_15461`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/152941) | Maker not recorded, late 19th century | CC0 |
+| Textile (`ma_q_15462`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151895) | Maker not recorded, 1750–1800 | CC0 |
+| Textile (`ma_q_15463`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/138034) | Schwartz-Huguenin, 1851–63 | CC0 |
+| Textile (`ma_q_15483`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/112215) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15485`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151695) | Maker not recorded, ca. 1800 | CC0 |
+| Textile (`ma_q_15486`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151881) | Maker not recorded, late 18th century | CC0 |
+| Textile (`ma_q_15497`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/137968) | Schwartz-Huguenin, 1851–63 | CC0 |
+| Textile (`ma_q_15504`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/155060) | Maker not recorded, 1850–1900 | CC0 |
+| Textile (`ma_q_15506`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105300) | Maker not recorded, 1700–1750 | CC0 |
+| Textile (`ma_q_15510`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/138041) | Schwartz-Huguenin, 1851–63 | CC0 |
+| Textile (`ma_q_15513`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151743) | Maker not recorded, mid-18th century | CC0 |
+| Textile (`ma_q_15514`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105231) | Maker not recorded, 1870–1910 | CC0 |
+| Textile (`ma_q_15520`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/128147) | Maker not recorded, early 19th century | CC0 |
+| Textile (`ma_q_15527`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/138005) | Maker not recorded, 1851–63 | CC0 |
+| Textile (`ma_q_15534`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/103356) | Morris & Co., London, England, late 19th century | CC0 |
+| Textile (`ma_q_15540`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21502) | Maker not recorded, 1870–80 | CC0 |
+| Textile (`ma_q_15541`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/152046) | Maker not recorded, 18th century | CC0 |
+| Textile (`ma_q_15545`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/137964) | Schwartz-Huguenin, 1851–63 | CC0 |
+| Textile (`ma_q_15553`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/156580) | Maker not recorded, mid- 19th century | CC0 |
+| Textile (`ma_q_15555`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/210438) | Maker not recorded, 1750–1800 | CC0 |
+| Textile (`ma_q_15557`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/132061) | Maker not recorded, late 18th–early 19th century | CC0 |
+| Textile (`ma_q_15563`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21487) | Maker not recorded, 1870–80 | CC0 |
+| Textile (`ma_q_15564`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/110861) | Maker not recorded, early 19th century | CC0 |
+| Textile (`ma_q_15567`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151042) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15569`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/127630) | Bromley Hall, Middlesex, England, 1712–1763, 1790s | CC0 |
+| Textile (`ma_q_15570`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/155336) | Maker not recorded, late 18th century | CC0 |
+| Textile (`ma_q_15571`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21499) | Maker not recorded, 1870–80 | CC0 |
+| Textile (`ma_q_15573`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/6973) | Maker not recorded, 1815–25 | CC0 |
+| Textile (`ma_q_15578`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/123231) | Maker not recorded, ca. 1840 | CC0 |
+| Textile (`ma_q_15581`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/137961) | Schwartz-Huguenin, 1851–63 | CC0 |
+| Textile (`ma_q_15586`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/156567) | Maker not recorded, 1800–1810 | CC0 |
+| Textile (`ma_q_15589`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151706) | Oberkampf & Cie., Jouy-en-Josas, France, 1759–1815, 1775–1800 | CC0 |
+| Textile (`ma_q_15598`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/155165) | Maker not recorded, ca. 1815 | CC0 |
+| Textile (`ma_q_15603`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/115558) | Maker not recorded, late 19th century | CC0 |
+| Textile (`ma_q_15604`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/54261) | Maker not recorded, 1800–1850 | CC0 |
+| Textile (`ma_q_15605`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/155126) | Maker not recorded, 1875–85 | CC0 |
+| Textile (`ma_q_15608`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151719) | Maker not recorded, late 18th century | CC0 |
+| Textile (`ma_q_15610`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/109053) | Maker not recorded, ca. 1750 | CC0 |
+| Textile (`ma_q_15611`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21485) | Maker not recorded, 1870–80 | CC0 |
+| Textile (`ma_q_15614`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151801) | Oberkampf & Cie., Jouy-en-Josas, France, 1759–1815, 1750–1800 | CC0 |
+| Textile (`ma_q_15616`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21491) | Maker not recorded, 1870–80 | CC0 |
+| Textile (`ma_q_15625`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/210417) | Maker not recorded, 1800–1825 | CC0 |
+| Textile (`ma_q_15629`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/109143) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15633`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/129212) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15643`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/78314) | Maker not recorded, 18th century | CC0 |
+| Textile (`ma_q_15645`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/137962) | Schwartz-Huguenin, 1851–63 | CC0 |
+| Textile (`ma_q_15650`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/101185) | Maker not recorded, 1770–90 | CC0 |
+| Textile (`ma_q_15657`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/102399) | Maker not recorded, late 19th century | CC0 |
+| Textile (`ma_q_15661`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/78487) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15673`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/144292) | Maker not recorded, mid-19th century | CC0 |
+| Textile (`ma_q_15676`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/115579) | Maker not recorded, late 19th century | CC0 |
+| Textile (`ma_q_15678`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/155166) | Maker not recorded, ca. 1815 | CC0 |
+| Textile (`ma_q_15681`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/115569) | Maker not recorded, late 19th century | CC0 |
+| Textile (`ma_q_15684`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/142653) | Maker not recorded, 1815–25 | CC0 |
+| Textile (`ma_q_15689`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/132062) | Maker not recorded, late 18th–early 19th century | CC0 |
+| Textile (`ma_q_15690`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/155164) | Maker not recorded, ca. 1815 | CC0 |
+| Textile (`ma_q_15701`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/111131) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15714`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/127675) | Maker not recorded, early 19th century | CC0 |
+| Textile (`ma_q_15719`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151033) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15723`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/138007) | Maker not recorded, 1851–63 | CC0 |
+| Textile (`ma_q_15732`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/102400) | Maker not recorded, late 19th century | CC0 |
+| Textile (`ma_q_15752`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/113728) | Maker not recorded, ca. 1790 | CC0 |
+| Fragment (`ma_q_15764`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114091) | Maker not recorded, 19th century | CC0 |
+| Fragment (`ma_q_15765`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/132064) | Maker not recorded, late 18th–early 19th century | CC0 |
+| Fragment (`ma_q_15772`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/70944) | Maker not recorded, 19th century | CC0 |
+| Fragment (`ma_q_15773`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/56691) | Maker not recorded, late 19th century | CC0 |
+| Fragment (`ma_q_15778`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/137265) | Maker not recorded, 1880 | CC0 |
+| Fragment (`ma_q_15779`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151698) | Maker not recorded, ca. 1800 | CC0 |
+| Fragment (`ma_q_15780`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151714) | Gremont et Cie., ca. 1800 | CC0 |
+| Fragment (`ma_q_15784`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114101) | Maker not recorded, 19th century | CC0 |
+| Fragment (`ma_q_15786`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114099) | Maker not recorded, 19th century | CC0 |
+| Fragment (`ma_q_15792`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114092) | Maker not recorded, 19th century | CC0 |
+| Fragment (`ma_q_15799`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151798) | Oberkampf & Cie., Jouy-en-Josas, France, 1759–1815, late 18th century | CC0 |
+| Fragment (`ma_q_15809`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151717) | Maker not recorded, ca. 1800 | CC0 |
+| Fragment (`ma_q_15812`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/132584) | Maker not recorded, 18th century | CC0 |
+| Fragment (`ma_q_15819`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/56716) | Maker not recorded, ca. 1850 | CC0 |
+| Fragment (`ma_q_15825`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114081) | Maker not recorded, 19th century | CC0 |
+| Fragment (`ma_q_15827`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114331) | Maker not recorded, 19th century | CC0 |
+| Fragment (`ma_q_15835`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114096) | Maker not recorded, 19th century | CC0 |
+| Fragment (`ma_q_15839`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/70938) | Maker not recorded, ca. 1850 | CC0 |
+| Fragment (`ma_q_15842`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114347) | Maker not recorded, 19th century | CC0 |
+| Fragment (`ma_q_15844`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/56715) | Maker not recorded, ca. 1850 | CC0 |
+| Fragment (`ma_q_15846`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151686) | Maker not recorded, 18th century | CC0 |
+| Textile (`ma_q_15851`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/77532) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15858`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/105354) | Maker not recorded, ca. 1775 | CC0 |
+| Textile (`ma_q_15860`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160302) | F. Schumacher & Co., New York, NY, USA, founded 1889, ca. 1907 | CC0 |
+| Textile (`ma_q_15862`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21492) | Maker not recorded, 1870–80 | CC0 |
+| Textile (`ma_q_15866`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/145223) | Maker not recorded, 16th–17th century | CC0 |
+| Textile (`ma_q_15871`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/57880) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15881`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/81931) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15887`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/102352) | Maker not recorded, 18th century | CC0 |
+| Textile (`ma_q_15897`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/108886) | Maker not recorded, early 18th century | CC0 |
+| Textile (`ma_q_15901`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/72761) | Maker not recorded, 18th–19th century | CC0 |
+| Textile (`ma_q_15907`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/60706) | Herman A. Elsberg, American, 1869–1938, ca. 1915 | CC0 |
+| Textile (`ma_q_15909`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149308) | Maker not recorded, 1870–1880 | CC0 |
+| Textile (`ma_q_15914`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/78445) | Maker not recorded, early 18th century | CC0 |
+| Textile (`ma_q_15918`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/210737) | Maker not recorded, late 18th–early 19th century | CC0 |
+| Textile (`ma_q_15923`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/181672) | Maker not recorded, 17th century | CC0 |
+| Textile (`ma_q_15928`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/133347) | Maker not recorded, 17th century | CC0 |
+| Textile (`ma_q_15940`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/138110) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15943`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/133357) | Maker not recorded, late 18th century | CC0 |
+| Textile (`ma_q_15951`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/108885) | Maker not recorded, 17th–mid-18th century | CC0 |
+| Textile (`ma_q_15952`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/115531) | Maker not recorded, 18th–19th century | CC0 |
+| Textile (`ma_q_15955`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/11552) | Maker not recorded, 16th–17th century | CC0 |
+| Textile (`ma_q_15960`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/150104) | Maker not recorded, 19th century | CC0 |
+| Textile (`ma_q_15962`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/115536) | Maker not recorded, 18th–19th century | CC0 |
+| Textile (`ma_q_15965`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/11430) | Maker not recorded, 14th century | CC0 |
+| Textile (`ma_q_15966`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/72757) | Maker not recorded, late 19th century | CC0 |
+| Textile (`ma_q_15977`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/12250) | Maker not recorded, 16th–17th century | CC0 |
+| Textile (`ma_q_15979`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/143008) | Maker not recorded, 17th century | CC0 |
+| Sidewall - sample (`ma_q_16238`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182731) | Maker not recorded, 1906–08 | CC0 |
+| Sidewall - sample (`ma_q_16232`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182613) | Becker, Smith & Page, Inc., founded 1899, 1906–07 | CC0 |
+| Sidewall - sample (`ma_q_16240`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182733) | Maker not recorded, 1906–08 | CC0 |
+| Sidewall - sample (`ma_q_16241`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182718) | Maker not recorded, 1906–08 | CC0 |
+| Sidewall - sample (`ma_q_16246`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182709) | Maker not recorded, 1906–1908 | CC0 |
+| Sidewall - sample (`ma_q_16252`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182758) | Maker not recorded, 1906–1908 | CC0 |
+| Sidewall - sample (`ma_q_16255`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182721) | Maker not recorded, 1906–08 | CC0 |
+| Sidewall - sample (`ma_q_16266`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182732) | Maker not recorded, 1906–08 | CC0 |
+| Sidewall - sample (`ma_q_16267`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182754) | Maker not recorded, 1906–08 | CC0 |
+| Sidewall - sample (`ma_q_16272`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182740) | Wallace Wall-Paper Co., Cortland, New York, 1906–08 | CC0 |
+| Sidewall - sample (`ma_q_16274`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182677) | Maker not recorded, 1906–07 | CC0 |
+| Sidewall - sample (`ma_q_16279`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182659) | Hobbs, Benton & Heath, Hoboken, New Jersey, 1906–07 | CC0 |
+| Sidewall sample (`ma_q_16284`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/284606) | Maker not recorded, 1880–90 | CC0 |
+| Sidewall sample (`ma_q_16289`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/284610) | Maker not recorded, 1880–90 | CC0 |
+| Sidewall sample (`ma_q_16300`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/284628) | Maker not recorded, 1880–90 | CC0 |
+| Sidewall sample (`ma_q_16302`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/284651) | Maker not recorded, 1880–90 | CC0 |
+| Sidewall sample (`ma_q_16307`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/284662) | Maker not recorded, 1880–90 | CC0 |
+| Sidewall sample (`ma_q_16309`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/284629) | Maker not recorded, 1880–90 | CC0 |
+| Sidewall sample (`ma_q_16318`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/284619) | Maker not recorded, 1880–90 | CC0 |
+| Sidewall - sample (`ma_q_16223`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182734) | Maker not recorded, 1906–08 | CC0 |
+| Sidewall - sample (`ma_q_16224`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182678) | Gledhill Wall Paper Co., New York, New York, founded 1900, 1906–07 | CC0 |
+| Sidewall - sample (`ma_q_16226`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182682) | Maker not recorded, 1907–08 | CC0 |
+| Sidewall - sample (`ma_q_16227`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/182667) | Maker not recorded, 1906–07 | CC0 |
+| Ceiling paper (`ma_q_16587`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161441) | Maxwell & Co., S.A., Chicago, Illinois, USA, 1905–1915 | CC0 |
+| Ceiling paper (`ma_q_16592`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161488) | Standard Wall-Paper Company, Standard Wall-Paper Company, Sandy Hill, New York, 1905–1915 | CC0 |
+| Ceiling paper (`ma_q_16600`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160494) | Janeway & Co. Inc., New Brunswick, New Jersey, 1848 - 1914, 1905–1915 | CC0 |
+| Ceiling paper (`ma_q_16602`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161352) | Maker not recorded, 1905–1915 | CC0 |
+| Ceiling paper (`ma_q_16611`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161688) | Standard Wall-Paper Company, Standard Wall-Paper Company, Sandy Hill, New York, 1905–1915 | CC0 |
+| Ceiling paper (`ma_q_16625`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160484) | Maxwell & Co., S.A., Chicago, Illinois, USA, 1905–1915 | CC0 |
+| Ceiling paper (`ma_q_16591`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161664) | George Halbert Wallpaper, Brooklyn, New York, 1905–1915 | CC0 |
+| Frieze (`tape w_16042`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160878) | S.A. Maxwell & Co., 1905–1915 | CC0 |
+| Frieze (`tape w_16014`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161081) | Maker not recorded, 1905–1915 | CC0 |
+| Frieze (`tape w_16052`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160985) | S.A. Maxwell & Co., 1905–1915 | CC0 |
+| Frieze (`tape w_16060`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161161) | Frederick Beck & Co., 1860, 1905–1915 | CC0 |
+| Frieze (`tape w_16061`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161009) | Maxwell & Co., S.A., Chicago, Illinois, USA, 1905–1915 | CC0 |
+| Frieze (`tape w_16064`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160579) | Standard Wall-Paper Company, Standard Wall-Paper Company, Sandy Hill, New York, 1905–1915 | CC0 |
+| Frieze (`tape w_16071`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149231) | Maker not recorded, 1880–90 | CC0 |
+| Frieze (`tape w_15992`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/103245) | Hobbs, Benton & Heath, Hoboken, New Jersey, 1890–95 | CC0 |
+| Frieze (`tape w_15993`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161036) | York Wall Paper Company, 1895, 1905–1915 | CC0 |
+| Frieze (`tape w_15996`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161184) | Robert Graves Co., New York, New York, 1905–1915 | CC0 |
+| Frieze (`tape w_16005`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161076) | Gledhill Wall Paper Co., New York, New York, founded 1900, 1905–1915 | CC0 |
+| Frieze (`tape w_16007`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161223) | Maxwell & Co., S.A., Chicago, Illinois, USA, 1905–1915 | CC0 |
+| Frieze (`tape w_16017`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161247) | Robert Graves Co., New York, New York, 1905–1915 | CC0 |
+| Frieze (`tape w_16018`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44869) | Maker not recorded, 1815–25 | CC0 |
+| Frieze (`tape w_16024`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161063) | Hobbs, Benton & Heath, Hoboken, New Jersey, 1905–1915 | CC0 |
+| Frieze (`tape w_16031`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160824) | Maxwell & Co., S.A., Chicago, Illinois, USA, 1905–1915 | CC0 |
+| Frieze (`tape w_16044`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161026) | York Card & Paper Co., 1891, 1905–1915 | CC0 |
+| Frieze (`tape w_16045`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/133502) | Maker not recorded, ca. 1900 | CC0 |
+| Frieze (`tape w_16047`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161097) | Maker not recorded, 1905–1915 | CC0 |
+| Frieze (`tape w_16072`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161091) | Maker not recorded, 1905–1915 | CC0 |
+| Frieze (`tape w_16074`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160401) | Maxwell & Co., S.A., Chicago, Illinois, USA, 1905–1915 | CC0 |
+| Frieze (`tape w_16077`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161045) | Maxwell & Co., S.A., Chicago, Illinois, USA, 1905–1915 | CC0 |
+| Frieze (`tape w_16087`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161059) | William H. Mairs and Company, Brooklyn, New York, 1905–1915 | CC0 |
+| Border (`tape w_16096`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44861) | Maker not recorded, 1815–25 | CC0 |
+| Border (`tape w_16107`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/122857) | Maker not recorded, 1825 | CC0 |
+| Border (`tape w_16110`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/194599) | S.A. Maxwell & Co., ca. 1915 | CC0 |
+| Border (`tape w_16112`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/141850) | Maker not recorded, ca. 1800 | CC0 |
+| Border (`tape w_16114`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/152341) | Maker not recorded, 1820–35 | CC0 |
+| Border (`tape w_16117`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44853) | Maker not recorded, 1815–25 | CC0 |
+| Border (`tape w_16121`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/43623) | Maker not recorded, ca. 1820 | CC0 |
+| Border (`tape w_16122`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149100) | Maker not recorded, 1800–1820 | CC0 |
+| Border (`tape w_16124`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149157) | Maker not recorded, 1810–30 | CC0 |
+| Border (`tape w_16125`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149137) | Maker not recorded, 1795–1835 | CC0 |
+| Border (`tape w_16134`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/115232) | Maker not recorded, ca. 1870 | CC0 |
+| Border (`tape w_16138`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/213685) | Joseph Dufour et Cie., French, 1752–1827; Xavier Mader, 1815 | CC0 |
+| Border (`tape w_16141`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149039) | Maker not recorded, 1815 | CC0 |
+| Border (`tape w_16142`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/200273) | Maker not recorded, 1875–1906 | CC0 |
+| Border (`tape w_16143`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/210849) | Maker not recorded, ca. 1810 | CC0 |
+| Border (`tape w_16147`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149106) | Maker not recorded, 1815–35 | CC0 |
+| Border (`tape w_16149`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/72417) | Maker not recorded, 1840s | CC0 |
+| Border (`tape w_16155`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149131) | Maker not recorded, 1800–1835 | CC0 |
+| Border (`tape w_16163`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/213720) | Maker not recorded, ca. 1840 | CC0 |
+| Border (`tape w_16165`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149109) | Maker not recorded, 1800–1825 | CC0 |
+| Border (`tape w_16170`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149103) | Maker not recorded, 1800–1830 | CC0 |
+| Border (`tape w_16181`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149108) | Maker not recorded, 1825–35 | CC0 |
+| Border (`tape w_16189`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149139) | Maker not recorded, 1810–35 | CC0 |
+| Border (`tape w_16190`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44862) | Maker not recorded, 1815–25 | CC0 |
+| Border (`tape w_16191`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148972) | Maker not recorded, 1835–1860 | CC0 |
+| Border (`tape w_16192`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149125) | Maker not recorded, 1825–40 | CC0 |
+| Border (`tape w_16201`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44859) | Maker not recorded, 1805–1815 | CC0 |
+| Border (`tape w_16202`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/198541) | Maker not recorded, 1825–35 | CC0 |
+| Border (`tape w_16210`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148971) | Maker not recorded, 1850–1900 | CC0 |
+| Border (`tape w_16213`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/15654) | Maker not recorded, ca. 1835 | CC0 |
+| Border (`tape w_16215`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149164) | Maker not recorded, 1830–45 | CC0 |
+| Border (`tape w_16216`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/149146) | Maker not recorded, 1795–1825 | CC0 |
+| Border (`tape w_16217`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/125410) | Maker not recorded, 1815–25 | CC0 |
+| Frieze (`tape w_16019`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160814) | Robert Graves Co., New York, New York, 1905–1915 | CC0 |
+| Frieze (`tape w_16022`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/160970) | Maker not recorded, 1905–1915 | CC0 |
+| Frieze (`tape w_16027`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161511) | Standard Wall-Paper Company, Standard Wall-Paper Company, Pittsburgh, Pennsylvania, 1905–1915 | CC0 |
+| Frieze (`tape w_16036`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/161060) | Carey Bros. W.P. Mfg. Co., Philadelphia, Pennsylvania, founded 1882, 1905–1915 | CC0 |
+| Trimming (`tape w_16322`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17103) | Maker not recorded, 18th century | CC0 |
+| Trimming (`tape w_16324`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17329) | Maker not recorded, 1800–1810 | CC0 |
+| Trimming (`tape w_16334`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17092) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16339`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/19141) | Maker not recorded, 18th century | CC0 |
+| Trimming (`tape w_16341`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17101) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16350`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21427) | Maker not recorded, ca. 1880 | CC0 |
+| Trimming (`tape w_16355`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17279) | Maker not recorded, 18th century | CC0 |
+| Trimming (`tape w_16360`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17345) | Maker not recorded, 16th century | CC0 |
+| Trimming (`tape w_16361`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17093) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16362`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17341) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16365`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17138) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16369`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17238) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16375`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17331) | Maker not recorded, 1800–1810 | CC0 |
+| Trimming (`tape w_16379`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17307) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16382`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17322) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16383`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17290) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16400`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17083) | Maker not recorded, early 19th century | CC0 |
+| Trimming (`tape w_16401`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17321) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16403`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17133) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16406`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17333) | Maker not recorded, early 19th century | CC0 |
+| Trimming (`tape w_16407`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17278) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16414`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/18685) | Maker not recorded, 17th century | CC0 |
+| Trimming (`tape w_16416`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17299) | Maker not recorded, early 19th century | CC0 |
+| Trimming (`tape w_16421`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17090) | Maker not recorded, 19th century | CC0 |
+| Trimming (`tape w_16427`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/17327) | Maker not recorded, 19th century | CC0 |
+| Ribbon (`tape w_16433`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21455) | Maker not recorded, 19th century | CC0 |
+| Ribbon (`tape w_16434`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21456) | Maker not recorded, 19th century | CC0 |
+| Ribbon (`tape w_16444`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/75966) | Maker not recorded, 1850–99 | CC0 |
+| Ribbon (`tape w_16450`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21438) | Maker not recorded, late 19th century | CC0 |
+| Ribbon (`tape w_16451`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21439) | Maker not recorded, late 19th century | CC0 |
+| Band (`tape w_16482`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148201) | Maker not recorded, 17th century | CC0 |
+| Band (`tape w_16494`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/71029) | Maker not recorded, 17th century | CC0 |
+| Band (`tape w_16506`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/95243) | Maker not recorded, 17th century | CC0 |
+| Band (`tape w_16510`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/133403) | Maker not recorded, 17th century | CC0 |
+| Band (`tape w_16514`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148179) | Maker not recorded, 17th century | CC0 |
+| Band (`tape w_16515`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148300) | Maker not recorded, 16th–17th century | CC0 |
+| Border (`tape w_16531`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/99747) | Maker not recorded, 19th century | CC0 |
+| Sidewall (`tape w_15048`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/156351) | Maker not recorded, 1840–60 | CC0 |
+| Sidewall (`tape w_15108`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148370) | M.H. Birge & Sons Co., 1834, 1890–1920 | CC0 |
+| Sidewall (`tape w_15114`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/125405) | Maker not recorded, 1800–1835 | CC0 |
+| Sidewall (`tape w_15188`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/44810) | Maker not recorded, ca. 1785 | CC0 |
+| Sidewall (`tape w_15358`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/148369) | M.H. Birge & Sons Co., 1834, 1890–1920 | CC0 |
+| Sidewall (`tape w_15405`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/283888) | Maker not recorded, ca. 1880 | CC0 |
+| Sidewall (`tape w_15422`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/107475) | Cole and Son, Ltd., 1835–45 | CC0 |
+| Textile (`tape w_15438`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/127674) | Maker not recorded, early 19th century | CC0 |
+| Textile (`tape w_15455`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151683) | Maker not recorded, 1750–99 | CC0 |
+| Textile (`tape w_15557`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/132061) | Maker not recorded, late 18th–early 19th century | CC0 |
+| Textile (`tape w_15564`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/110861) | Maker not recorded, early 19th century | CC0 |
+| Textile (`tape w_15571`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21499) | Maker not recorded, 1870–80 | CC0 |
+| Textile (`tape w_15611`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21485) | Maker not recorded, 1870–80 | CC0 |
+| Textile (`tape w_15625`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/210417) | Maker not recorded, 1800–1825 | CC0 |
+| Textile (`tape w_15643`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/78314) | Maker not recorded, 18th century | CC0 |
+| Textile (`tape w_15689`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/132062) | Maker not recorded, late 18th–early 19th century | CC0 |
+| Fragment (`tape w_15764`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114091) | Maker not recorded, 19th century | CC0 |
+| Fragment (`tape w_15809`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151717) | Maker not recorded, ca. 1800 | CC0 |
+| Fragment (`tape w_15825`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114081) | Maker not recorded, 19th century | CC0 |
+| Textile (`tape w_15862`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/21492) | Maker not recorded, 1870–80 | CC0 |
+| Textile (`tape w_15871`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/57880) | Maker not recorded, 19th century | CC0 |
+| Textile (`tape w_15955`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/11552) | Maker not recorded, 16th–17th century | CC0 |
+| Textile (`tape w_15979`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/143008) | Maker not recorded, 17th century | CC0 |
+| Fragment (`tape w_15784`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/114101) | Maker not recorded, 19th century | CC0 |
+| Textile (`tape w_15520`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/128147) | Maker not recorded, early 19th century | CC0 |
+| Textile (`tape w_15444`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/138018) | Maker not recorded, 1851–63 | CC0 |
+| Textile (`tape w_15462`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151895) | Maker not recorded, 1750–1800 | CC0 |
+| Sidewall (`tape w_15073`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/142018) | Maker not recorded, 1815–25 | CC0 |
