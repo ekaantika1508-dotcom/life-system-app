@@ -103,3 +103,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - `S.hw[key]={h,g,p}` (page height, line gap in 1/4000 of the width, paper) says that a field has handwriting; the strokes are in ink files `ink:<id>` listed in `S.hwd[bucket]` (half a month per file for days, 8 files for the rest, because an account has room for 300 files). They are encrypted, synced and backed up like the PDF ink (`INKX.ids/is/all/put`). Never put strokes into `S`.
 - `S.hwm` (a/t/h) and `S.hwf` (finger writes) belong to the device. Automatic = handwriting first once a pen was used on this device (`ls27-pen`).
 - Handwriting is never converted to text; do not promise it.
+
+## Weekly menu, foods to leave out, classic cookbooks (v2.51)
+- `S.mpl` `{date: recipe key}`, `S.mpn` servings, `S.mpe` what was entered as dinner (typed text is never overwritten), `S.rno` flags of foods to leave out (`x` = meat, else the allergen flags). Code: `R51` next to the recipe block.
+- Recipes with a 15th field `[book, title in the book]` are written after a public-domain cookbook in `b` of `data/recipes.json` (title, author, years, Project Gutenberg number). Only authors dead for more than 70 years whose original text was read. Our own wording, metric amounts and oven temperatures; say in the steps what differs from the book (sugar, pork, alcohol, baking powder). The link goes to the book's page at Project Gutenberg, never to a file. Never use a translation whose translator is unknown.
+- `#dvBtn` sits in the top bar (sidebar from 901 px), never floating over content. Nothing new may float over forms.
+- `.add` rows: the button fills the line when it wraps.
