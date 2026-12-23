@@ -193,3 +193,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - `card()` fills the Media Session: pet picture from `petArt(pet, activity, 0-2)`, a new pose about every 5 s while hidden (iOS shows still pictures only: never promise a smooth animation), timer as progress. `POSE` holds the activities (read, journal, scrap, me, rest); a new activity in `ACT` needs a pose. During the break a silent file keeps the card alive (`BG.rest`).
 - Pause and play on the lock screen or headphones act on timer and music together (`lockPause`, `lockPlay`).
 - Swiping the app away ends the music: say so in texts, never promise otherwise.
+
+## Playlist, full-screen player, tour (v2.64)
+- Playlist `S.pl` `{l:[track keys],m:minutes per piece}`; `'mix'` stands for it in `S.ftmus` and `S.mtrk` (`MIX`, `step(i)`). `MUS.on` is always the real piece. The next piece is written to its file a minute before its turn (`ready()`), because the live version is silent on a locked phone.
+- `#mfull`: full-screen player with the moving pet. Lock screen widgets, Live Activities and full-screen moving artwork need an App Store app: do not promise them.
+- Tour `#tour` (texts `T64`): a few words on what each button opens, shown once after sign-up (`S.btw`), again from Help and the guide. A new or changed main button needs a step there, in 11 languages.
+- What's-new entries (`WN`): title and the news only; the button text is `WNOK`.
