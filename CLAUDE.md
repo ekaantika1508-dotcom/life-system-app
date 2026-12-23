@@ -187,3 +187,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner rule (23 Dec 2026): the scrapbook must suit women and men, and show food and all kinds of art as well as nature and animals. Themes `garage`, `sport`, `camp`, `radio`, `pharmacy`, `kitchen`, `bakery`, `grill`; pictures `ma_q_2000` and up in `data/atlas8-10.json`: Smithsonian CC0, CC0 photos from Wikimedia Commons (4000+) and StockSnap (5000+).
 - New themes go to the END of `K` (their place there decides which pages a theme offers; anything in front would change the older themes) and to the front of `NT` (order of the theme buttons).
 - Photos: no recognisable people, no brand names, no war pictures.
+
+## Music outside the app (v2.63)
+- Owner's wish (23 Dec 2026): music and timer go on with the phone locked or in another app, with the study pet on the lock screen. iOS suspends Web Audio in the background, so `toFile` plays each track into a WAV file (150 s loop, made on the device, the last three kept in the cache `lifesystem-music`) and the audio element `UNL` takes over (`MUS.file`). The live version is only the first seconds and the fallback. A track must use the context it is given (`a`), never `AC`, and only `setInterval`/`setTimeout`, otherwise it is silent in the file.
+- `card()` fills the Media Session: pet picture from `petArt(pet, activity, 0-2)`, a new pose about every 5 s while hidden (iOS shows still pictures only: never promise a smooth animation), timer as progress. `POSE` holds the activities (read, journal, scrap, me, rest); a new activity in `ACT` needs a pose. During the break a silent file keeps the card alive (`BG.rest`).
+- Pause and play on the lock screen or headphones act on timer and music together (`lockPause`, `lockPlay`).
+- Swiping the app away ends the music: say so in texts, never promise otherwise.
