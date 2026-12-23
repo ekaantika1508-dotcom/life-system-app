@@ -121,3 +121,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - `data/prices.json`: `p` food price level by country (Eurostat, EU27 = 100, 2025; renew every summer), `i` change per group since 2026-11, `fx` ECB rates, `m` last month. `.github/workflows/food-prices.yml` runs `tools/food-prices.mjs` every Monday. Indonesia is not in Eurostat: check its prices by hand against PIHPS of Bank Indonesia and change the date in `note()` and in the texts.
 - Country: `S.pland`, otherwise the time zone. No figure for countries without official data. Check the German base prices at least twice a year.
 - Shopping list: `ap` = our estimate; it follows the amount until the person changes the price. The price a person last paid (`S.shm`) always wins.
+
+## Nursing exam practice (v2.54)
+- View `#exam`, only for nursing workers and nursing students (`TIERX()===2`), like `#plib`. Data `data/pquiz.json`: `q` `[id, source, question, [right, wrong, wrong, wrong], reason]`, `c` cases, `src` sources, `info` facts about the exam with the section of the PflAPrV. First letter of the id = competence area (a to e = I to V). All texts `German|English|Indonesian`; the right answer always stands first in the file and is shuffled on screen.
+- A new question needs a source that was really read (law, DNQP extract, guideline, RKI, gesund.bund.de), our own wording, three plausible wrong answers of similar length and no doses. Never copy real exam questions, never call them official. Do not reuse an id: progress is stored under it.
+- `S.pqz[id]` = `[times, 1 if right last time, date]`, `S.pqd` exam date, `S.pqt` translation shown. Own answers to cases are notes `S.pln['x:<case>:<n>']`.
