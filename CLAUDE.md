@@ -224,3 +224,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Everything a person types or imports goes through `esc()` before it becomes HTML; addresses also through a check for `https?:`. Test hostile values (`"><img class=xss src=x>`) when a new field is shown anywhere.
 - Page `#safe` (texts `X68`): link check `CHK` (address only, on the device), rules, first steps, official help per country `HP68`. Phone numbers only from the official page itself, really read; check them twice a year. Turkey is missing because no official page could be read.
 - `guard` catches every tap on a link to another site: hosts in `TR68` open at once, all others show the real address first. A new link in the app or in `data/` needs its host in `TR68`, and only official, clearly named sources belong there. Never write that a link "is safe": the check can miss something.
+
+## Knowledge library (v2.69)
+- View `#wiki` for everyone (texts `X69`, 11 languages). Data `data/wiki.json`: `s` sources `{key:[name, link]}`, `w` words `[topic, source, name de, en, id, explanation de, en, id]`, `d` places to look `[topic, link, name, de, en, id]`. Topics `TK69`.
+- A new word needs a source that was really read, our own wording (two or three short sentences) and all three languages. The English name is the key of a saved word (`S.wks`): do not rename it. Own words `S.L.mywd` `{id,t,x}`.
+- Every link needs its host in `TR68`. Official or clearly named public sources only, no partnership, no affiliate links.
+- Numbers that change must be checked every January and July: minimum wage, mini-job limit, contribution ceilings, pension contribution (BMAS), deposit protection, PTKP. Then update the date in `u[14]`. Never doses, no diagnosis, no legal or tax advice.
