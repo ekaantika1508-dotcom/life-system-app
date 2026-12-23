@@ -92,3 +92,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Occasions `x o r b n l p` = Christmas, Easter, Ramadan/Eid, birthday, New Year, Lunar New Year, party. Own recipes `S.L.myrec` `{id,n,ing,st,mi,sv}`, favourites `S.rfav`, preference from the start questions `S.me.rc`.
 - Ingredients go to `S.L.grocery` with the amount in `am`; ticked ones stay out.
 - BMI classes (`B48` data in the same block) follow the WHO; links only to WHO, German federal health pages, NHS and the Indonesian ministry of health. Never turn it into advice on losing weight.
+
+## Make & learn, study and work tools, poems (v2.49)
+- View `#skills`, texts in `data/skills.json` (`category, level, minutes, name de/en/id, materials de/en/id, steps de/en/id`). Own wording, never copied patterns or photos; US crochet terms in English. Same number of steps and materials in all three languages. Ticked steps `S.skd[key]`, preference `S.me.sk`.
+- Study tools in `V.study`: `S.sg` (grade goal), `S.L.srcs` (sources); the text for the talk timer is never saved. Work tools in `V.work`: `S.lv` (leave; days `V` in the shift plan count), `S.L.mtg` (meeting notes), messages in de/en/id.
+- Poems (`P49` data in the same block): original language only, authors dead for more than 70 years (Spain 80), and also free in the USA (published before 1931, or already free at home in 1996). Chairil Anwar is left out for that reason. Never a modern translation, never a line whose source is not certain. Always with the author's name.
