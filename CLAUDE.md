@@ -318,3 +318,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Generator `/mnt/project-files/app/v2.83/`: `yarn.py` (3D yarn), `cro.py` crochet, `kni.py` knitting, `tex.py` embroidery, mending, macrame, `cap.py` texts. Cream = what is already there, red = what happens now; right-handed; only numbers and measures in a picture, never words, so that it works in every language. Look at every picture at full size: over and under must be right.
 - When a picture changes, raise `?m=` in `pic83`, because the pictures are kept across releases.
 - Crochet terms: English = US terms, Indonesian "merenda", never "hakken" alone.
+
+## Course: thirty stages (v2.84)
+- Owner's wish (24 Dec 2026): much more material, so that the learner can really speak Indonesian. `data/indo-path.json` has 30 stages. Sources `old.txt`, `new1.txt` to `new4.txt` and the checker `mk.py` in `/mnt/project-files/app/v2.84/`: a sentence or conversation may use only words taught so far, every new word must stand in a sentence of its step, 4 to 6 words and 4 sentences per step. KBBI check: `r88.py`. Proverbs in the wording of KBBI where it has them.
+- The page shows five parts (`GR84`, names from `X71[lang].l`), only the current part and stage are open, steps are counted inside the part. New stages go to the END; more than 30 belong to the last part or need a new entry in `GR84`.
+- Casual words (nggak, udah, banget, gue, lo ...) always carry the KBBI form in the note.
