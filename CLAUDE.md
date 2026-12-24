@@ -285,3 +285,10 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - `data/indo-path.json`: stages `{t:[id,de,en], s:[{t:[de,en], h:[de,en], w:[[id,de,en]], d:[[id,de,en]]}], k:{s:[de,en], d:[...]}}`, five steps and one conversation each. Four (at most five) new words per step and four sentences that use ONLY words taught so far. Source and checking script: `/mnt/project-files/app/v2.78/path.txt`, `mkpath.py`. The first answer of a conversation is right, the second is a real learner's mistake with a short reason.
 - Progress `S.idn[stage*10+step]` (5 = conversation): new stages go to the END. A conversation with at most one mistake marks the whole stage as done.
 - Names of scrapbook themes must be honest: "today" only for what people really wear now.
+
+## Indonesian after KBBI (v2.78.1)
+- Owner rule (24 Dec 2026): Indonesian must be checked against KBBI (Badan Bahasa). Every new Indonesian text, in the app and in the course, gets the word check `/mnt/project-files/app/v2.78.1/` (`d.py` lists words that KBBI does not know, `e.py` lists forms that KBBI marks as "tidak baku"). The word list itself stays out of the repository.
+- Use the KBBI word where there is one: tautan (link), peramban (browser), daring/luring, templat, pewaktu (timer), daftar putar (playlist), sif (shift), kiat (tips), papan ketik, peretas, faktur, cadangan, situs web, prangko, stoples, strok, seriawan, disinfeksi, entakan, tik (not "ketik").
+- Kept on purpose, because KBBI has no usable word or it is a name: email, scrapbook, planner, sticky note, washi tape, tape, vintage, Journal, Planner, Scrapbook, Lernen.
+- Each word of `data/indo-path.json` is `[id, de, en, note de, note en]`: a short explanation of meaning and use in our own wording, checked with KBBI, never its text. The card of a new word shows the note and one sentence with the word (`ex8`). A new word needs both, and at least one sentence of its step must contain it.
+- Everyday words in the course carry the KBBI form (`· KBBI: …`).
