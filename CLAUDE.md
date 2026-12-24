@@ -323,3 +323,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner's wish (24 Dec 2026): much more material, so that the learner can really speak Indonesian. `data/indo-path.json` has 30 stages. Sources `old.txt`, `new1.txt` to `new4.txt` and the checker `mk.py` in `/mnt/project-files/app/v2.84/`: a sentence or conversation may use only words taught so far, every new word must stand in a sentence of its step, 4 to 6 words and 4 sentences per step. KBBI check: `r88.py`. Proverbs in the wording of KBBI where it has them.
 - The page shows five parts (`GR84`, names from `X71[lang].l`), only the current part and stage are open, steps are counted inside the part. New stages go to the END; more than 30 belong to the last part or need a new entry in `GR84`.
 - Casual words (nggak, udah, banget, gue, lo ...) always carry the KBBI form in the note.
+
+## Beautiful paintings (v2.85)
+- Owner (24 Dec 2026): beautiful art comes first, above all paintings with a lady in them. Themes `muse` (portraits) and `plein` (Impressionists); pictures `ma_q_19xxx` in `data/atlas34-35.json`, tapes `oi_*` in `data/tapes8.json`, all Metropolitan Museum of Art, only `isPublicDomain` (CC0), painters dead for more than 70 years. Generator `/mnt/project-files/app/v2.85/` (`plan.py` choice, `cut.py` shapes).
+- Letters: `L` print on torn paper, `d` detail, `c` figure cut out with a paper rim, `v` oval, `m` stamp shape, `f` inside a real old frame. The colours of a painting are never changed, no text or person is added. A figure is cut out only when arms, hands and head are complete.
+- No nudes and no bared breast, no children in revealing clothes.
+- Groups `xgLady` (figures), `xgArt` (framed), `xgPst` (small stamps) are for paintings only.

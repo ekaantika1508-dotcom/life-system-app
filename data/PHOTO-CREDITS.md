@@ -3823,3 +3823,200 @@ Images of works marked as public domain and released under CC0 by The Metropolit
 | Simple Sneakers (Unsplash).jpg (`ma_q_18113`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Simple_Sneakers_(Unsplash).jpg) | Manki Kim kimdonkey | CC0 |
 | Steve Halama 2017-02-02 (Unsplash).jpg (`ma_q_18116`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Steve_Halama_2017-02-02_(Unsplash).jpg) | Steve Halama steve3p_0 | CC0 |
 | Boutique Details (Unsplash).jpg (`ma_q_18131`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Boutique_Details_(Unsplash).jpg) | Clark Street Mercantile mercantile | CC0 |
+
+## Added in v2.85.0 (`atlas34.json`, `atlas35.json`, `tapes8.json`)
+
+Paintings and picture frames marked as public domain and released under CC0 by The Metropolitan Museum of Art (Open Access). PFLEGIORA only cropped them, cut a figure out along its outline, gave them a torn, oval or perforated paper edge, showed a painting inside another old frame from the same museum, or took a strip as a tape. The colours of the paintings are unchanged. The letter at the end marks the version: `L` print, `d` detail, `c` cut out, `v` oval, `m` stamp shape, `f` framed. The museum does not endorse this app.
+
+| Work | From | Source | Artist | Licence |
+|---|---|---|---|---|
+| Madame Sophie de France (1734–1782) (`ma_q_19000d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436215) | François Hubert Drouais, 1762 | CC0 |
+| The Empress Eugénie (Eugénie de Montijo, 1826–1920, Condesa de Teba) (`ma_q_19001d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437942) | Franz Xaver Winterhalter, 1854 | CC0 |
+| Study in Green and Black (`ma_q_19002d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10067) | John White Alexander, by 1906 | CC0 |
+| Mäda Primavesi (1903–2000) (`ma_q_19003d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436819) | Gustav Klimt, 1912–13 | CC0 |
+| Flowers by a Stone Vase (`ma_q_19004d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436290) | Peter Faes, 1786 | CC0 |
+| A Vase of Flowers (`ma_q_19005d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436634) | Margareta Haverman, 1716 | CC0 |
+| Catharine Lorillard Wolfe (1828–1887) (`ma_q_19006d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/435830) | Alexandre Cabanel, 1876 | CC0 |
+| After the Ball (`ma_q_19007d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437754) | Alfred Stevens, 1874 | CC0 |
+| Chrysanthemums in the Garden at Petit-Gennevilliers (`ma_q_19008d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/671456) | Gustave Caillebotte, 1893 | CC0 |
+| Summer Flowers (`ma_q_19009d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438031) | Henri Fantin-Latour, 1880 | CC0 |
+| Nini in the Garden (Nini Lopez) (`ma_q_19010d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438010) | Auguste Renoir, 1876 | CC0 |
+| A Washerwoman at Eragny (`ma_q_19011d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437305) | Camille Pissarro, 1893 | CC0 |
+| Hills around the Bay of Moulin Huet, Guernsey (`ma_q_19012d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437431) | Auguste Renoir, 1883 | CC0 |
+| Roses (`ma_q_19013d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436534) | Vincent van Gogh, 1890 | CC0 |
+| Wild Roses and Irises (`ma_q_19014d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/11376) | John La Farge, 1887 | CC0 |
+| Still Life with Flowers and Prickly Pears (`ma_q_19015d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/441104) | Auguste Renoir, ca. 1885 | CC0 |
+| By the Seashore (`ma_q_19016d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437430) | Auguste Renoir, 1883 | CC0 |
+| Irises (`ma_q_19017d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436528) | Vincent van Gogh, 1890 | CC0 |
+| Spring Morning (`ma_q_19018d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/440729) | James Tissot, ca. 1875 | CC0 |
+| At the Seaside (`ma_q_19019d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10464) | William Merritt Chase, ca. 1892 | CC0 |
+| Spring Blossoms, Montclair, New Jersey (`ma_q_19020d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/11234) | George Inness, ca. 1891 | CC0 |
+| Countess Alexander Nikolaevitch Lamsdorff (Maria Ivanovna Beck, 1835–1866) (`ma_q_19021L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437943) | Franz Xaver Winterhalter, 1859 | CC0 |
+| The Empress Eugénie (Eugénie de Montijo, 1826–1920, Condesa de Teba) (`ma_q_19001L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437942) | Franz Xaver Winterhalter, 1854 | CC0 |
+| The Love Letter (`ma_q_19022L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436322) | Jean Honoré Fragonard, early 1770s | CC0 |
+| Lady Maria Conyngham (died 1843) (`ma_q_19023L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436853) | Sir Thomas Lawrence, ca. 1824–25 | CC0 |
+| Elizabeth Farren (born about 1759, died 1829), Later Countess of Derby (`ma_q_19024L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436851) | Sir Thomas Lawrence, 1790 | CC0 |
+| Anne Dashwood (1743–1830), Later Countess of Galloway (`ma_q_19025L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437444) | Sir Joshua Reynolds, 1764 | CC0 |
+| Mrs. Grace Dalrymple Elliott (1754?–1823) (`ma_q_19026L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436435) | Thomas Gainsborough, 1778 | CC0 |
+| Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848) (`ma_q_19027L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437900) | Elisabeth Louise Vigée Le Brun, 1789 | CC0 |
+| Marie Joséphine Charlotte du Val d'Ognes (1786–1868) (`ma_q_19028L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437903) | Marie Denise Villers, 1801 | CC0 |
+| A Woman Seated on a Balustrade (`ma_q_19029L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/904366) | Marie Denise Villers, ca. 1801 | CC0 |
+| Portrait of a Woman (`ma_q_19030L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437182) | Jean Marc Nattier, 1753 | CC0 |
+| Madame Sophie de France (1734–1782) (`ma_q_19000L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436215) | François Hubert Drouais, 1762 | CC0 |
+| Young Woman with a Water Pitcher (`ma_q_19031L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437881) | Johannes Vermeer, ca. 1662 | CC0 |
+| After the Ball (`ma_q_19007L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437754) | Alfred Stevens, 1874 | CC0 |
+| Catharine Lorillard Wolfe (1828–1887) (`ma_q_19006L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/435830) | Alexandre Cabanel, 1876 | CC0 |
+| A Woman Reading (`ma_q_19032L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/435991) | Camille Corot, 1869 and 1870 | CC0 |
+| Madame Jacques-Louis Leblanc (Françoise Poncelle, 1788–1839) (`ma_q_19033L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436703) | Jean Auguste Dominique Ingres, 1823 | CC0 |
+| Madame Charles Maurice de Talleyrand Périgord (1761–1835) (`ma_q_19034L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438546) | baron François Gérard, ca. 1804 | CC0 |
+| Mäda Primavesi (1903–2000) (`ma_q_19003L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436819) | Gustav Klimt, 1912–13 | CC0 |
+| Comtesse de La Tour-Maubourg (Marie-Louise-Charlotte-Gabrielle Thomas de Pange, 1816–1850) (`ma_q_19035L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438590) | Théodore Chassériau, 1841 | CC0 |
+| Mrs. Lewis Thomas Watson (Mary Elizabeth Milles, 1767–1818) (`ma_q_19036L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437450) | Sir Joshua Reynolds, 1789 | CC0 |
+| Young Woman (`ma_q_19037L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/12787) | Abbott H. Thayer, ca. 1898 | CC0 |
+| The Ring (`ma_q_19038L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10066) | John White Alexander, 1911 | CC0 |
+| Study in Green and Black (`ma_q_19002L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10067) | John White Alexander, by 1906 | CC0 |
+| Self-Portrait with Two Pupils, Marie Gabrielle Capet (1761–1818) and Marie Marguerite Carraux de Rosemond (1765–1788) (`ma_q_19039L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436840) | Adélaïde Labille-Guiard, 1785 | CC0 |
+| The Muse of Painting (`ma_q_19040L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/11379) | John La Farge, 1870 | CC0 |
+| Madame Arthur Fontaine (Marie Escudier, 1865–1946) (`ma_q_19041L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437377) | Odilon Redon, 1901 | CC0 |
+| The Love Song (`ma_q_19042L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/435826) | Sir Edward Burne-Jones, 1868–77 | CC0 |
+| Marie Emilie Coignet de Courson (1716–1806) with a Dog (`ma_q_19043L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436323) | Jean Honoré Fragonard, ca. 1769 | CC0 |
+| Madame X (Virginie Amélie Avegno Gautreau) (`ma_q_19044L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/12127) | John Singer Sargent, 1883–84 | CC0 |
+| Portrait of a Woman (`ma_q_19045L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437453) | Sir Joshua Reynolds,  | CC0 |
+| By the Seashore (`ma_q_19016L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437430) | Auguste Renoir, 1883 | CC0 |
+| Young Girl in a Pink-and-Black Hat (`ma_q_19046L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437438) | Auguste Renoir, ca. 1891 | CC0 |
+| In the Meadow (`ma_q_19047L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437434) | Auguste Renoir, 1888–92 | CC0 |
+| Nini in the Garden (Nini Lopez) (`ma_q_19010L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438010) | Auguste Renoir, 1876 | CC0 |
+| Young Woman Knitting (`ma_q_19048L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437159) | Berthe Morisot, ca. 1883 | CC0 |
+| The Pink Dress (Albertie-Marguerite Carré, later Madame Ferdinand-Henri Himmes, 1854–1935) (`ma_q_19049L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438009) | Berthe Morisot, ca. 1870 | CC0 |
+| Boating (`ma_q_19050L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436947) | Edouard Manet, 1874 | CC0 |
+| Madame Manet (Suzanne Leenhoff, 1829–1906) at Bellevue (`ma_q_19051L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438002) | Edouard Manet, 1880 | CC0 |
+| The Monet Family in Their Garden at Argenteuil (`ma_q_19052L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436965) | Edouard Manet, 1874 | CC0 |
+| The Bouquet of Violets (`ma_q_19053L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438115) | Eva Gonzalès, ca. 1877–78 | CC0 |
+| Émilie (`ma_q_19054L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437839) | Henri de Toulouse-Lautrec, late 1890s | CC0 |
+| Two Girls on a Lawn (`ma_q_19055L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/12446) | John Singer Sargent, ca. 1889 | CC0 |
+| Woman with Collie (`ma_q_19056L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/12475) | John Singer Sargent, after 1890 | CC0 |
+| At the Seaside (`ma_q_19019L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10464) | William Merritt Chase, ca. 1892 | CC0 |
+| For the Little One (`ma_q_19057L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10468) | William Merritt Chase, ca. 1896 | CC0 |
+| The Yellow Room (`ma_q_19058L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/760942) | James McNeill Whistler, ca. 1883–84 | CC0 |
+| Anna Dwight Weir Reading a Letter (`ma_q_19059L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/13176) | Julian Alden Weir, ca. 1890 | CC0 |
+| Dancers Practicing at the Barre (`ma_q_19060L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436139) | Edgar Degas, 1877 | CC0 |
+| The Dance Lesson (`ma_q_19061L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436132) | Edgar Degas, ca. 1879 | CC0 |
+| Dancers, Pink and Green (`ma_q_19062L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436140) | Edgar Degas, ca. 1890 | CC0 |
+| The Dance Class (`ma_q_19063L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438817) | Edgar Degas, 1874 | CC0 |
+| Spring Morning (`ma_q_19018L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/440729) | James Tissot, ca. 1875 | CC0 |
+| A Washerwoman at Eragny (`ma_q_19011L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437305) | Camille Pissarro, 1893 | CC0 |
+| Spring Blossoms, Montclair, New Jersey (`ma_q_19020L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/11234) | George Inness, ca. 1891 | CC0 |
+| Hills around the Bay of Moulin Huet, Guernsey (`ma_q_19012L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437431) | Auguste Renoir, 1883 | CC0 |
+| Still Life with Peaches and Grapes (`ma_q_19064L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437428) | Auguste Renoir, 1881 | CC0 |
+| Still Life with Flowers and Prickly Pears (`ma_q_19015L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/441104) | Auguste Renoir, ca. 1885 | CC0 |
+| Irises (`ma_q_19017L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436528) | Vincent van Gogh, 1890 | CC0 |
+| Roses (`ma_q_19013L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436534) | Vincent van Gogh, 1890 | CC0 |
+| Roses and Lilies (`ma_q_19065L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437996) | Henri Fantin-Latour, 1888 | CC0 |
+| Roses in a Bowl (`ma_q_19066L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437995) | Henri Fantin-Latour, 1883 | CC0 |
+| Summer Flowers (`ma_q_19009L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438031) | Henri Fantin-Latour, 1880 | CC0 |
+| Asters and Fruit on a Table (`ma_q_19067L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437997) | Henri Fantin-Latour, 1868 | CC0 |
+| Flowers by a Stone Vase (`ma_q_19004L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436290) | Peter Faes, 1786 | CC0 |
+| A Vase of Flowers (`ma_q_19005L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436634) | Margareta Haverman, 1716 | CC0 |
+| Chrysanthemums in the Garden at Petit-Gennevilliers (`ma_q_19008L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/671456) | Gustave Caillebotte, 1893 | CC0 |
+| Wild Roses and Irises (`ma_q_19014L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/11376) | John La Farge, 1887 | CC0 |
+| Flowers in a Blue Vase (`ma_q_19068L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437148) | Adolphe Monticelli, 1879–1883 | CC0 |
+| A Vase with Flowers (`ma_q_19069L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437920) | Jacob Vosmaer, probably 1613 | CC0 |
+| Countess Alexander Nikolaevitch Lamsdorff (Maria Ivanovna Beck, 1835–1866) (`ma_q_19021c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437943) | Franz Xaver Winterhalter, 1859 | CC0 |
+| The Empress Eugénie (Eugénie de Montijo, 1826–1920, Condesa de Teba) (`ma_q_19001c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437942) | Franz Xaver Winterhalter, 1854 | CC0 |
+| Lady Maria Conyngham (died 1843) (`ma_q_19023c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436853) | Sir Thomas Lawrence, ca. 1824–25 | CC0 |
+| Elizabeth Farren (born about 1759, died 1829), Later Countess of Derby (`ma_q_19024c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436851) | Sir Thomas Lawrence, 1790 | CC0 |
+| Mrs. Grace Dalrymple Elliott (1754?–1823) (`ma_q_19026c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436435) | Thomas Gainsborough, 1778 | CC0 |
+| Marie Joséphine Charlotte du Val d'Ognes (1786–1868) (`ma_q_19028c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437903) | Marie Denise Villers, 1801 | CC0 |
+| Portrait of a Woman (`ma_q_19030c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437182) | Jean Marc Nattier, 1753 | CC0 |
+| Madame Sophie de France (1734–1782) (`ma_q_19000c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436215) | François Hubert Drouais, 1762 | CC0 |
+| Catharine Lorillard Wolfe (1828–1887) (`ma_q_19006c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/435830) | Alexandre Cabanel, 1876 | CC0 |
+| Comtesse de La Tour-Maubourg (Marie-Louise-Charlotte-Gabrielle Thomas de Pange, 1816–1850) (`ma_q_19035c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438590) | Théodore Chassériau, 1841 | CC0 |
+| Mrs. Lewis Thomas Watson (Mary Elizabeth Milles, 1767–1818) (`ma_q_19036c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437450) | Sir Joshua Reynolds, 1789 | CC0 |
+| Study in Green and Black (`ma_q_19002c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10067) | John White Alexander, by 1906 | CC0 |
+| Seventeenth Century Lady (`ma_q_19070c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10475) | William Merritt Chase, ca. 1895 | CC0 |
+| Madame X (Virginie Amélie Avegno Gautreau) (`ma_q_19044c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/12127) | John Singer Sargent, 1883–84 | CC0 |
+| Mrs. William Astor (Caroline Webster Schermerhorn, 1831–1908) (`ma_q_19071c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/435849) | Carolus-Duran (Charles-Auguste-Emile Durant), 1890 | CC0 |
+| Madame Philippe Panon Desbassayns de Richemont (Jeanne Eglé Mourgue, 1778–1855) and Her Son, Eugène (1800–1859) (`ma_q_19072c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/435650) | Marie Guillemine Benoist, 1802 | CC0 |
+| Marie Emilie Coignet de Courson (1716–1806) with a Dog (`ma_q_19043c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436323) | Jean Honoré Fragonard, ca. 1769 | CC0 |
+| Young Girl in a Pink-and-Black Hat (`ma_q_19046c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437438) | Auguste Renoir, ca. 1891 | CC0 |
+| Young Woman Knitting (`ma_q_19048c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437159) | Berthe Morisot, ca. 1883 | CC0 |
+| Madame Manet (Suzanne Leenhoff, 1829–1906) at Bellevue (`ma_q_19051c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438002) | Edouard Manet, 1880 | CC0 |
+| Still Life with Peaches and Grapes (`ma_q_19064c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437428) | Auguste Renoir, 1881 | CC0 |
+| The Muse of Painting (`ma_q_19040c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/11379) | John La Farge, 1870 | CC0 |
+| Still Life with Roses and Fruit (`ma_q_19073a`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436292) | Henri Fantin-Latour, 1863 | CC0 |
+| Still Life with Roses and Fruit (`ma_q_19073b`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436292) | Henri Fantin-Latour, 1863 | CC0 |
+| Asters and Fruit on a Table (`ma_q_19067c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437997) | Henri Fantin-Latour, 1868 | CC0 |
+| Portrait of a Young Woman (`ma_q_19074v`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436320) | Jean Honoré Fragonard, 1770s | CC0 |
+| Madame Grand (Noël Catherine Vorlée, 1761–1835) (`ma_q_19075v`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437898) | Elisabeth Louise Vigée Le Brun, 1783 | CC0 |
+| Madame Elisabeth de France (1764–1794) (`ma_q_19076v`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/439405) | Adélaïde Labille-Guiard, ca. 1787 | CC0 |
+| Princess Varvara Nikolaevna Gagarina (1762–1802) (`ma_q_19077v`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436586) | Jean-Baptiste Greuze, ca. 1780–82 | CC0 |
+| Mrs. John Puget (Catherine Hawkins) (`ma_q_19078v`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436240) | Richard Gainsborough Dupont,  | CC0 |
+| Vase of Flowers and Conch Shell (`ma_q_19079v`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437864) | Anne Vallayer-Coster, 1780 | CC0 |
+| Countess Alexander Nikolaevitch Lamsdorff (Maria Ivanovna Beck, 1835–1866) (`ma_q_19021m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437943) | Franz Xaver Winterhalter, 1859 | CC0 |
+| Elizabeth Farren (born about 1759, died 1829), Later Countess of Derby (`ma_q_19024m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436851) | Sir Thomas Lawrence, 1790 | CC0 |
+| Marie Joséphine Charlotte du Val d'Ognes (1786–1868) (`ma_q_19028m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437903) | Marie Denise Villers, 1801 | CC0 |
+| Portrait of a Woman (`ma_q_19030m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437182) | Jean Marc Nattier, 1753 | CC0 |
+| Catharine Lorillard Wolfe (1828–1887) (`ma_q_19006m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/435830) | Alexandre Cabanel, 1876 | CC0 |
+| Study in Green and Black (`ma_q_19002m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10067) | John White Alexander, by 1906 | CC0 |
+| Anne Dashwood (1743–1830), Later Countess of Galloway (`ma_q_19025m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437444) | Sir Joshua Reynolds, 1764 | CC0 |
+| The Love Letter (`ma_q_19022m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436322) | Jean Honoré Fragonard, early 1770s | CC0 |
+| By the Seashore (`ma_q_19016m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437430) | Auguste Renoir, 1883 | CC0 |
+| Madame Manet (Suzanne Leenhoff, 1829–1906) at Bellevue (`ma_q_19051m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438002) | Edouard Manet, 1880 | CC0 |
+| Young Girl in a Pink-and-Black Hat (`ma_q_19046m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437438) | Auguste Renoir, ca. 1891 | CC0 |
+| The Monet Family in Their Garden at Argenteuil (`ma_q_19052m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436965) | Edouard Manet, 1874 | CC0 |
+| The Bouquet of Violets (`ma_q_19053m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438115) | Eva Gonzalès, ca. 1877–78 | CC0 |
+| The Dance Lesson (`ma_q_19061m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436132) | Edgar Degas, ca. 1879 | CC0 |
+| Two Girls on a Lawn (`ma_q_19055m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/12446) | John Singer Sargent, ca. 1889 | CC0 |
+| Irises (`ma_q_19017m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436528) | Vincent van Gogh, 1890 | CC0 |
+| Hills around the Bay of Moulin Huet, Guernsey (`ma_q_19012m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437431) | Auguste Renoir, 1883 | CC0 |
+| The Pink Dress (Albertie-Marguerite Carré, later Madame Ferdinand-Henri Himmes, 1854–1935) (`ma_q_19049m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438009) | Berthe Morisot, ca. 1870 | CC0 |
+| Mäda Primavesi (1903–2000) (`ma_q_19003m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436819) | Gustav Klimt, 1912–13 | CC0 |
+| Madame Arthur Fontaine (Marie Escudier, 1865–1946) (`ma_q_19041m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437377) | Odilon Redon, 1901 | CC0 |
+| Countess Alexander Nikolaevitch Lamsdorff (Maria Ivanovna Beck, 1835–1866) (`ma_q_19021f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437943) | Franz Xaver Winterhalter, 1859 | CC0 |
+| Portrait of a Woman (`ma_q_19030f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437182) | Jean Marc Nattier, 1753 | CC0 |
+| Mrs. Grace Dalrymple Elliott (1754?–1823) (`ma_q_19026f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436435) | Thomas Gainsborough, 1778 | CC0 |
+| Portrait of a Young Woman (`ma_q_19074f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436320) | Jean Honoré Fragonard, 1770s | CC0 |
+| Study in Green and Black (`ma_q_19002f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10067) | John White Alexander, by 1906 | CC0 |
+| A Woman Seated on a Balustrade (`ma_q_19029f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/904366) | Marie Denise Villers, ca. 1801 | CC0 |
+| Young Girl in a Pink-and-Black Hat (`ma_q_19046f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437438) | Auguste Renoir, ca. 1891 | CC0 |
+| The Pink Dress (Albertie-Marguerite Carré, later Madame Ferdinand-Henri Himmes, 1854–1935) (`ma_q_19049f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438009) | Berthe Morisot, ca. 1870 | CC0 |
+| Hills around the Bay of Moulin Huet, Guernsey (`ma_q_19012f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437431) | Auguste Renoir, 1883 | CC0 |
+| Young Woman Knitting (`ma_q_19048f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437159) | Berthe Morisot, ca. 1883 | CC0 |
+| Madame Sophie de France (1734–1782) (`ma_q_19000f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436215) | François Hubert Drouais, 1762 | CC0 |
+| Marie Joséphine Charlotte du Val d'Ognes (1786–1868) (`ma_q_19028f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437903) | Marie Denise Villers, 1801 | CC0 |
+| Madame Manet (Suzanne Leenhoff, 1829–1906) at Bellevue (`ma_q_19051f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438002) | Edouard Manet, 1880 | CC0 |
+| Lady Maria Conyngham (died 1843) (`ma_q_19023f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436853) | Sir Thomas Lawrence, ca. 1824–25 | CC0 |
+| Still Life with Peaches and Grapes (`ma_q_19064f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437428) | Auguste Renoir, 1881 | CC0 |
+| Princess Varvara Nikolaevna Gagarina (1762–1802) (`ma_q_19077f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436586) | Jean-Baptiste Greuze, ca. 1780–82 | CC0 |
+| Frame (`frame used for the pictures ending in f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/459507) | Italy (Rome), ca. 1680–1700 | CC0 |
+| Cassetta Frame (`frame used for the pictures ending in f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/460359) | Italian, mid-16th century | CC0 |
+| Ogee frame (`frame used for the pictures ending in f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/461357) | Maker not recorded, ca. 1720–30 (?) | CC0 |
+| Oval frame (`frame used for the pictures ending in f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/208087) | Egisto Gajani, 1870 | CC0 |
+| Cassetta frame (`frame used for the pictures ending in f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/461189) | Unknown, 1880–1900; made in style of early 17th century | CC0 |
+| Tabernacle frame (`frame used for the pictures ending in f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/461061) | Maker not recorded, ca. 1640 | CC0 |
+| Cassetta frame (`frame used for the pictures ending in f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/460341) | Maker not recorded, 1900–1910 (style early 18th century) | CC0 |
+| Tabernacle frame (`frame used for the pictures ending in f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/460425) | Maker not recorded, early 17th century | CC0 |
+| Tabernacle frame (`frame used for the pictures ending in f`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/460427) | Maker not recorded, early 17th century | CC0 |
+| Flowers by a Stone Vase (`tape oi_rose`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436290) | Peter Faes, 1786 | CC0 |
+| Chrysanthemums in the Garden at Petit-Gennevilliers (`tape oi_mum`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/671456) | Gustave Caillebotte, 1893 | CC0 |
+| Summer Flowers (`tape oi_bouq`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438031) | Henri Fantin-Latour, 1880 | CC0 |
+| A Vase of Flowers (`tape oi_dusk`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436634) | Margareta Haverman, 1716 | CC0 |
+| Roses in a Bowl (`tape oi_fantin`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437995) | Henri Fantin-Latour, 1883 | CC0 |
+| Nini in the Garden (Nini Lopez) (`tape oi_path`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438010) | Auguste Renoir, 1876 | CC0 |
+| Nini in the Garden (Nini Lopez) (`tape oi_leaf`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438010) | Auguste Renoir, 1876 | CC0 |
+| Hills around the Bay of Moulin Huet, Guernsey (`tape oi_hill`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437431) | Auguste Renoir, 1883 | CC0 |
+| Irises (`tape oi_iris`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436528) | Vincent van Gogh, 1890 | CC0 |
+| Mäda Primavesi (1903–2000) (`tape oi_lilac`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436819) | Gustav Klimt, 1912–13 | CC0 |
+| Madame Sophie de France (1734–1782) (`tape oi_blue`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436215) | François Hubert Drouais, 1762 | CC0 |
+| Catharine Lorillard Wolfe (1828–1887) (`tape oi_satin`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/435830) | Alexandre Cabanel, 1876 | CC0 |
+| Study in Green and Black (`tape oi_green`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10067) | John White Alexander, by 1906 | CC0 |
+| A Washerwoman at Eragny (`tape oi_field`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437305) | Camille Pissarro, 1893 | CC0 |
+| Roses (`tape oi_wrose`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/436534) | Vincent van Gogh, 1890 | CC0 |
+| Still Life with Flowers and Prickly Pears (`tape oi_vase`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/441104) | Auguste Renoir, ca. 1885 | CC0 |
+| By the Seashore (`tape oi_sea`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/437430) | Auguste Renoir, 1883 | CC0 |
+| Nini in the Garden (Nini Lopez) (`tape oi_oval`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/438010) | Auguste Renoir, 1876 | CC0 |
+| Frame (`tape oi_f1`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/459507) | Italy (Rome), ca. 1680–1700 | CC0 |
+| Cassetta Frame (`tape oi_f2`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/460359) | Italian, mid-16th century | CC0 |
+| Ogee frame (`tape oi_f3`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/461357) | Maker not recorded, ca. 1720–30 (?) | CC0 |
+| Cassetta frame (`tape oi_f4`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/461189) | Unknown, 1880–1900; made in style of early 17th century | CC0 |
+| Cassetta frame (`tape oi_f5`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/460341) | Maker not recorded, 1900–1910 (style early 18th century) | CC0 |
