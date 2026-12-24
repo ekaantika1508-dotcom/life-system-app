@@ -292,3 +292,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Kept on purpose, because KBBI has no usable word or it is a name: email, scrapbook, planner, sticky note, washi tape, tape, vintage, Journal, Planner, Scrapbook, Lernen.
 - Each word of `data/indo-path.json` is `[id, de, en, note de, note en]`: a short explanation of meaning and use in our own wording, checked with KBBI, never its text. The card of a new word shows the note and one sentence with the word (`ex8`). A new word needs both, and at least one sentence of its step must contain it.
 - Everyday words in the course carry the KBBI form (`· KBBI: …`).
+
+## Gowns fit for a princess (v2.79)
+- Theme `royal` (owner, 24 Dec 2026): real gowns of the 18th and 19th centuries. Pictures `ma_q_17xxx` in `data/atlas30-31.json`, tapes `z_*` (lace, dress silk) in `data/tapes6.json`, all from The Metropolitan Museum of Art, only objects with `isPublicDomain` (CC0). A letter at the end = another version (`g` gown cut out without the dummy, `L` photo on torn paper, `s` swatch).
+- A gown is cut out only when the dummy can be removed cleanly: no floating hands, no heads, no notches at the waist. Otherwise it stays a photo.
+- New sticker groups `xgShoe`, `xgJew`, `xgDress`; fans, chandeliers and swatches joined `xgFan`, `xgDesk`, `xgPaper`.

@@ -3606,3 +3606,176 @@ Wallpapers, textiles and ribbons released as CC0 by Cooper Hewitt, Smithsonian D
 | Textile (`tape w_15444`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/138018) | Maker not recorded, 1851–63 | CC0 |
 | Textile (`tape w_15462`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/151895) | Maker not recorded, 1750–1800 | CC0 |
 | Sidewall (`tape w_15073`) | Cooper Hewitt | [link](https://collection.cooperhewitt.org/view/objects/asitem/id/142018) | Maker not recorded, 1815–25 | CC0 |
+
+## Added in v2.79.0 (`atlas30.json`, `atlas31.json`, `tapes6.json`)
+
+Images of works marked as public domain and released under CC0 by The Metropolitan Museum of Art (Open Access). PFLEGIORA only cut them out, cropped them, gave them a torn or pinked edge, or took a strip as a tape. A letter at the end marks another crop of the same work. Naming a person or a museum does not mean that they endorse this app.
+
+| Work | From | Source | Artist | Licence |
+|---|---|---|---|---|
+| Robe à la française (`ma_q_17000g`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/86889) | Maker not recorded, ca. 1775 | CC0 |
+| Robe à la française (`ma_q_17001g`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/903488) | Maker not recorded, 1750–1760 | CC0 |
+| Robe à l'anglaise (`ma_q_17002g`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/771113) | Maker not recorded, ca. 1770 | CC0 |
+| Robe à la française (`ma_q_17003g`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/83485) | Maker not recorded, 1778–85 | CC0 |
+| Dress (`ma_q_17004g`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/87018) | Maker not recorded, ca. 1760 | CC0 |
+| Wedding dress (`ma_q_17005g`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/159435) | Maker not recorded, 1851 | CC0 |
+| Robe à la française (`ma_q_17006g`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/83094) | Maker not recorded, ca. 1765 | CC0 |
+| Robe à la française (`ma_q_17000L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/86889) | Maker not recorded, ca. 1775 | CC0 |
+| Ball gown (`ma_q_17007L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/155944) | House of Worth, 1900 | CC0 |
+| Robe à la française (`ma_q_17008L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/159485) | Maker not recorded, 1760–70 | CC0 |
+| Robe à la française (`ma_q_17001L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/903488) | Maker not recorded, 1750–1760 | CC0 |
+| Evening ensemble (`ma_q_17009L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/155770) | Charles Frederick Worth, 1887 | CC0 |
+| Court dress (`ma_q_17010L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/108603) | Maker not recorded, ca. 1828 | CC0 |
+| Ball gown (`ma_q_17011L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/107893) | Maker not recorded, ca. 1868 | CC0 |
+| Robe à l'anglaise (`ma_q_17002L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/771113) | Maker not recorded, ca. 1770 | CC0 |
+| Evening dress (`ma_q_17012L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/159190) | House of Worth, ca. 1897 | CC0 |
+| Robe à la française (`ma_q_17003L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/83485) | Maker not recorded, 1778–85 | CC0 |
+| Robe à la française (`ma_q_17006L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/83094) | Maker not recorded, ca. 1765 | CC0 |
+| Robe à l'anglaise (`ma_q_17013L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/159202) | Maker not recorded, 1770–75 | CC0 |
+| Dress (`ma_q_17004L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/87018) | Maker not recorded, ca. 1760 | CC0 |
+| Court ensemble (`ma_q_17014L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/121381) | Maker not recorded, 1857–60 | CC0 |
+| Ball gown (`ma_q_17015L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/126927) | Maker not recorded, 1856–59 | CC0 |
+| Wedding dress (`ma_q_17016L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/84329) | Maker not recorded, 1869 | CC0 |
+| Afternoon dress (`ma_q_17018L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/81110) | Maker not recorded, ca. 1855 | CC0 |
+| Robe à la française (`ma_q_17019L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/82640) | Maker not recorded, 1775–1800 | CC0 |
+| Ball gown (`ma_q_17020L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156027) | House of Worth, 1898 | CC0 |
+| Ball gown (`ma_q_17021L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/155989) | House of Worth, 1895–1900 | CC0 |
+| Ball gown (`ma_q_17022L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/82430) | Maison Pingat, ca. 1864 | CC0 |
+| Robe à la française (`ma_q_17023L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/159249) | Maker not recorded, 1770–75 | CC0 |
+| Dressing table set (`ma_q_17024L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/838292) | André Aucoc, 1887–1911 | CC0 |
+| Fifteen-light chandelier (`ma_q_17025L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/205443) | Maker not recorded, ca. 1790 | CC0 |
+| Robe à la française (`ma_q_17026L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/81606) | Maker not recorded, 1760s | CC0 |
+| Ball gown (`ma_q_17027L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/158331) | House of Worth, ca. 1872 | CC0 |
+| Ball gown (`ma_q_17028`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/108173) | Maker not recorded, ca. 1856 | CC0 |
+| Ball gown (`ma_q_17029`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/82607) | House of Worth, ca. 1887 | CC0 |
+| Robe à la Circassienne (`ma_q_17030`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/84390) | Maker not recorded, ca. 1787 | CC0 |
+| Mules (`ma_q_17031`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156202) | Maker not recorded, early 18th century | CC0 |
+| Evening slippers (`ma_q_17032`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156287) | Hing Sheng Boot and Shoe Maker, 1855–65 | CC0 |
+| Evening slippers (`ma_q_17033`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156309) | J. Ferry, 1885–90 | CC0 |
+| Evening slippers (`ma_q_17034`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156188) | Maker not recorded, 1805–15 | CC0 |
+| Evening slippers (`ma_q_17035`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/168345) | Maker not recorded, 1875–85 | CC0 |
+| Evening slippers (`ma_q_17036`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/169934) | Maker not recorded, ca. 1890 | CC0 |
+| Wedding slippers (`ma_q_17037`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/112830) | Maker not recorded, 1877 | CC0 |
+| Evening slippers (`ma_q_17038`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/168344) | J. & J. Slater, ca. 1894 | CC0 |
+| Wedding slippers (`ma_q_17039`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156329) | Maker not recorded, 1864 | CC0 |
+| Evening slippers (`ma_q_17040`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/169958) | Maker not recorded, ca. 1885 | CC0 |
+| Evening slippers (`ma_q_17041`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156194) | Maker not recorded, 1860–70 | CC0 |
+| Wedding slippers (`ma_q_17042`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/158847) | Maker not recorded, 1857 | CC0 |
+| Evening slippers (`ma_q_17043`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156314) | J. Ferry, 1880 | CC0 |
+| Evening slippers (`ma_q_17044`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/168359) | Maker not recorded, 1855–69 | CC0 |
+| Evening boots (`ma_q_17045`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156195) | Maker not recorded, 1885–90 | CC0 |
+| Wedding slippers (`ma_q_17046`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/112790) | Maker not recorded, 1860 | CC0 |
+| Fan (`ma_q_17047`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156570) | Maker not recorded, 1855–65 | CC0 |
+| Fan (`ma_q_17048`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/209754) | Maker not recorded, 1790–1800 | CC0 |
+| Fan (`ma_q_17049`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156846) | Maker not recorded, fourth quarter 19th century | CC0 |
+| Fan (`ma_q_17050`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/209635) | Maker not recorded, third quarter 18th century | CC0 |
+| Fan (`ma_q_17051`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156296) | Maker not recorded, first quarter 18th century | CC0 |
+| Fan (`ma_q_17052`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/209646) | Sauvage, 19th century | CC0 |
+| Fan (`ma_q_17053`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156568) | Maker not recorded, 1855–65 | CC0 |
+| Fan (`ma_q_17054`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/209707) | Maker not recorded, late 19th century | CC0 |
+| Fan (`ma_q_17055`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/120482) | Maker not recorded, late 19th century | CC0 |
+| Fan (`ma_q_17056`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/120477) | Maker not recorded, late 19th century | CC0 |
+| Fan (`ma_q_17057`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/120434) | Maker not recorded, 1830–60 | CC0 |
+| Fan (`ma_q_17058`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/120766) | Maker not recorded, 1860–79 | CC0 |
+| Fan (`ma_q_17059`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/107436) | Maker not recorded, 1890s | CC0 |
+| Fan (`ma_q_17060`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156569) | Maker not recorded, 1855–65 | CC0 |
+| Fan (`ma_q_17061`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156578) | Maker not recorded, fourth quarter 19th century | CC0 |
+| Fan (`ma_q_17062`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156804) | Maker not recorded, 1870–90 | CC0 |
+| Fan (`ma_q_17063`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/209480) | E. Prieur, ca. 1889 | CC0 |
+| Parasol (`ma_q_17064`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/157849) | Maker not recorded, 1850–70 | CC0 |
+| Parasol (`ma_q_17065`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/158218) | Maker not recorded, 1850–59 | CC0 |
+| Parasol (`ma_q_17066`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/157986) | Dupuy, 1868 | CC0 |
+| Parasol (`ma_q_17067`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/157264) | Maker not recorded, 1850–59 | CC0 |
+| Parasol (`ma_q_17068`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/157430) | Maker not recorded, 1860–69 | CC0 |
+| Parasol (`ma_q_17069`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/101822) | Maker not recorded, 19th century | CC0 |
+| Parasol (`ma_q_17070`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/158322) | Maker not recorded, 1855–65 | CC0 |
+| Reticule (`ma_q_17071`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/116959) | Maker not recorded, 1810–30 | CC0 |
+| Pouch (`ma_q_17072`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156469) | Maker not recorded, 1740–70 | CC0 |
+| Gaming purse (`ma_q_17073`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156852) | Maker not recorded, late 17th century | CC0 |
+| Gaming purse (`ma_q_17074`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156850) | Maker not recorded, late 17th century | CC0 |
+| Reticule (`ma_q_17075`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/101152) | Maker not recorded, 1840–50 | CC0 |
+| Evening bag (`ma_q_17076`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/168623) | Maker not recorded, 1850–59 | CC0 |
+| Reticule (`ma_q_17077`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/116958) | Maker not recorded, 1810–29 | CC0 |
+| Evening pouch (`ma_q_17078`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156434) | Maker not recorded, 1840–60 | CC0 |
+| Reticule (`ma_q_17079`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/141911) | Maker not recorded, early 19th century | CC0 |
+| Reticule (`ma_q_17080`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/117282) | Maker not recorded, early 19th century | CC0 |
+| Necklace (`ma_q_17081`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/202238) | Maker not recorded, 18th century | CC0 |
+| Pair of earrings (part of a set) (`ma_q_17082`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/206839) | Maker not recorded, 18th century | CC0 |
+| Pair of earrings (`ma_q_17083`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/206857) | Maker not recorded, 19th century | CC0 |
+| Necklace (`ma_q_17084`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/193667) | Maker not recorded, late 16th century | CC0 |
+| Necklace (`ma_q_17085`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/206155) | Maker not recorded, early 17th century | CC0 |
+| Necklace (part of a set) (`ma_q_17086`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/188477) | Maker not recorded, mid-19th century | CC0 |
+| Archaeological revival necklace (`ma_q_17087`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/716657) | Castellani, ca. 1880 | CC0 |
+| Necklace with cameo of Veronica's Veil (`ma_q_17088`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/236764) | Castellani, ca. 1870 | CC0 |
+| Pendant (`ma_q_17089`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/193697) | Maker not recorded, second half 16th century | CC0 |
+| Comb (`ma_q_17090`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/101289) | Maker not recorded, ca. 1830 | CC0 |
+| Tiara (`ma_q_17091`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/189050) | Jacob Ulrich Holfeldt Tostrup, ca. 1873 | CC0 |
+| Tiara (`ma_q_17092`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/117767) | Maker not recorded, 1870–89 | CC0 |
+| Necklace with Satyr's-head pendants (`ma_q_17093`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/236769) | Carlo Giuliano, ca. 1870 | CC0 |
+| Necklace (`ma_q_17094`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/207698) | Eugêne Fontenay, ca. 1870 | CC0 |
+| Evening gloves (`ma_q_17095`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156534) | Maker not recorded, 1830–35 | CC0 |
+| Gloves (`ma_q_17096`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/102628) | Maker not recorded, late 18th century | CC0 |
+| Stomacher (`ma_q_17097`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/107912) | Maker not recorded, 1700–1750 | CC0 |
+| Stomacher (`ma_q_17098`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156500) | Maker not recorded, 1750–75 | CC0 |
+| Stomacher (`ma_q_17099`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/107921) | Maker not recorded, ca. 1720 | CC0 |
+| Stomacher (`ma_q_17100`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/157011) | Maker not recorded, 1750–59 | CC0 |
+| Parasol (`ma_q_17101`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/157517) | Maker not recorded, 1880–89 | CC0 |
+| Parasol (`ma_q_17102`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/157204) | Maker not recorded, fourth quarter 19th century | CC0 |
+| Hand mirror (`ma_q_17103`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/826749) | André Aucoc, 1887–1911 | CC0 |
+| Chandelier (`ma_q_17105`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/208208) | John Gumley, ca. 1710–15 | CC0 |
+| Jewel casket (`ma_q_17106`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/199769) | Maker not recorded, mid-18th century | CC0 |
+| Scent bottle (`ma_q_17107`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/193755) | Samson and Company, ca. 1870 | CC0 |
+| Scent bottle (`ma_q_17108`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/195101) | Robert Sayer, ca. 1765–1770 | CC0 |
+| Scent bottle (`ma_q_17109`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/193786) | Maker not recorded, ca. 1765–1770 | CC0 |
+| Scent bottle (`ma_q_17110`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/187241) | Maker not recorded, ca. 1765–1770 | CC0 |
+| Scent bottle (`ma_q_17111`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/193787) | Maker not recorded, ca. 1765–1770 | CC0 |
+| Scent bottle (`ma_q_17112`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/195100) | Maker not recorded, ca. 1765–1770 | CC0 |
+| Scent bottle (`ma_q_17113`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/207124) | Vienna, ca. 1730 | CC0 |
+| Fifteen-light chandelier (`ma_q_17025`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/205443) | Maker not recorded, ca. 1790 | CC0 |
+| Pair of candlesticks (flambeaux or chandeliers) (`ma_q_17114`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/209464) | Juste Aurèle Meissonnier, 1735–50 | CC0 |
+| Patch box (`ma_q_17115`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/893727) | Maker not recorded, 1750s | CC0 |
+| Snuffbox (`ma_q_17116`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/193841) | Georges-Antoine Croze, 1781 | CC0 |
+| Scent bottle in the form of a swan (`ma_q_17117`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/206073) | Chelsea Porcelain Manufactory, ca. 1755 | CC0 |
+| Scent bottle (`ma_q_17118`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/194239) | Chelsea Porcelain Manufactory, 1753–58 | CC0 |
+| Scent bottle (`ma_q_17119`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/205321) | Saint James's Factory, ca. 1750–55 | CC0 |
+| Scent bottle (`ma_q_17120`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/205323) | Saint James's Factory, ca. 1750–55 | CC0 |
+| Snuffbox (`ma_q_17121`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/188013) | Maker not recorded, 1784–86 | CC0 |
+| Six-light chandelier (one of a pair) (`ma_q_17122`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/236758) | Maker not recorded, ca. 1740 | CC0 |
+| Scent bottle (`ma_q_17123`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/205330) | Chelsea Porcelain Manufactory, ca. 1760 | CC0 |
+| Scent bottle (`ma_q_17124`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/207123) | Vienna, ca. 1730 | CC0 |
+| Nécessaire (`ma_q_17125`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/201988) | James Cox, ca. 1770–72 | CC0 |
+| Blue-colored flacon de poche decorated with fleur de lys, hearts and roses (`ma_q_17126`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/208543) | Glasshouse of Bernard Perrot, Verrerie Royale d'Orléans, late 17th–early 18th century | CC0 |
+| Perfume bottle (`ma_q_17127`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/204953) | Jasper Fysher, foot 1577/78, body ca. 1585 | CC0 |
+| Patch box (`ma_q_17128`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/893710) | Maker not recorded, ca. 1770 | CC0 |
+| Patch box (`ma_q_17129`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/893738) | Maker not recorded, ca. 1770 | CC0 |
+| Snuffbox (`ma_q_17130`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/206407) | Noël Hardivillers, 1754–55 | CC0 |
+| Snuffbox (`ma_q_17131`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/207238) | Sèvres Manufactory, ca. 1765–70 | CC0 |
+| Chandelier (`ma_q_17132`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/203778) | Maker not recorded, late 18th century | CC0 |
+| Robe à la française (`ma_q_17008s`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/159485) | Maker not recorded, 1760–70 | CC0 |
+| Dress (`ma_q_17004s`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/87018) | Maker not recorded, ca. 1760 | CC0 |
+| Robe à la française (`ma_q_17001s`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/903488) | Maker not recorded, 1750–1760 | CC0 |
+| Robe à la française (`ma_q_17003s`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/83485) | Maker not recorded, 1778–85 | CC0 |
+| Robe à l'anglaise (`ma_q_17002s`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/771113) | Maker not recorded, ca. 1770 | CC0 |
+| Dress (`ma_q_17133s`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/99509) | Maker not recorded, ca. 1775 | CC0 |
+| Court ensemble (`ma_q_17014s`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/121381) | Maker not recorded, 1857–60 | CC0 |
+| Evening dress (`ma_q_17134s`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156559) | R. H. White & Co., 1885 | CC0 |
+| Robe à la française (`ma_q_17135s`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/86917) | Maker not recorded, 1765–70 | CC0 |
+| Evening dress (`ma_q_17012s`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/159190) | House of Worth, ca. 1897 | CC0 |
+| Court dress (`ma_q_17010s`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/108603) | Maker not recorded, ca. 1828 | CC0 |
+| Robe à la française (`ma_q_17000s`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/86889) | Maker not recorded, ca. 1775 | CC0 |
+| Flounce (`tape z_l2`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/213008) | Maker not recorded, 18th century | CC0 |
+| Flounce (`tape z_l3`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/218353) | Maker not recorded, 19th century | CC0 |
+| Flounce (`tape z_l4`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/226278) | Maker not recorded, 1715–24 | CC0 |
+| Flounce (`tape z_l5`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/222826) | Maker not recorded, early 18th century | CC0 |
+| Flounce (`tape z_l7`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/222716) | Maker not recorded, 17th century | CC0 |
+| Flounce (`tape z_l8`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/218621) | Maker not recorded, 19th century | CC0 |
+| Flounce (`tape z_l9`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/227055) | Maker not recorded, mid-19th century | CC0 |
+| Flounce (`tape z_l11`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/226275) | Maker not recorded, 1715–24 | CC0 |
+| Flounce (`tape z_l12`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/226952) | Maker not recorded, 19th century | CC0 |
+| Robe à la française (`tape z_blue`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/159485) | Maker not recorded, 1760–70 | CC0 |
+| Robe à la française (`tape z_rose`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/903488) | Maker not recorded, 1750–1760 | CC0 |
+| Robe à l'anglaise (`tape z_crim`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/771113) | Maker not recorded, ca. 1770 | CC0 |
+| Court ensemble (`tape z_gold`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/121381) | Maker not recorded, 1857–60 | CC0 |
+| Court dress (`tape z_emb`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/108603) | Maker not recorded, ca. 1828 | CC0 |
+| Evening dress (`tape z_peony`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/159190) | House of Worth, ca. 1897 | CC0 |
+| Evening dress (`tape z_swirl`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156559) | R. H. White & Co., 1885 | CC0 |
