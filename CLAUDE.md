@@ -335,3 +335,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Generator `/mnt/project-files/app/v2.86/`: `pat.py` (texts, symbols, charts), `sym.py` (pictures `y_*`), `yarn.py`, `cro.py`, `kni.py`, `tex.py` (all other pictures; they replace the v2.83 files).
 - Symbols follow the common international chart symbols, drawn by us; always say that the key in the person's own book decides. US and UK names differ (US dc = UK tr): never mix them. In Indonesian say "knit" and "purl", because books use "tusuk atas/bawah" both ways.
 - What a person types there is read on the device and not stored.
+
+## Pictures for every project (v2.87)
+- All 22 projects on `#skills` have a picture and a short explanation (de, en, id) for every step. A new project needs both before the release. Pictures `data/craft/<letter>_<1-5>.webp` (1000 x 750): z mini-zine, n notebook, c corner bookmark, f pressed flowers, k calligraphy, s sketch, w watercolour, p photo walk, m stop motion, t touch typing, j jar, y T-shirt yarn, g gift wrap.
+- Generator `/mnt/project-files/app/v2.87/`: `kit.js` (small 3D studio on three.js, soft light, arrows, numbers), `paper.js`, `draw.js`, `photo.js`, `up.js` (one function per picture), `run.js FILE keys samples`, `cap.py` (texts). three.js is only used to draw the pictures, it is not part of the app.
+- Red = what is cut or done now. Only numbers and measures in a picture; on the keyboard only letters that sit in the same place in German and English layouts (no Y, Z).
