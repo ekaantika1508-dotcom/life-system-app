@@ -307,3 +307,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner's wish (24 Dec 2026): nursing content and general content are separate areas in the same app. Area key `pflege` in `AREAS`, `ANAV`, `AICO`, `AART`; views `pflege` (home), `pwords` (glossary, flashcards, quiz), `plib`, `exam`, `ptools`. Anything new about nursing goes there, never into Lernen.
 - `PFV()` = visible (`TIERX()>0`): nursing roles see everything, the health role glossary and tools. For everyone else it is out of menus, start page, search and tour; `#pflege` explains how it opens.
 - `PFM=1` while a page is drawn makes `tier()` 0, so Lernen, subjects and `d_learning` are always the general version; `PFM=2` takes the word parts out of the old Lernen page. A new wrapper around `V.learn` must stand before the v2.81 block.
+
+## Fashion 2026 (v2.82)
+- Owner's wish (24 Dec 2026): what young people really wear now. Theme `now26`. Clothes, tags, patches (`ma_q_18000` to `18099`), cloth swatches (`ma_q_182xxs`) and tapes `n_*` (`data/tapes7.json`) are our own drawings; generator `/mnt/project-files/app/v2.82/` (`tex.py` cloth, `gar.js` cuts, `wr.py` wrinkles, `craft.js` tags, `tape.py`). New garments are made there, without brand marks.
+- Photos `ma_q_181xx`: CC0 photos from Wikimedia Commons, in `data/atlas33.json`. No faces, no readable brands: crop them away.
+- Groups `xgWear` (clothes of today) and `xgTag` (tags, receipts, patches). Look once a year whether the theme is still true to its name; a later year gets its own theme.

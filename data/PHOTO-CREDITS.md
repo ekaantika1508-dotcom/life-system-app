@@ -3779,3 +3779,47 @@ Images of works marked as public domain and released under CC0 by The Metropolit
 | Court dress (`tape z_emb`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/108603) | Maker not recorded, ca. 1828 | CC0 |
 | Evening dress (`tape z_peony`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/159190) | House of Worth, ca. 1897 | CC0 |
 | Evening dress (`tape z_swirl`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/156559) | R. H. White & Co., 1885 | CC0 |
+
+## Added in v2.82.0 (`atlas32.json`, `atlas33.json`, `tapes7.json`)
+
+`ma_q_18000` to `ma_q_18099` (clothes, tags, patches), the cloth swatches `ma_q_182xxs` and all tapes `n_*` are PFLEGIORA's own drawings. The photos below were released under CC0 (Unsplash photos published before June 2017, kept on Wikimedia Commons with that licence). PFLEGIORA only cropped them, cut them out or gave them a torn edge; the photographers do not endorse this app.
+
+| Work | From | Source | Artist | Licence |
+|---|---|---|---|---|
+| Budapest, Hungary (Unsplash TnNo84AJJ5A).jpg (`ma_q_18100L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Budapest,_Hungary_(Unsplash_TnNo84AJJ5A).jpg) | Benjamin Voros vorosbenisop | CC0 |
+| Feel The Wind (Unsplash).jpg (`ma_q_18101L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Feel_The_Wind_(Unsplash).jpg) | JodyHongFilms jhong8 | CC0 |
+| Fire (Unsplash).jpg (`ma_q_18102L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Fire_(Unsplash).jpg) | Ben Loader bennyloader7 | CC0 |
+| Gold Watch Denim Cuffs (Unsplash).jpg (`ma_q_18103L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Gold_Watch_Denim_Cuffs_(Unsplash).jpg) | AJ Garcia ajgarciaco | CC0 |
+| Men's Fall Fashion (Unsplash).jpg (`ma_q_18104L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Men%27s_Fall_Fashion_(Unsplash).jpg) | Redd Angelo reddangelo16 | CC0 |
+| Samuel Yongbo Kwon 2017-05-06 (Unsplash).jpg (`ma_q_18105L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Samuel_Yongbo_Kwon_2017-05-06_(Unsplash).jpg) | Samuel Yongbo Kwon theyongbo | CC0 |
+| Woman facing a field (Unsplash).jpg (`ma_q_18106L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Woman_facing_a_field_(Unsplash).jpg) | Hermes Rivera hermez777 | CC0 |
+| Duffel bag on the floor next to a chair (9XiN0r2NWSM).jpg (`ma_q_18107L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Duffel_bag_on_the_floor_next_to_a_chair_(9XiN0r2NWSM).jpg) | Erol Ahmed erol | CC0 |
+| Leather duffel bag on the ground (Unsplash).jpg (`ma_q_18108L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Leather_duffel_bag_on_the_ground_(Unsplash).jpg) | Harsh Jadav hpkofficial | CC0 |
+| Pack A Bag (Unsplash).jpg (`ma_q_18109L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Pack_A_Bag_(Unsplash).jpg) | William Stitt willpower | CC0 |
+| READY (Unsplash).jpg (`ma_q_18110L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:READY_(Unsplash).jpg) | Andrew Neel andrewtneel | CC0 |
+| Converse on sand (Unsplash).jpg (`ma_q_18111L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Converse_on_sand_(Unsplash).jpg) | Yaoqi LAI yaoqiqiqilai | CC0 |
+| Benjamin Voros 2017 (Unsplash).jpg (`ma_q_18112L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Benjamin_Voros_2017_(Unsplash).jpg) | Benjamin Voros vorosbenisop | CC0 |
+| Simple Sneakers (Unsplash).jpg (`ma_q_18113L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Simple_Sneakers_(Unsplash).jpg) | Manki Kim kimdonkey | CC0 |
+| Reflection in sunglasses (Unsplash).jpg (`ma_q_18114L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Reflection_in_sunglasses_(Unsplash).jpg) | GianCarlo Greco giancarlo | CC0 |
+| Reflective sunglasses (Unsplash).jpg (`ma_q_18115L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Reflective_sunglasses_(Unsplash).jpg) | David Lezcano _thedl | CC0 |
+| Steve Halama 2017-02-02 (Unsplash).jpg (`ma_q_18116L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Steve_Halama_2017-02-02_(Unsplash).jpg) | Steve Halama steve3p_0 | CC0 |
+| Windsor, Canada (Unsplash Bg1QUrnMNsA).jpg (`ma_q_18117L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Windsor,_Canada_(Unsplash_Bg1QUrnMNsA).jpg) | Nadine Shaabana nadineshaabana | CC0 |
+| Laced Converse shoes (Unsplash).jpg (`ma_q_18118L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Laced_Converse_shoes_(Unsplash).jpg) | Tirza van Dijk tirzavandijk | CC0 |
+| Clothes hangers on railing (Unsplash).jpg (`ma_q_18119L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Clothes_hangers_on_railing_(Unsplash).jpg) | Christian Fregnan christianfregnan | CC0 |
+| Jeff Sheldon 2014-11-18 (Unsplash Lj1S1 KD61k).jpg (`ma_q_18121L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Jeff_Sheldon_2014-11-18_(Unsplash_Lj1S1_KD61k).jpg) | Jeff Sheldon ugmonk | CC0 |
+| Hanging shirts and jackets (Unsplash).jpg (`ma_q_18122L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Hanging_shirts_and_jackets_(Unsplash).jpg) | Crew crew | CC0 |
+| Store Organization (Unsplash).jpg (`ma_q_18123L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Store_Organization_(Unsplash).jpg) | Clark Street Mercantile mercantile | CC0 |
+| Blazer Jackets on Rack (Unsplash).jpg (`ma_q_18124L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Blazer_Jackets_on_Rack_(Unsplash).jpg) | Igor Ovsyannykov igorovsyannykov | CC0 |
+| Outfit (Unsplash).jpg (`ma_q_18125L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Outfit_(Unsplash).jpg) | Toa Heftiba heftiba | CC0 |
+| Green latte cup and sunglasses (Unsplash).jpg (`ma_q_18126L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Green_latte_cup_and_sunglasses_(Unsplash).jpg) | Blubel blubel | CC0 |
+| STIL 2017-04-20 (Unsplash).jpg (`ma_q_18127L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:STIL_2017-04-20_(Unsplash).jpg) | STIL stilclassics | CC0 |
+| Hiking in Lacoste (Unsplash).jpg (`ma_q_18128L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Hiking_in_Lacoste_(Unsplash).jpg) | Andrew Milko a_m | CC0 |
+| Philadelphia retail space (Unsplash).jpg (`ma_q_18129L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Philadelphia_retail_space_(Unsplash).jpg) | Ashim D’Silva randomlies | CC0 |
+| Boat shoes and jeans (Unsplash).jpg (`ma_q_18130L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Boat_shoes_and_jeans_(Unsplash).jpg) | Damir Bosnjak damirphoto | CC0 |
+| Boutique Details (Unsplash).jpg (`ma_q_18131L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Boutique_Details_(Unsplash).jpg) | Clark Street Mercantile mercantile | CC0 |
+| Packing for a business trip (Unsplash).jpg (`ma_q_18132L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Packing_for_a_business_trip_(Unsplash).jpg) | Angelina Litvin linalitvina | CC0 |
+| Getting Preped (Unsplash).jpg (`ma_q_18133L`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Getting_Preped_(Unsplash).jpg) | Joseph Chan yulokchan | CC0 |
+| Duffel bag on the floor next to a chair (9XiN0r2NWSM).jpg (`ma_q_18107`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Duffel_bag_on_the_floor_next_to_a_chair_(9XiN0r2NWSM).jpg) | Erol Ahmed erol | CC0 |
+| Simple Sneakers (Unsplash).jpg (`ma_q_18113`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Simple_Sneakers_(Unsplash).jpg) | Manki Kim kimdonkey | CC0 |
+| Steve Halama 2017-02-02 (Unsplash).jpg (`ma_q_18116`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Steve_Halama_2017-02-02_(Unsplash).jpg) | Steve Halama steve3p_0 | CC0 |
+| Boutique Details (Unsplash).jpg (`ma_q_18131`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Boutique_Details_(Unsplash).jpg) | Clark Street Mercantile mercantile | CC0 |
