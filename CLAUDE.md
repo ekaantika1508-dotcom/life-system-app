@@ -312,3 +312,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner's wish (24 Dec 2026): what young people really wear now. Theme `now26`. Clothes, tags, patches (`ma_q_18000` to `18099`), cloth swatches (`ma_q_182xxs`) and tapes `n_*` (`data/tapes7.json`) are our own drawings; generator `/mnt/project-files/app/v2.82/` (`tex.py` cloth, `gar.js` cuts, `wr.py` wrinkles, `craft.js` tags, `tape.py`). New garments are made there, without brand marks.
 - Photos `ma_q_181xx`: CC0 photos from Wikimedia Commons, in `data/atlas33.json`. No faces, no readable brands: crop them away.
 - Groups `xgWear` (clothes of today) and `xgTag` (tags, receipts, patches). Look once a year whether the theme is still true to its name; a later year gets its own theme.
+
+## Pictures for the crafts (v2.83)
+- Owner's wish (24 Dec 2026): text alone does not teach a craft. Crochet, knitting, thread and fabric projects have a picture and an explanation for every step. `data/craft.json`: `t` = techniques `{key:[[de,en,id],[[picture,de,en,id]]]}`, `p` = projects `{key:[[picture,[techniques],de,en,id]]}`, one entry per step of `data/skills.json` (a new step needs one too). Pictures `data/craft/*.webp` (800 x 600), all drawn by us.
+- Generator `/mnt/project-files/app/v2.83/`: `yarn.py` (3D yarn), `cro.py` crochet, `kni.py` knitting, `tex.py` embroidery, mending, macrame, `cap.py` texts. Cream = what is already there, red = what happens now; right-handed; only numbers and measures in a picture, never words, so that it works in every language. Look at every picture at full size: over and under must be right.
+- When a picture changes, raise `?m=` in `pic83`, because the pictures are kept across releases.
+- Crochet terms: English = US terms, Indonesian "merenda", never "hakken" alone.
