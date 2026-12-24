@@ -314,7 +314,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Groups `xgWear` (clothes of today) and `xgTag` (tags, receipts, patches). Look once a year whether the theme is still true to its name; a later year gets its own theme.
 
 ## Pictures for the crafts (v2.83)
-- Owner's wish (24 Dec 2026): text alone does not teach a craft. Crochet, knitting, thread and fabric projects have a picture and an explanation for every step. `data/craft.json`: `t` = techniques `{key:[[de,en,id],[[picture,de,en,id]]]}`, `p` = projects `{key:[[picture,[techniques],de,en,id]]}`, one entry per step of `data/skills.json` (a new step needs one too). Pictures `data/craft/*.webp` (800 x 600), all drawn by us.
+- Owner's wish (24 Dec 2026): text alone does not teach a craft. Crochet, knitting, thread and fabric projects have a picture and an explanation for every step. `data/craft.json`: `t` = techniques `{key:[[de,en,id],[[picture,de,en,id]]]}`, `p` = projects `{key:[[picture,[techniques],de,en,id]]}`, one entry per step of `data/skills.json` (a new step needs one too). Pictures `data/craft/*.webp` (1000 x 750), all drawn by us.
 - Generator `/mnt/project-files/app/v2.83/`: `yarn.py` (3D yarn), `cro.py` crochet, `kni.py` knitting, `tex.py` embroidery, mending, macrame, `cap.py` texts. Cream = what is already there, red = what happens now; right-handed; only numbers and measures in a picture, never words, so that it works in every language. Look at every picture at full size: over and under must be right.
 - When a picture changes, raise `?m=` in `pic83`, because the pictures are kept across releases.
 - Crochet terms: English = US terms, Indonesian "merenda", never "hakken" alone.
@@ -329,3 +329,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Letters: `L` print on torn paper, `d` detail, `c` figure cut out with a paper rim, `v` oval, `m` stamp shape, `f` inside a real old frame. The colours of a painting are never changed, no text or person is added. A figure is cut out only when arms, hands and head are complete.
 - No nudes and no bared breast, no children in revealing clothes.
 - Groups `xgLady` (figures), `xgArt` (framed), `xgPst` (small stamps) are for paintings only.
+
+## Reading patterns, finer craft pictures (v2.86)
+- Owner's wish (24 Dec 2026): craft pictures finer and clearer, and an explanation of how to read a crochet or knitting book: this symbol, this code, this meaning. Part "How to read a pattern book" on `#skills` (`book86()`), texts `X86`, data `data/pattern.json`: `v` symbols (strokes, filled), `s` symbols `[key, picture, code de, US, UK, name de, en, id, meaning de, en, id]` for `h` and `k`, `a` abbreviations `[h/k/b/w, de, US, UK, meaning de, en, id]` (`w` = only for the typed line), `e` examples with chart geometry, `r` rules. Several spellings of a code are separated by ` / `.
+- Generator `/mnt/project-files/app/v2.86/`: `pat.py` (texts, symbols, charts), `sym.py` (pictures `y_*`), `yarn.py`, `cro.py`, `kni.py`, `tex.py` (all other pictures; they replace the v2.83 files).
+- Symbols follow the common international chart symbols, drawn by us; always say that the key in the person's own book decides. US and UK names differ (US dc = UK tr): never mix them. In Indonesian say "knit" and "purl", because books use "tusuk atas/bawah" both ways.
+- What a person types there is read on the device and not stored.
