@@ -10,7 +10,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Third-party code only with a free licence and its licence file next to it (PDF.js in `lib/pdfjs/`, Apache 2.0, loaded only when the PDF planner opens).
 
 ## Structure
-- Three worlds: PFLEGIORA Design (Journal, Planner, Scrapbook), PFLEGIORA Lernen (open to everyone: subjects, notes, books, focus; nursing parts by role: nursing = full, health/medical = partial, others = locked but visible with an explanation; can be hidden in Settings), PFLEGIORA App (settings, backup, guide, about).
+- Areas: PFLEGIORA Design (Journal, Planner, Scrapbook), PFLEGIORA Lernen (general, open to everyone: subjects, notes, books, exam preparation, knowledge library, focus; can be hidden in Settings), PFLEGIORA Pflege (nursing and healthcare roles only, see v2.81), PFLEGIORA App (settings, backup, guide, about).
 - Scrapbook style: trendy, colourful, elegant college look. Never childish/kindergarten.
 - Journal: classic and calm. Planner: all-in-one and essential.
 
@@ -302,3 +302,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner's wish (24 Dec 2026): many more German dishes. 52 added at the end of `data/recipes.json`. Source text and generator with checks (every ingredient marked once in de, en, id; same number of steps; unique name): `/mnt/project-files/app/v2.80/` (`r.txt`, `ing.txt`, `gen.py`). Add recipes there, never by hand in the JSON.
 - Allergen flags now also `k` = celery (celeriac, stock) and `u` = mustard (mustard, pickled gherkins, sausages). A new ingredient gets them when it usually contains them.
 - Sausages are always "poultry sausages (no pork)", because some poultry sausages contain pork fat or a pork casing.
+
+## PFLEGIORA Pflege, its own area (v2.81)
+- Owner's wish (24 Dec 2026): nursing content and general content are separate areas in the same app. Area key `pflege` in `AREAS`, `ANAV`, `AICO`, `AART`; views `pflege` (home), `pwords` (glossary, flashcards, quiz), `plib`, `exam`, `ptools`. Anything new about nursing goes there, never into Lernen.
+- `PFV()` = visible (`TIERX()>0`): nursing roles see everything, the health role glossary and tools. For everyone else it is out of menus, start page, search and tour; `#pflege` explains how it opens.
+- `PFM=1` while a page is drawn makes `tier()` 0, so Lernen, subjects and `d_learning` are always the general version; `PFM=2` takes the word parts out of the old Lernen page. A new wrapper around `V.learn` must stand before the v2.81 block.
