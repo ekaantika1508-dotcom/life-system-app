@@ -297,3 +297,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Theme `royal` (owner, 24 Dec 2026): real gowns of the 18th and 19th centuries. Pictures `ma_q_17xxx` in `data/atlas30-31.json`, tapes `z_*` (lace, dress silk) in `data/tapes6.json`, all from The Metropolitan Museum of Art, only objects with `isPublicDomain` (CC0). A letter at the end = another version (`g` gown cut out without the dummy, `L` photo on torn paper, `s` swatch).
 - A gown is cut out only when the dummy can be removed cleanly: no floating hands, no heads, no notches at the waist. Otherwise it stays a photo.
 - New sticker groups `xgShoe`, `xgJew`, `xgDress`; fans, chandeliers and swatches joined `xgFan`, `xgDesk`, `xgPaper`.
+
+## German classics (v2.80)
+- Owner's wish (24 Dec 2026): many more German dishes. 52 added at the end of `data/recipes.json`. Source text and generator with checks (every ingredient marked once in de, en, id; same number of steps; unique name): `/mnt/project-files/app/v2.80/` (`r.txt`, `ing.txt`, `gen.py`). Add recipes there, never by hand in the JSON.
+- Allergen flags now also `k` = celery (celeriac, stock) and `u` = mustard (mustard, pickled gherkins, sausages). A new ingredient gets them when it usually contains them.
+- Sausages are always "poultry sausages (no pork)", because some poultry sausages contain pork fat or a pork casing.
