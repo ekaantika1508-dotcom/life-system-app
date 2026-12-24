@@ -340,3 +340,6 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - All 22 projects on `#skills` have a picture and a short explanation (de, en, id) for every step. A new project needs both before the release. Pictures `data/craft/<letter>_<1-5>.webp` (1000 x 750): z mini-zine, n notebook, c corner bookmark, f pressed flowers, k calligraphy, s sketch, w watercolour, p photo walk, m stop motion, t touch typing, j jar, y T-shirt yarn, g gift wrap.
 - Generator `/mnt/project-files/app/v2.87/`: `kit.js` (small 3D studio on three.js, soft light, arrows, numbers), `paper.js`, `draw.js`, `photo.js`, `up.js` (one function per picture), `run.js FILE keys samples`, `cap.py` (texts). three.js is only used to draw the pictures, it is not part of the app.
 - Red = what is cut or done now. Only numbers and measures in a picture; on the keyboard only letters that sit in the same place in German and English layouts (no Y, Z).
+
+## Water without a limit (v2.88)
+- Owner's wish (25 Dec 2026): more than 8 glasses. `S.days[d].water` = glasses drunk (`wCount`, up to 99), `S.wg` = own daily goal (`wGoal`, 1 to 30, 8 at the start). `waterCard(day)` draws both. Never calculate with a fixed 8 and never call the goal a health recommendation.
