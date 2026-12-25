@@ -343,3 +343,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 
 ## Water without a limit (v2.88)
 - Owner's wish (25 Dec 2026): more than 8 glasses. `S.days[d].water` = glasses drunk (`wCount`, up to 99), `S.wg` = own daily goal (`wGoal`, 1 to 30, 8 at the start). `waterCard(day)` draws both. Never calculate with a fixed 8 and never call the goal a health recommendation.
+
+## Large nursing glossary (v2.89)
+- Owner's wish (25 Dec 2026): as many nursing terms as possible. The first 427 stay in `GL` in `index.html` (their German word is the key of `S.known`, their position the key in `data/glossary-langs.json`: never reorder or rename). Everything else is in `data/pgloss.json`: `o` = topic, source and explanation for the old terms, `w` = new terms `[topic, source, de, en, id, explanation de, en, id]`. `PG89.load()` adds them on `#pwords` and `#translate`; the word of the day uses the first 427 only (`GL0`).
+- Build it, never edit the JSON by hand: `/mnt/project-files/app/v2.89/` (`i*.txt` IQWiG, `g*.txt` gesund.bund.de, `words.txt` without explanation, `build.py` merges and reports duplicates). An explanation needs a source page that was really read, our own wording, 10 to 20 words, de/en/id, no doses. A life-threatening illness names the emergency number 112.
+- Sources: `i:` = gesundheitsinformation.de (IQWiG), `g:` = gesund.bund.de. New terms show the English word in the other eight languages. Topics `C89` (13 keys), chosen topic `S.glc`; flashcards and quiz follow it.
