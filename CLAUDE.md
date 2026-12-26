@@ -365,3 +365,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Safety notes belong in the recipe: candlenuts and green beans are never eaten raw, cassava is boiled thoroughly, keluak only ready-treated, rhubarb without leaves, matjes is matured raw.
 - Counted ingredients need their singular and plural in `W` (`noun()`) in de and en, in id with the counting word (butir, lembar, siung).
 - The list of countries shows the number of dishes.
+
+## More glossary explanations (v2.93)
+- 330 more terms of `data/pgloss.json` have an explanation (1,047 of 1,518). Texts `a1.txt` to `a4.txt`, finder `f.py`/`q.py` (searches the pages that were read) and check `chk.py` (compares each explanation with its source page) in `/mnt/project-files/app/v2.93/`. Next explanations go on from there, after the build of v2.89.
+- Still without explanation: everyday sentences (not needed), abbreviations that already carry their meaning, and ward words that neither IQWiG nor gesund.bund.de explains (for example Spätdienst, Kinästhetik, Barthel-Index). Do not fill them from memory: find an official page first.
