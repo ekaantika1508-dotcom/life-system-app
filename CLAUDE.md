@@ -369,3 +369,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 ## More glossary explanations (v2.93)
 - 330 more terms of `data/pgloss.json` have an explanation (1,047 of 1,518). Texts `a1.txt` to `a4.txt`, finder `f.py`/`q.py` (searches the pages that were read) and check `chk.py` (compares each explanation with its source page) in `/mnt/project-files/app/v2.93/`. Next explanations go on from there, after the build of v2.89.
 - Still without explanation: everyday sentences (not needed), abbreviations that already carry their meaning, and ward words that neither IQWiG nor gesund.bund.de explains (for example Spätdienst, Kinästhetik, Barthel-Index). Do not fill them from memory: find an official page first.
+
+## A thousand recipes in stages (v2.94)
+- Owner's wish (26 Dec 2026): 1,000 new recipes, only from Germany and Indonesia, cakes above all. Released in stages from v2.94.0 (216 so far, 481 recipes in all). No pork, no alcohol, also no fermented cassava or fermented rice (tape), because they contain a little alcohol.
+- Compact source in `/mnt/project-files/app/v2.94/`: `r_de*.txt`, `r_id*.txt` (recipes), `macros.txt` (sentences that come back in all three languages), `ing.txt` (new ingredients with price row), `gen.py` (builds and checks: every ingredient marked once per language, no duplicate name, known allergens), `kb.py` (KBBI word check), `apply.py`. The waiting time in the head line is in MINUTES.
+- Never by hand in the JSON. After each stage open every new recipe in de, en and id at phone and desktop size.
