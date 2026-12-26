@@ -359,3 +359,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - An example (`data-crstart`, also "Surprise me") opens through `OPEN91` as a draft in `S.crd` (this device only, in `DEV`, never in `crData().projects`). `upd` = 0 means not changed. Leaving it in any way shows `#ask91`: save, leave without saving, keep editing. A changed draft survives closing the app and is asked about at the next start; an unchanged one disappears. Empty new pages (`data-crnew`) are saved at once.
 - Code that looks for the open project uses `proj()`, which also finds the draft.
 - Folders: `crData().fold` `[{id,n}]` for own (also empty) folders, `p.folder` = name. Removing a folder never deletes scrapbooks. Deletions can be undone from the toast.
+
+## 100 more dishes from Indonesia and Germany (v2.92)
+- Owner's wish (26 Dec 2026). 60 Indonesian and 40 German dishes at the end of `data/recipes.json` (265 in all). Source texts and checker: `/mnt/project-files/app/v2.92/` (`r1.txt`, `r2.txt` Indonesia, `r3.txt`, `r4.txt` Germany, `ing.txt`, `gen.py`). Add recipes there, never by hand in the JSON.
+- Safety notes belong in the recipe: candlenuts and green beans are never eaten raw, cassava is boiled thoroughly, keluak only ready-treated, rhubarb without leaves, matjes is matured raw.
+- Counted ingredients need their singular and plural in `W` (`noun()`) in de and en, in id with the counting word (butir, lembar, siung).
+- The list of countries shows the number of dishes.
