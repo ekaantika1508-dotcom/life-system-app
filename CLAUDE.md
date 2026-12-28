@@ -464,3 +464,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner (28 Dec 2026): the tapes of a theme must show what its name says; colour alone is not enough. Every theme has three motif tapes `mt_<theme>_0..2` in `data/tapes11.json` and `tapes12.json` (light row, dark row, small pattern), made from the theme's own cut-outs. Under Tape, "Recommended for this theme" holds only these and tapes made for that theme (`OWN42`); everything matched by colour stands in the second list "Colours that go with it" (`tgTone`).
 - Generator `/mnt/project-files/app/v3.9.1/`: `ex.py` (cut-outs), `sheet.py` (numbers), `pick.txt` (which pieces, chosen by eye), `tape.py`. A new theme needs a line in `pick.txt`; look at every tape before the release.
 - Under Sticker the group of the theme itself (`at_<theme>`) stands first, then the recommendations, then the papers in its colours.
+
+## Softer flights in the room (v3.9.2)
+- Owner (29 Dec 2026): going from the room into a page must be really smooth. Flights have 54 pictures at 60 per second; camera path in `pv60.py` (place and view both come to rest without a kink), pictures in between `warp5.py` (five moods of a place at once), places of the clocks in every second picture (`POS.fl`, 28 entries). Raise `?m=` in `vid` when a film changes. Generator `/mnt/project-files/app/v3.9.2/`.
+- `FLY` moves only `transform` and `opacity` (no `clip-path`: Safari repaints it). The page is built under the film while it is nearly still, then the film fades out. Keep it that way: no view transition after a flight.
+- The wall calendar carries no year any more (`noyear.py` took it out of the finished pictures; in `room.py` leave out the text for the next rendering).
