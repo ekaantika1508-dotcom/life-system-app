@@ -474,3 +474,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner's wish (28 Dec 2026): in Lernen people choose a plant, sow it, and it grows with what they learn. View `#plant`, card `#l43` at the top of `#learn` (block "v3.10"). `S.lpl` = plant now `{k,d,b,m,s}` (kind, day, learned before, growth, step last seen), `S.L.lgar` = greenhouse.
 - `learned()` adds up all kinds of learning; a new learning tool must be added there. `NEED` = growth for each of the eight steps. The plant never withers, shrinks or reminds: watering is only a kind gesture.
 - Pictures `data/look/g/<kind><0-7>.webp` (600 x 800, transparent), our own, generator `/mnt/project-files/app/v3.10/` (`grow.py`, `growh.py`). A new plant needs eight pictures, an entry at the END of `P43` and a name in 11 languages; raise `?m=` in `src` when a picture changes.
+
+## Language course in both directions (v3.11)
+- Owner's wish (28 Dec 2026): the course also works the other way round, German for people who speak Indonesian (or English). `S.me.ind` = 0 no, 1 Indonesian, 2 German, 3 both; `S.cdr` = the direction that is open; `DR()` = 0 Indonesian, 1 German; `KD44('idn')` = key of the progress (`gdn`, `gdw` ... for German), flashcards `S.gcc`. `INDOX()` is true for 1 to 3.
+- `data/de-path.json`: 12 stages, same form as `data/indo-path.json`, words `[de, id, en, note id, note en, all forms]`. The forms are needed because nouns carry their article and verbs their endings. Sources `a1.txt` to `a3.txt` and checker `mk.py` in `/mnt/project-files/app/v3.11/`; new stages go to the END. Explanations only in Indonesian or English (`S.gdl`).
+- Texts of the direction: `D44`, 11 languages. Any new text about the course must fit both directions.
