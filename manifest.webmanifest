@@ -3,7 +3,7 @@
   "short_name": "Life System",
   "description": "One system. Every part of life. Planner for study, work, shifts, money, wellbeing, home and family.",
   "id": "./",
-  "start_url": "./#dashboard",
+  "start_url": "./#hub",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",

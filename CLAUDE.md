@@ -409,7 +409,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 
 ## The room (v3.3)
 - Owner's wish (28 Dec 2026): the whole app, also going to other menus, is interactive and 3D, more beautiful than the examples on social media; a live clock in the room, and the light follows it; every object fits its function (alarm clock = timer, radio = music, laptop = channels). Ideas from others only, never their designs.
-- `ROOM33()` is the hero of Home in the look `atelier`, and stands below the day card in the other looks. The picture with the vase (`HERO30`) is then inside `#day30`. The cards of the areas are in the closed list `.al33`.
+- `ROOM33()` is the hero of Home in every look (v3.6). The picture of the look (`HERO30`) is inside `#day30`. The cards of the areas are in the closed list `.al33`.
 - Pictures `data/look/r/<mood>.webp`, flights `<mood>-<place>.mp4` (20 pictures, 25 per second, 960 x 600), moods `MO` = minute of the day at which each starts; in the last half hour the next one is mixed in. `POS` (written by the build from `rf/pos.json`) = places of the objects, and place and size of both clocks in every picture of a flight: `[x, y, radius...]`, 0 to 1. After any change to the scene or the camera render everything again and build again.
 - The faces of the clocks have no hands in the picture: the app draws them (`.ck33`). While the focus timer runs, the alarm clock shows the time that is left.
 - `FLY` plays the flight as a layer over the page and then opens the link. Without the video it zooms into the still picture; with `prefers-reduced-motion` the link opens at once. Videos are fetched as blobs, because Safari does not play videos from the service worker cache.
@@ -431,3 +431,14 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Example pages of a theme stand in a row that turns in 3D (`.cf37`); a tap on a page at the side brings it to the front first. `S.fd.cfall` = show all. Snap points are own elements (`.sn37`), because transformed cards would snap off centre. Pages are drawn by `DRAWLT` only when they are near the front.
 - Everything also works with the keyboard and with `prefers-reduced-motion`.
 - The course stays the LAST guide step: its video is now number 28. New steps go in front of it.
+
+## Letters, goal photo, moving air (v3.6)
+- Owner sent examples (28 Dec 2026): a planner that writes back, savings with a picture. View `#letter` (texts `T38`, code block "v3.6"), linked from Journal and Week; the card `.te38` on Home shows only on Sunday and Monday, or when a sealed letter is due.
+- Weekly letter: `facts(week)` adds up the notes of seven days, `say()` turns them into fixed sentences `[one, many]`. What is empty is left out and never mentioned; a quiet week gets a kind sentence. No AI, no advice, no comparison with other weeks. The letter is not stored: `S.ltr` = newest week that was opened.
+- Letters to later: `S.L.flet` `{id,t,dt,mk,op}` (opens on `dt`, written on `mk`, opened on `op`). The text of a closed letter must never appear on the page.
+- Goal photo: `S.L.savg` `[{id,ph,h}]` (one photo, encrypted like the others, in sync and backup), name `S.f.savName`. Colour rises with saved / goal.
+- Room: `data/look/r/sway.png` (red = leaves, green = curtain, made by `sway.py` from `day.webp`; make it again after any new rendering). The air moves for 45 s after the last touch and only while the room is visible; slow devices leave it out.
+- `COUNT38()` counts `.big` numbers up once when a page opens; the final text is always the original one.
+- Dark mode: cards are translucent over a soft light in the accent colour. No blur filters, they cost battery.
+- The course video is now number 29. Files: `/mnt/project-files/app/v3.6/`.
+- Owner (28 Dec 2026): the interactive room is the FIRST thing one sees when the app opens, in every look. Nothing may stand above it on Home; the picture of the look is inside `#day30`. A start of the installed app with `#dashboard` (old installations) opens Home.
