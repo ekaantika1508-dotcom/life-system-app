@@ -4020,3 +4020,463 @@ Paintings and picture frames marked as public domain and released under CC0 by T
 | Ogee frame (`tape oi_f3`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/461357) | Maker not recorded, ca. 1720–30 (?) | CC0 |
 | Cassetta frame (`tape oi_f4`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/461189) | Unknown, 1880–1900; made in style of early 17th century | CC0 |
 | Cassetta frame (`tape oi_f5`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/460341) | Maker not recorded, 1900–1910 (style early 18th century) | CC0 |
+
+## Added in v2.99.0 (`atlas36.json` to `atlas38.json`, `tapes9.json`)
+
+Works marked as public domain and released under CC0 by The Metropolitan Museum of Art (Open Access). PFLEGIORA only cropped them, cut an object out along its outline, gave them a torn or perforated paper edge, or took a strip as a tape. The colours of the works are unchanged. The letter at the end marks the version: `L` print, `d` detail, `c` cut out, `m` stamp shape. The museum does not endorse this app.
+
+| Work | From | Source | Artist | Licence |
+|---|---|---|---|---|
+| Storm below Mount Fuji (Sanka no haku u), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20000L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36492) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Fujimigahara in Owari Province (Bishū Fujimigahara), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20001L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56787) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Noboto Bay (Noboto no ura), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20002L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56216) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Banana Garden at Nakashima (Nakashima shōen), from the series Eight Views of the Ryūkyū Islands (Ryūkyū hakkei) (`ma_q_20003L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/49935) | Katsushika Hokusai, ca. 1832 | CC0 |
+| The Sacred Spring at Jōgaku (Jōgaku reisen), from the series Eight Views of the Ryūkyū Islands (Ryūkyū hakkei) (`ma_q_20004L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/49937) | Katsushika Hokusai, ca. 1832 | CC0 |
+| Pines and Waves at Ryūtō (Ryūtō shōtō), from the series Eight Views of the Ryūkyū Islands (Ryūkyū hakkei) (`ma_q_20005L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/49941) | Katsushika Hokusai, ca. 1832 | CC0 |
+| Cherry Blossoms at Yoshino (Yoshino), from the series Snow, Moon, and Flowers (Setsugekka) (`ma_q_20006L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56138) | Katsushika Hokusai, ca. 1833 | CC0 |
+| The Lake at Hakone in Sagami Province (Sōshū Hakone kosui), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20007L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36498) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Shichirigahama in Sagami Province (Sōshū Shichirigahama), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20008L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36496) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Nakahara in Sagami Province (Sōshū Nakahara), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20009L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56384) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Under the Wave off Kanagawa (Kanagawa oki nami ura), or The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20010L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/39799) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Snow on the Sumida River (Sumida), from the series, Snow, Moon, and Flowers (Setsugekka) (`ma_q_20011L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/44981) | Katsushika Hokusai, ca. 1833 | CC0 |
+| Twilight Moon at Ryōgoku Bridge (`ma_q_20012L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/45294) | Utagawa Hiroshige,  | CC0 |
+| Evening Snow at Kanbara, from the series "Fifty-three Stations of the Tōkaidō" (`ma_q_20013L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56915) | Utagawa Hiroshige, ca. 1833–34 | CC0 |
+| Kinryūsan Temple at Asakusa, from the series "One Hundred Famous Views of Edo" (`ma_q_20014L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56689) | Utagawa Hiroshige, 1856 | CC0 |
+| “Azuma Bridge from Komagatadō Temple,” from the series One Hundred Famous Views of Edo (Meisho Edo hyakkei, Komagatadō Azumabashi) (`ma_q_20015L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/37282) | Utagawa Hiroshige, 1857 | CC0 |
+| Spring Rain at Tsuchiyama, from the series Fifty-three Stations of the Tōkaidō (`ma_q_20016L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36971) | Utagawa Hiroshige, 1834–35 | CC0 |
+| Sudden Shower over Shin-Ōhashi Bridge and Atake (Ōhashi Atake no yūdachi), from the series One Hundred Famous Views of Edo (Meisho Edo hyakkei) (`ma_q_20017L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/55433) | Utagawa Hiroshige, 1857 | CC0 |
+| Okabe (`ma_q_20018L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/37027) | Utagawa Hiroshige, ca. 1842 | CC0 |
+| Night Rain at Karasaki, from the series Eight Views of Ōmi (Ōmi hakkei no uchi) (`ma_q_20019L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36531) | Utagawa Hiroshige, ca. 1835 | CC0 |
+| Nihon bashi (`ma_q_20020L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/37195) | Utagawa Hiroshige, ca. 1848–49 | CC0 |
+| Pine Tree at Karasaki (`ma_q_20021L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56411) | Utagawa Hiroshige, 1857 | CC0 |
+| Hakone; Kosui (`ma_q_20022L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36932) | Utagawa Hiroshige, ca. 1833–34 | CC0 |
+| Dye House at Konya-cho, Kanda (`ma_q_20023L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56692) | Utagawa Hiroshige, 1857 | CC0 |
+| Goyu, Tabibito Ryujo (`ma_q_20024L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36957) | Utagawa Hiroshige, ca. 1833–34 | CC0 |
+| New Year's Eve Foxfires at the Changing Tree, Ōji (`ma_q_20025L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/55553) | Utagawa Hiroshige, ca. 1857 | CC0 |
+| Evening Cherries on Gotem Yama (`ma_q_20026L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36510) | Utagawa Hiroshige, 1830 | CC0 |
+| Haneda Rakugan (`ma_q_20027L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36512) | Utagawa Hiroshige, ca. 1835 | CC0 |
+| Cherry Blossoms at Arashiyama, from the series Famous Places of Kyōto (`ma_q_20028L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36515) | Utagawa Hiroshige, ca. 1834 | CC0 |
+| Yase no Sato (`ma_q_20029L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36516) | Utagawa Hiroshige, ca. 1834 | CC0 |
+| Yodogawa (`ma_q_20030L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36517) | Utagawa Hiroshige, ca. 1834 | CC0 |
+| Taira no Kiyomori's Spectral Vision (`ma_q_20031L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/45283) | Utagawa Hiroshige, ca. 1845 | CC0 |
+| Under the Wave off Kanagawa (Kanagawa oki nami ura), or The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20010d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/39799) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Fujimigahara in Owari Province (Bishū Fujimigahara), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20001d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56787) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Storm below Mount Fuji (Sanka no haku u), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20000d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36492) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Pine Tree at Karasaki (`ma_q_20021d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56411) | Utagawa Hiroshige, 1857 | CC0 |
+| Twilight Moon at Ryōgoku Bridge (`ma_q_20012d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/45294) | Utagawa Hiroshige,  | CC0 |
+| Hakone; Kosui (`ma_q_20022d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36932) | Utagawa Hiroshige, ca. 1833–34 | CC0 |
+| Banana Garden at Nakashima (Nakashima shōen), from the series Eight Views of the Ryūkyū Islands (Ryūkyū hakkei) (`ma_q_20003d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/49935) | Katsushika Hokusai, ca. 1832 | CC0 |
+| Under the Wave off Kanagawa (Kanagawa oki nami ura), or The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20010m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/39799) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Storm below Mount Fuji (Sanka no haku u), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20000m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36492) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Fujimigahara in Owari Province (Bishū Fujimigahara), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20001m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56787) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Noboto Bay (Noboto no ura), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20002m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56216) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| The Lake at Hakone in Sagami Province (Sōshū Hakone kosui), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`ma_q_20007m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36498) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Evening Snow at Kanbara, from the series "Fifty-three Stations of the Tōkaidō" (`ma_q_20013m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56915) | Utagawa Hiroshige, ca. 1833–34 | CC0 |
+| Kinryūsan Temple at Asakusa, from the series "One Hundred Famous Views of Edo" (`ma_q_20014m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56689) | Utagawa Hiroshige, 1856 | CC0 |
+| Spring Rain at Tsuchiyama, from the series Fifty-three Stations of the Tōkaidō (`ma_q_20016m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36971) | Utagawa Hiroshige, 1834–35 | CC0 |
+| Okabe (`ma_q_20018m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/37027) | Utagawa Hiroshige, ca. 1842 | CC0 |
+| Hakone; Kosui (`ma_q_20022m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36932) | Utagawa Hiroshige, ca. 1833–34 | CC0 |
+| Haneda Rakugan (`ma_q_20027m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36512) | Utagawa Hiroshige, ca. 1835 | CC0 |
+| New Year's Eve Foxfires at the Changing Tree, Ōji (`ma_q_20025m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/55553) | Utagawa Hiroshige, ca. 1857 | CC0 |
+| Rooster, Hen and Chicken with Spiderwort (`ma_q_20032c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/54305) | Katsushika Hokusai, ca. 1832 | CC0 |
+| Two Women in a Storm (`ma_q_20033c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56791) | Suzuki Harunobu, 1764–72 | CC0 |
+| A Peacock Perched on a Maple Tree (`ma_q_20034c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36741) | Utagawa Hiroshige, ca. 1833 | CC0 |
+| Mallard Ducks and Snow-covered Reeds (`ma_q_20035c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/45023) | Utagawa Hiroshige, ca. 1843 | CC0 |
+| Swallows and Budding Wild Cherry (`ma_q_20036c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56944) | Utagawa Hiroshige, ca. 1835 | CC0 |
+| A Black-Naped Oriole on a Stem of Rose Mallow (`ma_q_20037c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56796) | Utagawa Hiroshige, ca. 1834 | CC0 |
+| Red Dragonfly (Akatonbo); Locust (Inago), from the Picture Book of Crawling Creatures (Ehon mushi erami) (`ma_q_20038c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/37291) | Kitagawa Utamaro, 1788 | CC0 |
+| Netsuke (`ma_q_20039c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/59071) | Maker not recorded, 18th century | CC0 |
+| Inrō with Ducks on Swirls (`ma_q_20040c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/58463) | Tōyō, second half 19th century | CC0 |
+| Inrō with floating fans (`ma_q_20041c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/58588) | Maker not recorded, first half 19th century | CC0 |
+| Case (Inrō) with Lion and Peonies (`ma_q_20042c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/39677) | Maker not recorded, 17th century | CC0 |
+| Case (Inrō) with Design of Butterflies (`ma_q_20043c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/58714) | Maker not recorded, 19th century | CC0 |
+| Inrō with Butterflies and Pampas Grass (`ma_q_20044c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/58479) | Maker not recorded, mid-19th century | CC0 |
+| Case (Inrō) with Design of Poppies (`ma_q_20045c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/58698) | Maker not recorded,  | CC0 |
+| Inrō with Fox's Wedding (Kitsune no yomeiri) (`ma_q_20046c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/58862) | Maker not recorded, late 18th–early 19th century | CC0 |
+| Tiered Box (Jūbako) with Design of Boats and Plovers (`ma_q_20047c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/40491) | Shibata Zeshin, second half of the 19th century | CC0 |
+| O-daiko (`ma_q_20048c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/501802) | Kodenji Hayashi, ca. 1873 | CC0 |
+| Plate decorated with Japanese Kakiemon-inspired scene with twisted dragon (`ma_q_20049c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/784510) | Chelsea Porcelain Manufactory, ca. 1752, probably Raised Anchor Period | CC0 |
+| Teapot (`ma_q_20050c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/208369) | Chelsea Porcelain Manufactory, ca. 1752–55 | CC0 |
+| Jar with Chrysanthemums and Rocks (`ma_q_20051c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/52260) | Maker not recorded, 18th century | CC0 |
+| Ewer with Strap Handle and Floral Decoration (`ma_q_20052c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/49318) | Maker not recorded, ca. 1680 | CC0 |
+| Dish with flowers and birds (`ma_q_20053c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/208302) | Maker not recorded, 18th century | CC0 |
+| Figure of a Standing Beauty (`ma_q_20054c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/50339) | Maker not recorded, ca. 1670–90 | CC0 |
+| Dish with Dutch Landscape (Deshima Island or View of Scheveningen) (`ma_q_20055c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/49418) | Maker not recorded, early 18th century | CC0 |
+| Teapot (`ma_q_20056c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/687439) | Saint-Cloud factory, ca. 1720–30 | CC0 |
+| Figure of a Standing Beauty (`ma_q_20057c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/49314) | Maker not recorded, ca. 1670–90 | CC0 |
+| Plate with Geese and Waves (`ma_q_20058c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/49395) | Maker not recorded, ca. 1700 | CC0 |
+| Figure of a Seated Beauty (`ma_q_20059c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/50195) | Maker not recorded, ca. 1670–90 | CC0 |
+| Plateau (`ma_q_20060c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/194429) | Maker not recorded, ca. 1750 | CC0 |
+| Hexagonal jar with Flower and Bird Decoration (one of a pair) (`ma_q_20061c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/63953) | Maker not recorded, late 17th century | CC0 |
+| Dish with Design of Court Lady by the Gate of a Shinto Shrine (`ma_q_20062c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/62860) | Maker not recorded, 1650–60s | CC0 |
+| "ThreeTypes of Reeds," Folio from a De Materia Medica (`ma_q_20063L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/825639) | Maker not recorded, ca. 1595 | CC0 |
+| " A Lion", Folio from a Dispersed Nuzhatnama-i ‘Ala’i of Shahmardan ibn Abi’l Khayr (`ma_q_20064L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446295) | Shamardan ibn Abi 'l Khayr, early 17th century | CC0 |
+| Tile (`ma_q_20065L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/443102) | Maker not recorded, 19th century | CC0 |
+| Tile (`ma_q_20066L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447243) | Maker not recorded, 18th century | CC0 |
+| Tile (`ma_q_20067L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447247) | Maker not recorded, second half 17th century | CC0 |
+| Tile (`ma_q_20068L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447249) | Maker not recorded, 19th century | CC0 |
+| Tile (`ma_q_20069L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451476) | Maker not recorded, 13th century | CC0 |
+| Tile (`ma_q_20070L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/454708) | Maker not recorded, 18th century | CC0 |
+| Tile Panel (`ma_q_20071L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/454361) | Maker not recorded, late 13th–14th century | CC0 |
+| Shahnama (Book of Kings) of Firdausi (`ma_q_20072L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446551) | Abu'l Qasim Firdausi, 1074–79 AH/1663–69 CE | CC0 |
+| "Khusrau Parviz before his Father Hurmuzd (?)", Folio from a Shahnama (Book of Kings) (`ma_q_20073L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447304) | Abu'l Qasim Firdausi, ca. 1430–40 | CC0 |
+| "Rustam Captures Rakhsh", Folio from a Shahnama (Book of Kings) (`ma_q_20074L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447299) | Abu'l Qasim Firdausi, mid-15th century | CC0 |
+| "Kai Kavus Attempts to Fly to Heaven", Folio from a Shahnama (Book of Kings) (`ma_q_20075L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447298) | Abu'l Qasim Firdausi, mid-15th century | CC0 |
+| Tile Panel (`ma_q_20076L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447013) | Maker not recorded, second half 16th century | CC0 |
+| Tile Panel (`ma_q_20077L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447014) | Maker not recorded, second half 16th century | CC0 |
+| Tile Panel (`ma_q_20078L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447015) | Maker not recorded, second half 16th century | CC0 |
+| Tile Panel with Wavy-vine Design (`ma_q_20079L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447608) | Maker not recorded, 16th–17th century | CC0 |
+| Pictorial Carpet (`ma_q_20080L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451894) | Maker not recorded, 17th century | CC0 |
+| Silk Kashan Carpet (`ma_q_20081L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451470) | Maker not recorded, 16th century | CC0 |
+| Silk Animal Carpet (`ma_q_20082L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446642) | Maker not recorded, second half 16th century | CC0 |
+| Carpet (`ma_q_20083L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/453358) | Maker not recorded, late 18th century | CC0 |
+| Tile (`ma_q_20067d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447247) | Maker not recorded, second half 17th century | CC0 |
+| Tile Panel (`ma_q_20076d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447013) | Maker not recorded, second half 16th century | CC0 |
+| Tile Panel (`ma_q_20077d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447014) | Maker not recorded, second half 16th century | CC0 |
+| Tile Panel (`ma_q_20078d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447015) | Maker not recorded, second half 16th century | CC0 |
+| Tile Panel with Wavy-vine Design (`ma_q_20079d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447608) | Maker not recorded, 16th–17th century | CC0 |
+| Silk Kashan Carpet (`ma_q_20081d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451470) | Maker not recorded, 16th century | CC0 |
+| Silk Animal Carpet (`ma_q_20082d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446642) | Maker not recorded, second half 16th century | CC0 |
+| Carpet (`ma_q_20083d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/453358) | Maker not recorded, late 18th century | CC0 |
+| Tile (`ma_q_20067m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447247) | Maker not recorded, second half 17th century | CC0 |
+| Tile (`ma_q_20066m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447243) | Maker not recorded, 18th century | CC0 |
+| Tile (`ma_q_20065m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/443102) | Maker not recorded, 19th century | CC0 |
+| Shahnama (Book of Kings) of Firdausi (`ma_q_20072m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446551) | Abu'l Qasim Firdausi, 1074–79 AH/1663–69 CE | CC0 |
+| "Rustam Captures Rakhsh", Folio from a Shahnama (Book of Kings) (`ma_q_20074m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447299) | Abu'l Qasim Firdausi, mid-15th century | CC0 |
+| Tile Panel (`ma_q_20071m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/454361) | Maker not recorded, late 13th–14th century | CC0 |
+| Tile Panel with Wavy-vine Design (`ma_q_20079m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447608) | Maker not recorded, 16th–17th century | CC0 |
+| Silk Kashan Carpet (`ma_q_20081m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451470) | Maker not recorded, 16th century | CC0 |
+| "Kai Kavus Attempts to Fly to Heaven", Folio from a Shahnama (Book of Kings) (`ma_q_20075m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447298) | Abu'l Qasim Firdausi, mid-15th century | CC0 |
+| Dish with Split-Leaf Palmette Design (`ma_q_20084c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451844) | Maker not recorded, ca. 1625–50 | CC0 |
+| Iznik Ceramic Dish (`ma_q_20085c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/934485) | Maker not recorded, 16th century | CC0 |
+| Dish (`ma_q_20086c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/207535) | Joseph-Théodore Deck, ca. 1870 | CC0 |
+| Plate (`ma_q_20087c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/207883) | Zsolnay, ca. 1880 | CC0 |
+| Dish with Peacock Design (`ma_q_20088c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451800) | Maker not recorded, early 17th century | CC0 |
+| Dish Depicting Two Birds among Flowering Plants (`ma_q_20089c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451490) | Maker not recorded, ca. 1575–90 | CC0 |
+| Dish (`ma_q_20090c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/444879) | Maker not recorded, last quarter 16th century | CC0 |
+| Bottle (`ma_q_20091c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451840) | Maker not recorded, second quarter 16th century | CC0 |
+| Dish with Sailing-ship Design (`ma_q_20092c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451838) | Maker not recorded, ca. 1600 | CC0 |
+| Ewer (`ma_q_20093c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451338) | Maker not recorded, last quarter 16th century | CC0 |
+| Dish with Bird, Rabbit, and Quadruped Design (`ma_q_20094c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/452946) | Maker not recorded, last quarter 16th century | CC0 |
+| Dish with Sailing-Ship Design (`ma_q_20095c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451835) | Maker not recorded, 17th century | CC0 |
+| "Bleu de Deck" bowl (`ma_q_20096c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/208147) | Joseph-Théodore Deck, ca. 1870–80 | CC0 |
+| Blue-ground Ewer with Floral, Tiger-stripe and 'Cintamani' Designs (`ma_q_20097c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/444876) | Maker not recorded, ca. 1580–85 | CC0 |
+| Dish (`ma_q_20098c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/444877) | Maker not recorded, early 17th century | CC0 |
+| Dish (`ma_q_20099c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/444878) | Maker not recorded, late 16th century | CC0 |
+| Dish (`ma_q_20100c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/444882) | Maker not recorded, first half 17th century | CC0 |
+| Star-Shaped Tile (`ma_q_20101c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/450436) | Maker not recorded, 13th–14th century | CC0 |
+| Star-Shaped Tile (`ma_q_20102c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/445275) | Maker not recorded, ca. 1300 | CC0 |
+| Star-Shaped Tile (`ma_q_20103c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/450439) | Maker not recorded, 13th–14th century | CC0 |
+| Star-Shaped Tile (`ma_q_20104c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/450429) | Maker not recorded, 13th–14th century | CC0 |
+| Twelve-Pointed Star-Shaped Tile (`ma_q_20105c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446971) | Maker not recorded, dated 846 AH/1442–43 CE | CC0 |
+| Tile (`ma_q_20106c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446096) | Maker not recorded, 18th century | CC0 |
+| Tile (`ma_q_20107c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446876) | Maker not recorded, 13th century | CC0 |
+| Tile with Floral and Cloud-band Design (`ma_q_20108c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/444897) | Maker not recorded, ca. 1578 | CC0 |
+| Candlestick in Imitation of Metalwork Form (`ma_q_20109c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451832) | Maker not recorded, mid-16th century | CC0 |
+| Detail of a Griffin, Tomb of Khety (`ma_q_20110L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544543) | Nina de Garis Davies, ca. 2140–1991 B.C. | CC0 |
+| Detail of a Desert Animal, Tomb of Khnumhotep (`ma_q_20111L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544546) | Nina de Garis Davies, ca. 1897–1878 B.C. | CC0 |
+| Detail of a Wild Feline, Tomb of Khnumhotep (`ma_q_20112L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544547) | Nina de Garis Davies, ca. 1897–1878 B.C. | CC0 |
+| Detail of a Fish, Tomb of Khnumhotep (`ma_q_20113L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544549) | Nina de Garis Davies, ca. 1897–1878 B.C. | CC0 |
+| Detail of a Ram, Tomb of Khnumhotep (`ma_q_20114L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544551) | Nina de Garis Davies, ca. 1897–1878 B.C. | CC0 |
+| Detail of a Bird, Tomb of Khnumhotep (`ma_q_20115L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544552) | Nina de Garis Davies, ca. 1897–1878 B.C. | CC0 |
+| Fishing and Fowling, Tomb of Ipuy (`ma_q_20116L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/547713) | Nina de Garis Davies, ca. 1290–1224 BCE | CC0 |
+| Thutmose I and His Mother Seniseneb (`ma_q_20117L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544561) | Nina de Garis Davies, 1925; original ca. 1473–1458 BCE | CC0 |
+| Queen Nefertari Playing Senet (`ma_q_20118L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548355) | Nina de Garis Davies, original ca. 1290–1224 BCE | CC0 |
+| A Barber at Work and Men Waiting Their Turn (`ma_q_20119L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/557688) | Nina de Garis Davies, 1922; original ca. 1427–1396 BCE | CC0 |
+| Amenhotep III and his Mother, Mutemwia, in a Kiosk (`ma_q_20120L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/557768) | Nina de Garis Davies, 1914; original ca. 1386–1347 BCE | CC0 |
+| Laden Donkeys and Ploughing, Tomb of Djar (`ma_q_20121L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544542) | Nina de Garis Davies, ca. 2060–2010 B.C. | CC0 |
+| Netting Birds, Tomb of Khnumhotep (`ma_q_20122L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544550) | Nina de Garis Davies, ca. 1897–1878 B.C. | CC0 |
+| Hunting Scene, Tomb of Ineni (`ma_q_20123L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544557) | Nina de Garis Davies, 1929; original ca. 1525–1425 BCE | CC0 |
+| Ibex, Tomb of Amenhotep (`ma_q_20124L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544567) | Nina de Garis Davies, 1926; original ca. 1473–1458 BCE | CC0 |
+| Hounds from Nubia, Tomb of Rekhmire (`ma_q_20125L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544612) | Nina de Garis Davies, ca. 1479–1425 BCE | CC0 |
+| Nubians with a Giraffe and a Monkey, Tomb of Rekhmire (`ma_q_20126L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544613) | Nina de Garis Davies, ca. 1479–1396 BCE | CC0 |
+| Pounding Meal, Tomb of Rekhmire (`ma_q_20127L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544620) | Nina de Garis Davies, ca. 1479–1396 BCE | CC0 |
+| Facsimile, Siptah (KV 47) (`ma_q_20128L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/566408) | E. Harold Jones, 1909–1910; original ca. 1188 BCE | CC0 |
+| Facsimile of a falcon protecting the king (`ma_q_20129L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544560) | Charles K. Wilkinson, ca. 1473–1458 BCE | CC0 |
+| Facsimile Painting of Geese, Tomb of Nefermaat and Itet (`ma_q_20130L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544531) | Charles K. Wilkinson, ca. 2575–2551 BCE | CC0 |
+| Facsimile: Scene of Fish Preparation and Net Making (`ma_q_20131L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544568) | Norman de Garis Davies, 1926; original ca. 1473–1458 BCE | CC0 |
+| Sennedjem and Iineferti in the Fields of Iaru (`ma_q_20132L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548354) | Charles K. Wilkinson, 1922; original ca. 1300–1224 BCE | CC0 |
+| Flying Ducks (`ma_q_20133L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/566617) | William J. Palmer-Jones, ca. 1386–1347 BCE | CC0 |
+| Offerings of a Chariot and Horse, Tomb of Userhat (`ma_q_20134L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/557687) | Charles K. Wilkinson, 1922; original ca. 1427–1396 BCE | CC0 |
+| Journey to Abydos, Tomb of Pairy (`ma_q_20135L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/557765) | Charles K. Wilkinson, ca. 1386–1347 BCE | CC0 |
+| Hunting from a Chariot, Tomb of Userhat (`ma_q_20136L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548561) | Charles K. Wilkinson, 1922; original ca. 1427–1396 BCE | CC0 |
+| Geese and Ducks (`ma_q_20137L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544588) | Hugh R. Hopgood, 1914–1916; original ca. 1473–1458 BCE | CC0 |
+| Boat Carrying Captives from Nubia, Tomb of Huy (`ma_q_20138L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/557784) | Charles K. Wilkinson, 1922–1923; original ca. 1347–1318 BCE | CC0 |
+| Offerings, Tomb of Nebamun (`ma_q_20139L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544571) | Charles K. Wilkinson, ca. 1473–1458 BCE | CC0 |
+| Man Before a False Door, Tomb of Nebamun (`ma_q_20140L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544572) | Charles K. Wilkinson, ca. 1473–1458 BCE | CC0 |
+| Eight Ceiling Patterns, Tomb of Nebamun and Ipuky (`ma_q_20141L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548580) | Nina de Garis Davies, ca. 1386–1330 BCE | CC0 |
+| Nebamun Receiving Wine (`ma_q_20142L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548520) | Nina de Garis Davies, 1916; original ca. 1386–1330 BCE | CC0 |
+| Ceiling Pattern, Tomb of Qenamun (`ma_q_20143L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548305) | Nina de Garis Davies, ca. 1479–1396 BCE | CC0 |
+| Ceiling Decoration (`ma_q_20144L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544554) | Charles K. Wilkinson, 1924; original ca. 1550–1525 BCE | CC0 |
+| Flying Ducks (`ma_q_20133d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/566617) | William J. Palmer-Jones, ca. 1386–1347 BCE | CC0 |
+| Ceiling Pattern, Tomb of Qenamun (`ma_q_20143d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548305) | Nina de Garis Davies, ca. 1479–1396 BCE | CC0 |
+| Queen Nefertari Playing Senet (`ma_q_20118d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548355) | Nina de Garis Davies, original ca. 1290–1224 BCE | CC0 |
+| Offerings, Tomb of Nebamun (`ma_q_20139d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544571) | Charles K. Wilkinson, ca. 1473–1458 BCE | CC0 |
+| Facsimile, Siptah (KV 47) (`ma_q_20128d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/566408) | E. Harold Jones, 1909–1910; original ca. 1188 BCE | CC0 |
+| Geese and Ducks (`ma_q_20137d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544588) | Hugh R. Hopgood, 1914–1916; original ca. 1473–1458 BCE | CC0 |
+| A Barber at Work and Men Waiting Their Turn (`ma_q_20119d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/557688) | Nina de Garis Davies, 1922; original ca. 1427–1396 BCE | CC0 |
+| Detail of a Bird, Tomb of Khnumhotep (`ma_q_20115m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544552) | Nina de Garis Davies, ca. 1897–1878 B.C. | CC0 |
+| Flying Ducks (`ma_q_20133m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/566617) | William J. Palmer-Jones, ca. 1386–1347 BCE | CC0 |
+| Queen Nefertari Playing Senet (`ma_q_20118m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548355) | Nina de Garis Davies, original ca. 1290–1224 BCE | CC0 |
+| Journey to Abydos, Tomb of Pairy (`ma_q_20135m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/557765) | Charles K. Wilkinson, ca. 1386–1347 BCE | CC0 |
+| Hounds from Nubia, Tomb of Rekhmire (`ma_q_20125m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544612) | Nina de Garis Davies, ca. 1479–1425 BCE | CC0 |
+| Geese and Ducks (`ma_q_20137m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544588) | Hugh R. Hopgood, 1914–1916; original ca. 1473–1458 BCE | CC0 |
+| Offerings, Tomb of Nebamun (`ma_q_20139m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544571) | Charles K. Wilkinson, ca. 1473–1458 BCE | CC0 |
+| Facsimile, Siptah (KV 47) (`ma_q_20128m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/566408) | E. Harold Jones, 1909–1910; original ca. 1188 BCE | CC0 |
+| Detail of a Wild Feline, Tomb of Khnumhotep (`ma_q_20112m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544547) | Nina de Garis Davies, ca. 1897–1878 B.C. | CC0 |
+| Boat Carrying Captives from Nubia, Tomb of Huy (`ma_q_20138m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/557784) | Charles K. Wilkinson, 1922–1923; original ca. 1347–1318 BCE | CC0 |
+| Faience bowl (`ma_q_20145c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/259249) | Maker not recorded, 332–30 BCE | CC0 |
+| Faience Ribbed Jar (`ma_q_20146c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/329959) | Maker not recorded, ca. 1550–1080 BCE | CC0 |
+| Two-Handled Amphora (`ma_q_20147c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/329850) | Maker not recorded, 30 BCE–364 CE | CC0 |
+| Sphinx of Amenhotep III, possibly from a Model of a Temple (`ma_q_20148c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544498) | Maker not recorded, ca. 1386–1347 BCE | CC0 |
+| Faience Lekythos (`ma_q_20149c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/546251) | Maker not recorded, late 4th–2nd century BCE | CC0 |
+| Faience bowl (`ma_q_20150c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/243958) | Maker not recorded, 13th–12th century BCE | CC0 |
+| Faience bowl (`ma_q_20151c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/243953) | Maker not recorded, 13th–12th century BCE | CC0 |
+| Faience Udjat eye amulet (`ma_q_20152c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/243794) | Maker not recorded, 1st century CE | CC0 |
+| Broad Collar of Wah (`ma_q_20153c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544321) | Maker not recorded, ca. 1981–1975 B.C. | CC0 |
+| Faience band ring (`ma_q_20154c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/243808) | Maker not recorded, 1060–900 BCE | CC0 |
+| Egyptian Revival demi-parure (`ma_q_20155c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/682823) | Carlo Giuliano, ca. 1865 | CC0 |
+| Snake bracelet (`ma_q_20156c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/547710) | Maker not recorded, 1st century CE | CC0 |
+| Gold ring set with an emerald (`ma_q_20157c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/253536) | Maker not recorded, ca. 330–300 BCE | CC0 |
+| Hippopotamus ("William") (`ma_q_20158c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544227) | Maker not recorded, ca. 1961–1878 B.C. | CC0 |
+| Hippopotamus figurine (`ma_q_20159c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/546462) | Maker not recorded, ca. 1981–1640 B.C. | CC0 |
+| Hippopotamus figurine (`ma_q_20160c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/545565) | Maker not recorded, ca. 1981–1640 B.C. | CC0 |
+| Durbar of Emperor Akbar Shah II (`ma_q_20161L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/825637) | Maker not recorded, 1820–30 | CC0 |
+| Prince and Ladies in a Garden (`ma_q_20162L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/454049) | Nidha Mal, mid-18th century | CC0 |
+| Equestrian Portrait of a Nobleman (`ma_q_20163L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/65003) | Maker not recorded, ca. 1710–20 | CC0 |
+| Maharana Amar Singh II Riding a Jodhpur Horse (`ma_q_20164L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/64891) | Stipple Master, ca. 1700–1710 | CC0 |
+| Botanical Painting: Dianthus (`ma_q_20165L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/838375) | Maker not recorded, ca. 1630 | CC0 |
+| Botanical Painting: Composite Flower (`ma_q_20166L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/838376) | Maker not recorded, ca. 1630 | CC0 |
+| The House of Bijapur (`ma_q_20167L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/453183) | Kamal Muhammad, ca. 1680 | CC0 |
+| Two Pigeons (`ma_q_20168L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/825596) | Maker not recorded, ca. 1650 | CC0 |
+| Birds in a Landscape (`ma_q_20169L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/452745) | Maker not recorded, mid-18th century | CC0 |
+| Lady Musician Playing a Sitar (`ma_q_20170L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/37873) | Maker not recorded, ca. 1800 | CC0 |
+| The Rajah Starting on a Hunt (`ma_q_20171L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/13171) | Edwin Lord Weeks, ca. 1895 | CC0 |
+| Maharana Jagat Singh II in a wedding procession (`ma_q_20172L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/948754) | Unidentified artist, 1738–40 | CC0 |
+| Maharana Amar Singh II with Ladies of the Zenana outside the Picture Hall at Rajnagar (`ma_q_20173L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/39894) | Stipple Master, ca. 1707–8 | CC0 |
+| Jhujhar Singh on Horseback (`ma_q_20174L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/65002) | Dalchand, ca. 1720–30 | CC0 |
+| Maharaja Baghji with Courtiers and His Infant Son (`ma_q_20175L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/73259) | Ala Bagas, ca. 1750 | CC0 |
+| Maharana Raj Singh II receiving courtiers in the Chinese Picture Hall at Udaipur Palace (`ma_q_20176L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/948753) | Raghunath, son of Maluk Chand, 1754 | CC0 |
+| A Prince Hunting Boars with His Retinue (`ma_q_20177L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/38041) | Maker not recorded, late 18th–early 19th century | CC0 |
+| Bishen Singh as a Young Man (`ma_q_20178L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/37913) | Maker not recorded, ca. 1780 | CC0 |
+| Escapade at Night: (`ma_q_20179L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/73261) | Chokha, ca. 1800–10 | CC0 |
+| Fortified City of Ranthambhor (`ma_q_20180L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/38043) | Bagta, ca. 1810–18 | CC0 |
+| Melancholy Courtesan (`ma_q_20181L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/38012) | Maker not recorded, ca. 1750 | CC0 |
+| Palampore (`ma_q_20182L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/854573) | Maker not recorded, ca. 1700–1800 | CC0 |
+| Bed Cover (Palampore) (`ma_q_20183L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/453160) | Maker not recorded, 18th century | CC0 |
+| Branches and Vines Quilt (`ma_q_20184L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/625591) | Ernestine Eberhardt Zaumseil, ca. 1875 | CC0 |
+| Hanging or Bed Cover (`ma_q_20185L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447821) | Maker not recorded, late 18th century | CC0 |
+| Chand Bibi Hawking with Attendants in a Landscape (`ma_q_20186L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/453975) | Maker not recorded, ca. 1700 | CC0 |
+| Sultan Muhammad 'Adil Shah and Ikhlas Khan Riding an Elephant (`ma_q_20187L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/454814) | Haidar 'Ali, ca. 1645 | CC0 |
+| Panel from a Tent Lining (`ma_q_20188L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/457755) | Maker not recorded, 1725–50 | CC0 |
+| Textile Fragment (`ma_q_20189L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/448525) | Maker not recorded, 16th–17th century | CC0 |
+| Curtain panel, blue-resist textile (`ma_q_20190L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/13797) | Maker not recorded, ca. 1725–75 | CC0 |
+| Textile Fragment with a Repeating Pattern of Interlocked Tulips and Poppies (`ma_q_20191L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/453195) | Maker not recorded, ca. 1628–58 | CC0 |
+| Floral Brocade (`ma_q_20192L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451487) | Maker not recorded, late 17th–early 18th century | CC0 |
+| Palampore (`ma_q_20193L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/448178) | Maker not recorded, late 18th century | CC0 |
+| Textile Fragment (`ma_q_20194L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/448524) | Maker not recorded, 16th century | CC0 |
+| Equestrian Portrait of Maharana Bhim Singh (`ma_q_20195L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/73260) | Ghasi, ca. 1825 | CC0 |
+| A troupe of acrobats performing daring feats (`ma_q_20196L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/909647) | Maker not recorded, 1781–85 | CC0 |
+| "The Court of Ravana", Folio from a Ramayana (`ma_q_20197L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/454358) | Maker not recorded, ca. 1605 | CC0 |
+| Hanging or Bed Cover (`ma_q_20185d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447821) | Maker not recorded, late 18th century | CC0 |
+| Bed Cover (Palampore) (`ma_q_20183d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/453160) | Maker not recorded, 18th century | CC0 |
+| Branches and Vines Quilt (`ma_q_20184d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/625591) | Ernestine Eberhardt Zaumseil, ca. 1875 | CC0 |
+| Palampore (`ma_q_20182d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/854573) | Maker not recorded, ca. 1700–1800 | CC0 |
+| The Rajah Starting on a Hunt (`ma_q_20171d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/13171) | Edwin Lord Weeks, ca. 1895 | CC0 |
+| Maharana Amar Singh II with Ladies of the Zenana outside the Picture Hall at Rajnagar (`ma_q_20173d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/39894) | Stipple Master, ca. 1707–8 | CC0 |
+| Sultan Muhammad 'Adil Shah and Ikhlas Khan Riding an Elephant (`ma_q_20187d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/454814) | Haidar 'Ali, ca. 1645 | CC0 |
+| Panel from a Tent Lining (`ma_q_20188d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/457755) | Maker not recorded, 1725–50 | CC0 |
+| Botanical Painting: Dianthus (`ma_q_20165m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/838375) | Maker not recorded, ca. 1630 | CC0 |
+| Botanical Painting: Composite Flower (`ma_q_20166m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/838376) | Maker not recorded, ca. 1630 | CC0 |
+| Two Pigeons (`ma_q_20168m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/825596) | Maker not recorded, ca. 1650 | CC0 |
+| Sultan Muhammad 'Adil Shah and Ikhlas Khan Riding an Elephant (`ma_q_20187m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/454814) | Haidar 'Ali, ca. 1645 | CC0 |
+| Melancholy Courtesan (`ma_q_20181m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/38012) | Maker not recorded, ca. 1750 | CC0 |
+| Bishen Singh as a Young Man (`ma_q_20178m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/37913) | Maker not recorded, ca. 1780 | CC0 |
+| Equestrian Portrait of a Nobleman (`ma_q_20163m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/65003) | Maker not recorded, ca. 1710–20 | CC0 |
+| Maharaja Baghji with Courtiers and His Infant Son (`ma_q_20175m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/73259) | Ala Bagas, ca. 1750 | CC0 |
+| Maharana Amar Singh II Riding a Jodhpur Horse (`ma_q_20164m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/64891) | Stipple Master, ca. 1700–1710 | CC0 |
+| Maharana Raj Singh II receiving courtiers in the Chinese Picture Hall at Udaipur Palace (`ma_q_20176m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/948753) | Raghunath, son of Maluk Chand, 1754 | CC0 |
+| Bed Cover (Palampore) (`ma_q_20183m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/453160) | Maker not recorded, 18th century | CC0 |
+| Man's Robe (Jama) with Poppies (`ma_q_20198c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/448247) | Maker not recorded, 17th century | CC0 |
+| Teapot (`ma_q_20199c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/207534) | Maker not recorded, rock crystal ca. 1700, mounts ca. 1720 | CC0 |
+| Necklace (`ma_q_20200c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446763) | Maker not recorded, 18th–19th century | CC0 |
+| Necklace (`ma_q_20201c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446765) | Maker not recorded, 18th–19th century | CC0 |
+| Ornament (`ma_q_20202c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446775) | Maker not recorded, 19th century | CC0 |
+| Pendant (`ma_q_20203c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446797) | Maker not recorded, 19th century | CC0 |
+| Turban Ornament (`ma_q_20204c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/444659) | Maker not recorded, 19th century | CC0 |
+| Headdress Ornament (`ma_q_20205c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/782093) | Maker not recorded, 19th century | CC0 |
+| Fish-Shaped Box (`ma_q_20206c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447091) | Maker not recorded, 19th century | CC0 |
+| Huqqa Base with Wheel-Cut Decoration (`ma_q_20207c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/38638) | Maker not recorded, early 19th century | CC0 |
+| Base for a Water Pipe (Huqqa) with Irises (`ma_q_20208c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/453243) | Maker not recorded, late 17th century | CC0 |
+| Pan Box in the Shape of a Duck (`ma_q_20209c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/39492) | Maker not recorded, ca. 1700 | CC0 |
+| Earrings (`ma_q_20210c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/141669) | Maker not recorded, probably 19th century | CC0 |
+| Earrings (`ma_q_20211c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/124296) | Maker not recorded, ca. 1810 | CC0 |
+| Earrings (`ma_q_20212c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/90262) | Maker not recorded, early 19th century | CC0 |
+| Earrings (`ma_q_20213c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/90263) | Maker not recorded, early 19th century | CC0 |
+| Earring, One of a Pair (`ma_q_20214c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446793) | Maker not recorded, 19th century | CC0 |
+| Footed Bowl and Plate (`ma_q_20215c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/454013) | Maker not recorded, first half 18th century | CC0 |
+| Pendant (`ma_q_20216c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447021) | Maker not recorded, 18th–19th century | CC0 |
+| Bracelet (`ma_q_20217c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446722) | Maker not recorded, 18th–19th century | CC0 |
+| Bracelet (Kada) (`ma_q_20218c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446745) | Maker not recorded, 19th century | CC0 |
+| Bracelet with Lion Hinges (`ma_q_20219c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447083) | Maker not recorded, 19th century | CC0 |
+| Fruit (or Pomegranate) (`ma_q_20220L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/365338) | William Morris, ca. 1866 | CC0 |
+| Jasmine (`ma_q_20221L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/383485) | William Morris, 1872 | CC0 |
+| Larkspur (`ma_q_20222L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384021) | William Morris, 1875 | CC0 |
+| Willow Bough (`ma_q_20223L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384022) | William Morris, 1887 | CC0 |
+| Daisy (`ma_q_20224L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384017) | William Morris, 1864 | CC0 |
+| Marigold (`ma_q_20225L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384018) | William Morris, 1875 | CC0 |
+| Pink and Rose (`ma_q_20226L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/337071) | William Morris, ca. 1890 | CC0 |
+| Trellis (`ma_q_20227L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384020) | William Morris, 1864 | CC0 |
+| Bird (`ma_q_20228L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/221485) | William Morris, designed 1878 | CC0 |
+| Wild Tulip (`ma_q_20229L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/375808) | William Morris, 1884 | CC0 |
+| Kennet (`ma_q_20230L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/221482) | William Morris, design registered October 18, 1883 | CC0 |
+| "Flower Garden" (`ma_q_20231L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/221483) | William Morris, designed 1879 | CC0 |
+| Violet and Columbine (`ma_q_20232L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/221486) | William Morris, design registered 1883 | CC0 |
+| "Peacock and Dragon" (`ma_q_20233L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/222347) | William Morris, designed 1878 | CC0 |
+| Curtain (`ma_q_20234L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/14944) | William Morris, ca. 1882 | CC0 |
+| Holland Park carpet (`ma_q_20235L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/222094) | William Morris, late 19th century | CC0 |
+| Honeysuckle (`ma_q_20236L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/222341) | William Morris, design registered 1876, printed 1876–77 | CC0 |
+| Panel of floral embroidery (`ma_q_20237L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/229381) | William Morris, ca. 1875–80 | CC0 |
+| Goody Two Shoes' Picture Book (`ma_q_20238L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/337788) | Walter Crane, 1874–76 | CC0 |
+| Beauty and the Beast (`ma_q_20239L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/348106) | Walter Crane, ca. 1901 | CC0 |
+| Valentine (`ma_q_20240L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/765289) | Walter Crane, 1876 | CC0 |
+| Valentine (`ma_q_20241L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/765291) | Walter Crane, 1876 | CC0 |
+| Valentine (`ma_q_20242L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/767102) | Walter Crane, 1876 | CC0 |
+| Tile (`ma_q_20243L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/14326) | American Encaustic Tile Company, ca. 1891 | CC0 |
+| Tile (`ma_q_20244L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/207966) | Minton(s), ca. 1875 | CC0 |
+| Tile (`ma_q_20245L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/232206) | Christopher Dresser, ca. 1875 | CC0 |
+| An apple, grapes and a hazelnut on a mossy bank (`ma_q_20246L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/420452) | William Henry Hunt, 1830–64 | CC0 |
+| Flower study (`ma_q_20247L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/395536) | John Jessop Hardwick, 1866 | CC0 |
+| Plums (`ma_q_20248L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/11096) | John William Hill, 1870 | CC0 |
+| The Palisades (`ma_q_20249L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/12953) | John William Hill, ca. 1870 | CC0 |
+| Chair seat cover (`ma_q_20250L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/222111) | Maker not recorded, 1725–50 | CC0 |
+| Panel for a skirt or petticoat (`ma_q_20251L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/238682) | Maker not recorded, 1690–1710 | CC0 |
+| Bedcover (`ma_q_20252L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/229248) | Maker not recorded, early 18th century | CC0 |
+| Trellis (`ma_q_20227d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384020) | William Morris, 1864 | CC0 |
+| Daisy (`ma_q_20224d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384017) | William Morris, 1864 | CC0 |
+| Pink and Rose (`ma_q_20226d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/337071) | William Morris, ca. 1890 | CC0 |
+| Honeysuckle (`ma_q_20236d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/222341) | William Morris, design registered 1876, printed 1876–77 | CC0 |
+| Panel of floral embroidery (`ma_q_20237d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/229381) | William Morris, ca. 1875–80 | CC0 |
+| Beauty and the Beast (`ma_q_20239d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/348106) | Walter Crane, ca. 1901 | CC0 |
+| Fruit (or Pomegranate) (`ma_q_20220d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/365338) | William Morris, ca. 1866 | CC0 |
+| Holland Park carpet (`ma_q_20235d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/222094) | William Morris, late 19th century | CC0 |
+| Trellis (`ma_q_20227m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384020) | William Morris, 1864 | CC0 |
+| Daisy (`ma_q_20224m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384017) | William Morris, 1864 | CC0 |
+| Jasmine (`ma_q_20221m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/383485) | William Morris, 1872 | CC0 |
+| Beauty and the Beast (`ma_q_20239m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/348106) | Walter Crane, ca. 1901 | CC0 |
+| Valentine (`ma_q_20241m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/765291) | Walter Crane, 1876 | CC0 |
+| Tile (`ma_q_20244m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/207966) | Minton(s), ca. 1875 | CC0 |
+| An apple, grapes and a hazelnut on a mossy bank (`ma_q_20246m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/420452) | William Henry Hunt, 1830–64 | CC0 |
+| Flower study (`ma_q_20247m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/395536) | John Jessop Hardwick, 1866 | CC0 |
+| Plums (`ma_q_20248m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/11096) | John William Hill, 1870 | CC0 |
+| Marigold (`ma_q_20225m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384018) | William Morris, 1875 | CC0 |
+| Tile (`ma_q_20243m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/14326) | American Encaustic Tile Company, ca. 1891 | CC0 |
+| Charger (`ma_q_20253c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/487663) | William De Morgan, 1882–88 | CC0 |
+| Dish (`ma_q_20254c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/20270) | The Art Crafts Shop, ca. 1904 | CC0 |
+| Vase (`ma_q_20255c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/9335) | Grueby Faience Company, 1899–1910 | CC0 |
+| Vase (`ma_q_20256c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/19839) | Grueby Pottery, ca. 1898–1909 | CC0 |
+| Vase (`ma_q_20257c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/19891) | Grueby Pottery, ca. 1901 | CC0 |
+| Vase (`ma_q_20258c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/19892) | Grueby Pottery, ca. 1899–1909 | CC0 |
+| Vase (`ma_q_20259c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/19978) | Grueby Pottery, ca. 1898–1909 | CC0 |
+| Vase (`ma_q_20260c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/19979) | Grueby Pottery, ca. 1898–1909 | CC0 |
+| Vase (`ma_q_20261c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/716903) | Artus Van Briggle, 1903 | CC0 |
+| Vase (`ma_q_20262c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/9318) | John Bennett, 1878 | CC0 |
+| Vase (`ma_q_20263c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/19910) | Newcomb Pottery, 1902 | CC0 |
+| Vase (`ma_q_20264c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/20148) | George E. Ohr, ca. 1897–1900 | CC0 |
+| Tazza (`ma_q_20265c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/658724) | Augustus Welby Northmore Pugin, ca. 1850 | CC0 |
+| Brooch in the form of a dove on an olive branch (`ma_q_20266c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/682822) | Sir Edward Burne-Jones, ca. 1895 | CC0 |
+| Vase (`ma_q_20267c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/9400) | Louis C. Tiffany, 1893–96 | CC0 |
+| Vase (`ma_q_20268c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/9401) | Louis C. Tiffany, 1893–96 | CC0 |
+| A Cat Curled Up, Sleeping (`ma_q_20269L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/334638) | Edouard Manet, 1861 | CC0 |
+| Study of a Sleeping Cat (`ma_q_20270L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/626174) | Jan Miel, mid-17th century | CC0 |
+| The Favorite Cat (`ma_q_20271L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/357184) | Nathaniel Currier, 1838–48 | CC0 |
+| Lady with a Dog (`ma_q_20272L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10246) | Mather Brown, 1786 | CC0 |
+| A Limier Briquet Hound (`ma_q_20273L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/435704) | Rosa Bonheur, ca. 1856 | CC0 |
+| A Deerhound (`ma_q_20274L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/782306) | Sir Edwin Henry Landseer, 1826 | CC0 |
+| Field Spaniel, from the Dogs of the World series for Old Judge Cigarettes (`ma_q_20275L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/400501) | Goodwin & Company, 1890 | CC0 |
+| Cocker Spaniel, from the Dogs of the World series for Old Judge Cigarettes (`ma_q_20276L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/400509) | Goodwin & Company, 1890 | CC0 |
+| Toy Spaniel, from the Dogs of the World series for Old Judge Cigarettes (`ma_q_20277L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/400504) | Goodwin & Company, 1890 | CC0 |
+| Water Spaniel, from the Dogs of the World series for Old Judge Cigarettes (`ma_q_20278L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/405166) | Goodwin & Company, 1890 | CC0 |
+| My Little White Kitties – Into Mischief (`ma_q_20279L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/366514) | Currier & Ives, 1857–71 | CC0 |
+| Pussy's Return (`ma_q_20280L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/366513) | Currier & Ives, 1868–78 | CC0 |
+| Cat and Flowers (`ma_q_20281L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/375951) | Edouard Manet, 1869 | CC0 |
+| Greyhound (`ma_q_20282L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/649438) | Moriz Jung, 1912 | CC0 |
+| Greyhound (`ma_q_20283L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/649437) | Moriz Jung, 1912 | CC0 |
+| Greyhound (`ma_q_20284L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/649436) | Moriz Jung, 1912 | CC0 |
+| Greyhound, from the Dogs of the World series for Old Judge Cigarettes (`ma_q_20285L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/400510) | Goodwin & Company, 1890 | CC0 |
+| Persian Greyhound, from the Dogs of the World series for Old Judge Cigarettes (`ma_q_20286L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/405169) | Goodwin & Company, 1890 | CC0 |
+| Pet Pug, from the Household Pets series (N194) issued by Wm. S. Kimball & Co. (`ma_q_20287L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/712774) | William S. Kimball & Company, 1891 | CC0 |
+| Pug, from the Dogs of the World series for Old Judge Cigarettes (`ma_q_20288L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/405154) | Goodwin & Company, 1890 | CC0 |
+| Poodle, from the Dogs of the World series for Old Judge Cigarettes (`ma_q_20289L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/400498) | Goodwin & Company, 1890 | CC0 |
+| Poodle (`ma_q_20290L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/649435) | Moriz Jung, 1912 | CC0 |
+| Dreaming Cat (`ma_q_20291L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/752008) | Hōzōbō Shinkai, mid-17th century | CC0 |
+| My Little White Kitties – Into Mischief (`ma_q_20279d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/366514) | Currier & Ives, 1857–71 | CC0 |
+| Pussy's Return (`ma_q_20280d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/366513) | Currier & Ives, 1868–78 | CC0 |
+| The Favorite Cat (`ma_q_20271d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/357184) | Nathaniel Currier, 1838–48 | CC0 |
+| Lady with a Dog (`ma_q_20272d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10246) | Mather Brown, 1786 | CC0 |
+| Greyhound (`ma_q_20284d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/649436) | Moriz Jung, 1912 | CC0 |
+| The Favorite Cat (`ma_q_20271m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/357184) | Nathaniel Currier, 1838–48 | CC0 |
+| My Little White Kitties – Into Mischief (`ma_q_20279m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/366514) | Currier & Ives, 1857–71 | CC0 |
+| Pussy's Return (`ma_q_20280m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/366513) | Currier & Ives, 1868–78 | CC0 |
+| Greyhound (`ma_q_20282m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/649438) | Moriz Jung, 1912 | CC0 |
+| Greyhound (`ma_q_20284m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/649436) | Moriz Jung, 1912 | CC0 |
+| A Limier Briquet Hound (`ma_q_20273m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/435704) | Rosa Bonheur, ca. 1856 | CC0 |
+| A Deerhound (`ma_q_20274m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/782306) | Sir Edwin Henry Landseer, 1826 | CC0 |
+| Lady with a Dog (`ma_q_20272m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/10246) | Mather Brown, 1786 | CC0 |
+| Pug, from the Dogs of the World series for Old Judge Cigarettes (`ma_q_20288m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/405154) | Goodwin & Company, 1890 | CC0 |
+| Pet Pug, from the Household Pets series (N194) issued by Wm. S. Kimball & Co. (`ma_q_20287m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/712774) | William S. Kimball & Company, 1891 | CC0 |
+| Cat and Flowers (`ma_q_20281m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/375951) | Edouard Manet, 1869 | CC0 |
+| Toy Spaniel, from the Dogs of the World series for Old Judge Cigarettes (`ma_q_20277m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/400504) | Goodwin & Company, 1890 | CC0 |
+| Bonbonnière with King Charles Spaniel (`ma_q_20292c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/893696) | Maker not recorded, ca. 1775 | CC0 |
+| Pair of spaniels (`ma_q_20293c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/206567) | Maker not recorded, ca. 1830–50 | CC0 |
+| Cat Amulet (`ma_q_20294c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/560634) | Maker not recorded, 664–30 BCE | CC0 |
+| Cat (`ma_q_20295c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/570749) | Maker not recorded, 664–30 BCE | CC0 |
+| Cat (`ma_q_20296c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/570737) | Maker not recorded, 664–30 BCE | CC0 |
+| Cat (`ma_q_20297c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/570740) | Maker not recorded, 664–30 BCE | CC0 |
+| Cat Statuette intended to contain a mummified cat (`ma_q_20298c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544118) | Maker not recorded, 332–30 BCE | CC0 |
+| Dog (`ma_q_20299c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/203393) | Chelsea Porcelain Manufactory, late 19th–early 20th century | CC0 |
+| Dog (`ma_q_20300c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/204213) | Maker not recorded, second half 18th century | CC0 |
+| Model of a Dog (`ma_q_20301c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/57156) | Maker not recorded, late 17th century | CC0 |
+| Spotted Feline Bottle (`ma_q_20302c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/309447) | Maker not recorded, 4th–7th century | CC0 |
+| Seated cat (`ma_q_20303c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/203583) | Derby Porcelain Manufactory, ca. 1760 | CC0 |
+| Miniature seal in the form of a cat (`ma_q_20304c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/202556) | Chelsea Porcelain Manufactory, 1753–58 | CC0 |
+| Cat (`ma_q_20305c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/203392) | Saint James's Factory, ca. 1755 | CC0 |
+| Snuffbox in the form of a cat (`ma_q_20306c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/207219) | Meissen Manufactory, ca. 1745 | CC0 |
+| Bonbonnière in the form of a tabby cat (`ma_q_20307c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/893672) | Maker not recorded, ca. 1770–80 | CC0 |
+| Cat (`ma_q_20308c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/191965) | Maker not recorded, ca. 1780 | CC0 |
+| Cat (`ma_q_20309c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/197494) | Maker not recorded, ca. 1745 | CC0 |
+| Cat (`ma_q_20310c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/199447) | Whieldon type, ca. 1750 | CC0 |
+| Standing poodle (`ma_q_20311c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/6640) | United States Pottery Company, 1849–58 | CC0 |
+| Poodle (`ma_q_20312c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/6641) | United States Pottery Company, 1849–58 | CC0 |
+| Snuffbox (`ma_q_20313c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/206586) | Meissen Manufactory, ca. 1760 | CC0 |
+| Under the Wave off Kanagawa (Kanagawa oki nami ura), or The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`tape wo_wave`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/39799) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Storm below Mount Fuji (Sanka no haku u), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) (`tape wo_fuji`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36492) | Katsushika Hokusai, ca. 1830–32 | CC0 |
+| Cherry Blossoms at Yoshino (Yoshino), from the series Snow, Moon, and Flowers (Setsugekka) (`tape wo_pink`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/56138) | Katsushika Hokusai, ca. 1833 | CC0 |
+| Sudden Shower over Shin-Ōhashi Bridge and Atake (Ōhashi Atake no yūdachi), from the series One Hundred Famous Views of Edo (Meisho Edo hyakkei) (`tape wo_rain`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/55433) | Utagawa Hiroshige, 1857 | CC0 |
+| Evening Cherries on Gotem Yama (`tape wo_dusk`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/36510) | Utagawa Hiroshige, 1830 | CC0 |
+| Tile Panel with Wavy-vine Design (`tape wo_blue`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447608) | Maker not recorded, 16th–17th century | CC0 |
+| Tile Panel (`tape wo_sprig`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447013) | Maker not recorded, second half 16th century | CC0 |
+| Tile Panel (`tape wo_star`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/454361) | Maker not recorded, late 13th–14th century | CC0 |
+| Tile Panel (`tape wo_rust`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447015) | Maker not recorded, second half 16th century | CC0 |
+| Silk Animal Carpet (`tape wo_rug`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/446642) | Maker not recorded, second half 16th century | CC0 |
+| Ceiling Pattern, Tomb of Qenamun (`tape wo_shell`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548305) | Nina de Garis Davies, ca. 1479–1396 BCE | CC0 |
+| Ceiling Pattern, Tomb of Qenamun (`tape wo_spiral`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548305) | Nina de Garis Davies, ca. 1479–1396 BCE | CC0 |
+| Eight Ceiling Patterns, Tomb of Nebamun and Ipuky (`tape wo_geo`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548580) | Nina de Garis Davies, ca. 1386–1330 BCE | CC0 |
+| Eight Ceiling Patterns, Tomb of Nebamun and Ipuky (`tape wo_geo2`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/548580) | Nina de Garis Davies, ca. 1386–1330 BCE | CC0 |
+| Ceiling Decoration (`tape wo_diam`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544554) | Charles K. Wilkinson, 1924; original ca. 1550–1525 BCE | CC0 |
+| Detail of a Fish, Tomb of Khnumhotep (`tape wo_fish`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/544549) | Nina de Garis Davies, ca. 1897–1878 B.C. | CC0 |
+| Branches and Vines Quilt (`tape wo_vine`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/625591) | Ernestine Eberhardt Zaumseil, ca. 1875 | CC0 |
+| Floral Brocade (`tape wo_brocade`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/451487) | Maker not recorded, late 17th–early 18th century | CC0 |
+| Panel from a Tent Lining (`tape wo_bloom`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/457755) | Maker not recorded, 1725–50 | CC0 |
+| Textile Fragment (`tape wo_red`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/448525) | Maker not recorded, 16th–17th century | CC0 |
+| Hanging or Bed Cover (`tape wo_cream`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/447821) | Maker not recorded, late 18th century | CC0 |
+| Willow Bough (`tape wo_willow`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384022) | William Morris, 1887 | CC0 |
+| Daisy (`tape wo_daisy`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384017) | William Morris, 1864 | CC0 |
+| Trellis (`tape wo_trellis`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384020) | William Morris, 1864 | CC0 |
+| Marigold (`tape wo_mari`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384018) | William Morris, 1875 | CC0 |
+| Wild Tulip (`tape wo_tulip`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/375808) | William Morris, 1884 | CC0 |
+| Jasmine (`tape wo_jas`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/383485) | William Morris, 1872 | CC0 |
+| Fruit (or Pomegranate) (`tape wo_pome`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/365338) | William Morris, ca. 1866 | CC0 |
+| Honeysuckle (`tape wo_honey`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/222341) | William Morris, design registered 1876, printed 1876–77 | CC0 |
+| Tile (`tape wo_crane`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/207966) | Minton(s), ca. 1875 | CC0 |
+| Pussy's Return (`tape wo_rose`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/366513) | Currier & Ives, 1868–78 | CC0 |

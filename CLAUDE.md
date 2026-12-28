@@ -374,3 +374,9 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner's wish (26 Dec 2026): 1,000 new recipes, only from Germany and Indonesia, cakes above all. Released in stages from v2.94.0 (1000 so far, 1265 recipes in all). No pork, no alcohol, also no fermented cassava or fermented rice (tape), because they contain a little alcohol.
 - Compact source in `/mnt/project-files/app/v2.94/`: `r_de*.txt`, `r_id*.txt` (recipes), `macros.txt` (sentences that come back in all three languages), `ing.txt` (new ingredients with price row), `gen.py` (builds and checks: every ingredient marked once per language, no duplicate name, known allergens), `kb.py` (KBBI word check), `apply.py`. The waiting time in the head line is in MINUTES.
 - Never by hand in the JSON. After each stage open every new recipe in de, en and id at phone and desktop size.
+
+## Art of the world (v2.99)
+- Owner's wish (26 Dec 2026): many more themes, tapes and stickers. Themes `ukiyo`, `isnik`, `nile`, `rajast`, `morris`, `catdog`; pictures `ma_q_20000` to `ma_q_20499` in `data/atlas36-38.json`, tapes `wo_*` in `data/tapes9.json`, all Metropolitan Museum of Art, only `isPublicDomain` (CC0). Generator `/mnt/project-files/app/v2.99/` (`sel.py` choice by hand, `plan.py`, `cut.py`, `kit.py` pages, `apply.py`).
+- No pages of the Qur'an or other holy books, no gods as decoration for fun, no weapons, no battle or killing scenes, no bared breast.
+- Tapes are made by mirroring a strip: never take a strip with writing on it, because the writing would be mirrored too.
+- Before a new kit goes in: the letters in `B` and `N` must be names that the kits already use.
