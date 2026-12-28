@@ -442,3 +442,4 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Dark mode: cards are translucent over a soft light in the accent colour. No blur filters, they cost battery.
 - The course video is now number 29. Files: `/mnt/project-files/app/v3.6/`.
 - Owner (28 Dec 2026): the interactive room is the FIRST thing one sees when the app opens, in every look. Nothing may stand above it on Home; the picture of the look is inside `#day30`. A start of the installed app with `#dashboard` (old installations) opens Home.
+- v3.6.1: on the phone, labels in the room that would be cut off are hidden and arrows at the sides (`EDGE39`) show that it goes on; at rest the room is always drawn sharp. The scrapbook page shows 12 themes first, a button opens the rest. Every input needs the common field style: check new pages with `/mnt/project-files/app/v3.6/pr.js` (small fields, tables that are too wide, cards that touch).
