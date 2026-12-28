@@ -418,3 +418,16 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Depth: `data/look/r/depth.png` = distance of every point (white = near). `DEPTH(r)` draws the room with WebGL and shifts it with the view (scrolling on a phone, drag on a tablet, mouse on a computer); clocks and labels move with their own depth `POS.dz`. Without WebGL or with `prefers-reduced-motion` the still picture stays.
 - Short news on the things: number of open to-dos at the calendar, a tick at the journal (`tick()`); never red, never a warning.
 - Generator `/mnt/project-files/app/v3.3/`: `room.py` (scene, moods, cameras), `rfr.py` (overviews, places), `pv.py` (where every pixel lies, three key pictures per flight), `warp.py` (the pictures in between and the mp4), `depth.py`, `img.py`.
+
+## Living things (v3.4)
+- Owner's wish (28 Dec 2026): things that react, in our own style. Code: block "v3.4". Never points, levels, guilt or something that dies: a plant waits after a quiet day, nothing is taken away.
+- Habits as plants (`PLANTS34`): `data/look/i/pl<kind><stage>.webp`, stage from the total number of days in `S.hlog`. Focus garden on `#focus`, from `S.focus`. Coin jar on `#finance`: `jar00..12.webp`, level = saved / goal (`S.f.savSaved`, `S.f.savGoal`). Bookshelf on `#learn`: spines from `S.L.lbooks`. Tear-off calendar on `#today` (`[data-tear]`): tearing goes to the next day.
+- Generators `/mnt/project-files/app/v3.4/` (`plants.py`, `coins.py`, `im.py`).
+
+## Study pictures, day plan by hand, pinboard (v3.5)
+- `#map`, `#map/<id>`: `S.L.lmap` `{id,k,t,a,b,n:[{t,x,y}]}`, seven shapes (road, cycle, berg, tree, layer, time, vs), 3 to 8 points, texts `X36`. Only the person's own notes: never call them checked. "Practise from memory" hides the words.
+- Time blocks: `[data-grip]` moves a line, `[data-chip]` puts an open task into an hour (`d.blocks`). Sleep clock: `d.sb`, `d.sw` = minutes of the day, `d.sleep` = hours as before. Wheel on `#home`: open items of `S.L.clean` and `S.L.errands`, every item the same chance.
+- Pinboard `#board` (link at the end of Goals): `S.L.pins` `{id,b,t,ph,h,c,z,x,y,r}`, `b` 0 notes, 1 vision board; `x`, `y` in 1/1000 of the board's width, so that it looks the same on every device. On touch a pin is held for 170 ms before it moves, so that the page can still scroll. Photos are encrypted like scrapbook photos (`phStore`); the sync finds every `ph` by itself, the backup takes them from `pins`.
+- Example pages of a theme stand in a row that turns in 3D (`.cf37`); a tap on a page at the side brings it to the front first. `S.fd.cfall` = show all. Snap points are own elements (`.sn37`), because transformed cards would snap off centre. Pages are drawn by `DRAWLT` only when they are near the front.
+- Everything also works with the keyboard and with `prefers-reduced-motion`.
+- The course stays the LAST guide step: its video is now number 28. New steps go in front of it.
