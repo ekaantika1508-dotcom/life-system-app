@@ -4717,7 +4717,6 @@ Works marked as public domain and released under CC0 by The Metropolitan Museum 
 
 | File | Work | Artist | Source | Licence |
 |---|---|---|---|---|
-| `atelier.webp` | Wheat Field with Cypresses | Vincent van Gogh, 1889 | [link](https://www.metmuseum.org/art/collection/search/436535) | CC0 |
 | `rose.webp` | Women Picking Olives | Vincent van Gogh, 1889 | [link](https://www.metmuseum.org/art/collection/search/436536) | CC0 |
 | `lagoon.webp` | The Gulf of Marseille Seen from L'Estaque | Paul Cézanne, ca. 1885 | [link](https://www.metmuseum.org/art/collection/search/435872) | CC0 |
 | `forest.webp` | Jalais Hill, Pontoise | Camille Pissarro, 1867 | [link](https://www.metmuseum.org/art/collection/search/437299) | CC0 |
@@ -4725,9 +4724,7 @@ Works marked as public domain and released under CC0 by The Metropolitan Museum 
 | `moon.webp` | Winter Scene in Moonlight | Henry Farrer, 1869 | [link](https://www.metmuseum.org/art/collection/search/16577) | CC0 |
 | `iris.webp` | Irises | Vincent van Gogh, 1890 | [link](https://www.metmuseum.org/art/collection/search/436528) | CC0 |
 | `dawn.webp` | Sunset | John Frederick Kensett, 1872 | [link](https://www.metmuseum.org/art/collection/search/11324) | CC0 |
-| `a-learn.webp` | The Banker's Table | William Michael Harnett, 1877 | [link](https://www.metmuseum.org/art/collection/search/10994) | CC0 |
-| `a-journal.webp` | Oleanders | Vincent van Gogh, 1888 | [link](https://www.metmuseum.org/art/collection/search/436530) | CC0 |
-| `a-planner.webp` | The Garden of the Tuileries on a Spring Morning | Camille Pissarro, 1899 | [link](https://www.metmuseum.org/art/collection/search/437313) | CC0 |
-| `a-scrap.webp` | Still Life with Apples and a Pot of Primroses | Paul Cézanne, ca. 1890 | [link](https://www.metmuseum.org/art/collection/search/435882) | CC0 |
-| `a-pflege.webp` | Still Life with Pansies | Henri Fantin-Latour, 1874 | [link](https://www.metmuseum.org/art/collection/search/436294) | CC0 |
-| `a-app.webp` | View of Marly-le-Roi from Coeur-Volant | Alfred Sisley, 1876 | [link](https://www.metmuseum.org/art/collection/search/437682) | CC0 |
+
+## Added in v3.1.0: our own 3D pictures (`data/look/`)
+
+`atelier*.webp`, `terrace*.webp`, `a-*.webp` and everything in `data/look/f/` are 3D scenes modelled and rendered by PFLEGIORA (free software Blender). No third-party models, textures or pictures. The numerals on the calendar use Cormorant Garamond (SIL OFL, licence in `fonts/`).

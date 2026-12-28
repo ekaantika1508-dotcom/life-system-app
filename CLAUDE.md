@@ -388,8 +388,13 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 
 ## Looks, day card, gentle motion (v3.0)
 - Owner's wishes (27 and 28 Dec 2026): new colours and design for the whole app; more interactive, but always elegant.
-- `LOOKS` (before `isDark`): nine looks, each with light and dark colours, a deep tone and one painting in `data/look/` (`<look>.webp`, `<look>-s.webp`, area pictures `a-*.webp`; raise `?m=` when a picture changes). `S.lk` = look, `S.lko` = 1 own colours (background, accent, dark background one by one), `S.lks` = the question on Home was answered. `AREAC` = accent of each area; own colours and the colours of Planner and Journal win. Text contrast at least 4.5:1 in light and dark: check with `/mnt/project-files/app/v3.0/con.py` before changing a colour.
+- `LOOKS` (before `isDark`): ten looks, each with light and dark colours, a deep tone and one picture in `data/look/` (`<look>.webp`, `<look>-s.webp`, area pictures `a-*.webp`; raise `?m=` when a picture changes). `S.lk` = look, `S.lko` = 1 own colours (background, accent, dark background one by one), `S.lks` = the question on Home was answered. `AREAC` = accent of each area; own colours and the colours of Planner and Journal win. Text contrast at least 4.5:1 in light and dark: check with `/mnt/project-files/app/v3.0/con.py` before changing a colour.
 - Paintings: only `isPublicDomain` works of The Met by painters dead for more than 70 years, credits in `data/PHOTO-CREDITS.md`; crop only.
 - `#day30` ("Your day" on Home): ring with one part per topic (to-dos, water, habits, mood, focus); `upd()` changes only what moved. It always works on `TODAY`, never on `cur`.
 - Motion: short (under half a second), only after a tap or on a new page, always switched off with `prefers-reduced-motion`. No sounds, no confetti, nothing that blinks. `render()` of the same page must not animate.
 - Swipe left or right changes the day on `#today` and `#journal`; never start it on fields, canvases, scrolling rows or at the screen edge (back gesture of iOS).
+
+## Our own 3D pictures (v3.1)
+- Owner's wish (28 Dec 2026): own 3D pictures that fit the image of PFLEGIORA. Home (look `atelier`), look `terrace` and all area pictures `a-*.webp` are our own scenes; the paintings stay as further looks.
+- Generator `/mnt/project-files/app/v3.1/`: `kit.py` (small studio on Blender's Python package `bpy`), `s1.py` studio, `s2.py` terrace, `area.py` six areas, `frames.py` 25 pictures around a scene, `img.py` sizes. Style: ivory, taupe, olive, linen, stoneware, brass, soft window light; no toys, no logos, no people. Never draw the PFLEGIORA logo in 3D.
+- `LOOK3D` names the looks with a turnable scene (`data/look/f/<look>-00..24.webp`, 12 = middle, 1.15 degrees apart). `spin()` loads them only when needed; dragging sideways turns, up and down still scrolls, a tap opens the large view. Raise `?m=` in `lookPic`, `HP`, the area pictures and `url` when a picture changes.
