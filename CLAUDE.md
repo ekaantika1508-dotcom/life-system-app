@@ -398,3 +398,11 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner's wish (28 Dec 2026): own 3D pictures that fit the image of PFLEGIORA. Home (look `atelier`), look `terrace` and all area pictures `a-*.webp` are our own scenes; the paintings stay as further looks.
 - Generator `/mnt/project-files/app/v3.1/`: `kit.py` (small studio on Blender's Python package `bpy`), `s1.py` studio, `s2.py` terrace, `area.py` six areas, `frames.py` 25 pictures around a scene, `img.py` sizes. Style: ivory, taupe, olive, linen, stoneware, brass, soft window light; no toys, no logos, no people. Never draw the PFLEGIORA logo in 3D.
 - `LOOK3D` names the looks with a turnable scene (`data/look/f/<look>-00..24.webp`, 12 = middle, 1.15 degrees apart). `spin()` loads them only when needed; dragging sideways turns, up and down still scrolls, a tap opens the large view. Raise `?m=` in `lookPic`, `HP`, the area pictures and `url` when a picture changes.
+
+## The pictures react (v3.2)
+- Owner's wish (28 Dec 2026): more interactive, in our own style. Ideas may come from other apps, designs and pictures never. Calm and elegant: no points, no guilt, nothing is taken away after a quiet day.
+- Vase (look `atelier` only): `DAY30()` = percent of the day, `goal()` = 0 to 5 steps of flowers. `data/look/f/atelier-bNN.webp` holds the five steps of one angle under each other, `FB` is their place in the 900 x 562 picture (written by the build). `upd()` calls `BLOOM32()`.
+- Evening: `EVE32()` (18 to 6 o'clock on the device, not dark mode) shows `atelier-n*`.
+- Water (`.wt32`): `data/look/i/jug00..16.webp` (rest to pouring), `glass.webp` (17 levels, place `GR`), the stream is drawn. The simple glass stays until the pictures are there.
+- Mood jar (`.jr32`): one bead per mood and day of this month from `S.days`, colours `MC32` in the order of `moodsN`. Small physics in the round jar; it stops by itself. Tap = day, drag = the beads roll.
+- With `prefers-reduced-motion` everything jumps to the end state. Generator `/mnt/project-files/app/v3.2/` (`s1b.py`, `ov.py`, `water.py`, `jar.py`, `img.py`). Raise `?m=` in `im`, `url` or `lookPic` when a picture changes.

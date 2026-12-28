@@ -4727,4 +4727,4 @@ Works marked as public domain and released under CC0 by The Metropolitan Museum 
 
 ## Added in v3.1.0: our own 3D pictures (`data/look/`)
 
-`atelier*.webp`, `terrace*.webp`, `a-*.webp` and everything in `data/look/f/` are 3D scenes modelled and rendered by PFLEGIORA (free software Blender). No third-party models, textures or pictures. The numerals on the calendar use Cormorant Garamond (SIL OFL, licence in `fonts/`).
+`atelier*.webp`, `terrace*.webp`, `a-*.webp` and everything in `data/look/f/` and `data/look/i/` are 3D scenes modelled and rendered by PFLEGIORA (free software Blender). No third-party models, textures or pictures. The numerals on the calendar use Cormorant Garamond (SIL OFL, licence in `fonts/`).
