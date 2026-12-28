@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-C4IOrBWKBAKVXQOgDK1ysWUKR/z6qJzU4ps1a+TXy4g='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self' https://fmffksbxgmdhlhfvfjeu.supabase.co; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ogI6M+4jDWIHHdS1awvjWqoeHbhG8rMtPn2Fgfqm3Ag='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self' https://fmffksbxgmdhlhfvfjeu.supabase.co; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Life System 2027 · PFLEGIORA</title>
@@ -3222,8 +3222,16 @@ const num=s=>{s=String(s??'').replace(/[^\d,.\-]/g,'');if(!s)return 0;const c=(s
 const curDec=()=>{try{return new Intl.NumberFormat('en',{style:'currency',currency:curOk(S.cur)?S.cur:'EUR'}).resolvedOptions().maximumFractionDigits}catch(e){return 2}};
 const POPSUBS=['Netflix','Disney+','Amazon Prime','Spotify','YouTube Premium','Apple Music','Apple TV+','iCloud+','Google One','Microsoft 365','ChatGPT Plus','Audible','Deezer','DAZN','Paramount+','Crunchyroll','Duolingo','Canva Pro','Adobe Creative Cloud','Goodnotes','Notion','Gym'];
 const isStandalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
-/* apps installed before v3.6 still start with #dashboard: a fresh start opens Home with the room */
-if(location.hash==='#dashboard'&&isStandalone()&&performance.getEntriesByType('navigation')[0]?.type!=='reload')history.replaceState(null,'','#hub');
+/* the installed app always opens with the room on Home: at a fresh start (older installations start with #dashboard, also when an update reloads them) and after ten minutes in the background. Pages where something is under way stay open. */
+const STAY62=/^#(canvas|pdfp|focus|exam|prep|indo|pcalc|pwords|recipes|skills|snotes|map|board|letter|guide|test=)/,AWAY62=()=>{try{const v=+localStorage.getItem('ls27-hid');localStorage.removeItem('ls27-hid');return !!v&&Date.now()-v>6e5}catch(e){return false}};
+if(isStandalone()){let nav=0;try{nav=sessionStorage.getItem('ls27-nav')}catch(e){}
+const long=AWAY62();if((location.hash==='#dashboard'&&!nav)||(long&&location.hash&&!STAY62.test(location.hash)))history.replaceState(null,'','#hub');
+addEventListener('hashchange',()=>{try{sessionStorage.setItem('ls27-nav','1')}catch(e){}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){try{localStorage.setItem('ls27-hid',Date.now())}catch(e){}return}
+if(!AWAY62()||!KEY||!S.onb||STAY62.test(location.hash)||document.querySelector('#sheet.open'))return;
+/* something typed into a form and not saved yet stays as it is */
+if([...document.querySelectorAll('#view form input,#view form textarea')].some(i=>/^(text|search|number|textarea)$/.test(i.type)&&i.value!==i.defaultValue))return;
+if((location.hash.slice(1)||'hub')!=='hub')location.hash='hub';setTimeout(()=>scrollTo(0,0),60)})}
 const isIOS=()=>/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 let instEvt=null,toast=null,toastT=0,emptyArm=false,quizS=null,fcI=0,fcOpen=false,trTxt='',showEm=false;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEvt=e;if(KEY)render()});
@@ -3515,7 +3523,7 @@ if(x.id==='crText'||x.id==='crFs'||x.id==='crOp'){render();return}
 if(x.id==='crPhoto'&&x.files&&x.files.length){const pg=page();for(const f of x.files){try{const r=await fileToPhoto(f),id=uid();await phStore(id,r.url);const _s=selEl(),slot=_s&&_s.type==='photo'&&!_s.ph?_s:pg.els.find(e=>e.type==='photo'&&!e.ph&&!e.lk);if(slot){snap();slot.ph=id;CRS.sel=slot.id;touchP();render();continue}const w=pg.w*.55,h=w*r.h/r.w;addEl({type:'photo',ph:id,fr:'polaroid',w,h:h*1.12,r:(Math.random()*8-4)|0})}catch(e){showToast(t('photoErr'))}}x.value='';return}});
 
 /* ----- v2.0: shift details, class timetable, app updates ----- */
-const APPV='3.6.1';
+const APPV='3.6.2';
 const SHDEF={M:['06:00','14:30'],A:['13:30','22:00'],N:['21:00','07:30']};
 const shTimes=k=>{const o=shOwn(k);return o?[o.s||'',o.e||'']:(S.shT&&S.shT[k])||['','']};const shBr=k=>shOwn(k)?.b??S.shB??30;
 const hrsOf=(a,b,br)=>{if(!a||!b)return null;const[ah,am]=a.split(':').map(Number),[bh,bm]=b.split(':').map(Number);let m=(bh*60+bm)-(ah*60+am);if(m<=0)m+=1440;m-=(+br||0);return Math.max(0,Math.round(m/6)/10)};
@@ -8178,6 +8186,7 @@ addEventListener('hashchange',()=>{if(location.hash!=='#plib'){q='';nl=N?nl:0}})
 /* ===== v2.47.0: developer button on every page, only in the owner's account (S.devb, set once by seven taps on the version card in Settings, syncs with the account). Nobody else sees it. Texts only in de, en, id (a tool for the owner). Every release adds its changes at the top of DVL ===== */
 {/* [version, [[n(ew)|c(hanged), page, de, en, id], ...]] */
 const DVL=[
+['3.6.2',[["c", "hub", "Die installierte App öffnet immer mit dem Zimmer auf Start, auch nach zehn Minuten im Hintergrund; angefangene Seiten bleiben offen", "The installed app always opens with the room on Home, also after ten minutes in the background; pages with something under way stay open", "Aplikasi yang terpasang selalu terbuka di ruangan pada Beranda, juga setelah sepuluh menit di latar belakang; halaman yang sedang dikerjakan tetap terbuka"]]],
 ['3.6.1',[["c", "hub", "Zimmer am Handy: Pfeile an den Seiten, keine abgeschnittenen Schilder; Jahr in zwei Spalten; Felder, Tabellen und Abstände aufgeräumt", "Room on the phone: arrows at the sides, no cut-off labels; year in two columns; fields, tables and spacing tidied", "Ruangan di ponsel: panah di sisi, tidak ada label yang terpotong; tahun dalam dua kolom; kolom isian, tabel, dan jarak dirapikan"]]],
 ['3.6.0',[["n","letter","Wochenbrief aus eigenen Notizen (sonntags auf Start, später im Journal), versiegelte Briefe an das spätere Ich","Weekly letter from own notes (on Home on Sundays, later in the Journal), sealed letters to one's later self","Surat mingguan dari catatan sendiri (di Beranda setiap Minggu, lalu di Jurnal), surat tersegel untuk diri di masa depan"],["n","finance","Foto des Sparziels neben dem Glas, bekommt mit dem Ersparten Farbe","Photo of the savings goal beside the jar, gains colour with the savings","Foto tujuan menabung di samping stoples, warnanya muncul seiring tabungan"],["n","hub","Das 3D-Zimmer steht in jedem Look ganz oben, und die App öffnet sich dort","The 3D room is at the very top in every look, and the app opens there","Ruangan 3D ada paling atas di setiap tampilan, dan aplikasi terbuka di sana"],["n","hub","Im Zimmer bewegen sich Blätter und Vorhang; Zahlen zählen beim Öffnen einer Seite hoch; Glasflächen im Dunkelmodus","Leaves and curtain move in the room; numbers count up when a page opens; glass surfaces in dark mode","Daun dan tirai bergerak di ruangan; angka menghitung naik saat halaman dibuka; permukaan kaca di mode gelap"]]],
 ['3.5.0',[["n","map","Lernbilder: eigene Notizen als Weg, Kreislauf, Eisberg, Baum, Schichten, Zeitstrahl oder Vergleich; Teile antippen, aus dem Kopf üben","Study pictures: own notes as road, cycle, iceberg, tree, layers, timeline or comparison; tap parts, practise from memory","Gambar belajar: catatan sendiri sebagai jalan, siklus, gunung es, pohon, lapisan, garis waktu, atau perbandingan; ketuk bagiannya, latih ingatan"],["n","today","Zeitblöcke: Zeilen am Griff verschieben, offene Aufgaben auf eine Stunde ziehen","Time blocks: move lines by their handle, drag open tasks onto an hour","Blok waktu: geser baris lewat pegangannya, geser tugas ke satu jam"],["n","wellbeing","Schlaf an einer 24-Stunden-Uhr mit Mond und Sonne einstellen","Set sleep on a 24-hour clock with moon and sun","Atur tidur pada jam 24 jam dengan bulan dan matahari"],["n","home","Rad wählt eine offene Aufgabe aus Putzplan und Erledigungen","A wheel picks an open task from cleaning and errands","Roda memilih satu tugas dari daftar bersih-bersih dan urusan"]]],
