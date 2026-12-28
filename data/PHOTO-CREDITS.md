@@ -4480,3 +4480,233 @@ Works marked as public domain and released under CC0 by The Metropolitan Museum 
 | Honeysuckle (`tape wo_honey`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/222341) | William Morris, design registered 1876, printed 1876–77 | CC0 |
 | Tile (`tape wo_crane`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/207966) | Minton(s), ca. 1875 | CC0 |
 | Pussy's Return (`tape wo_rose`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/366513) | Currier & Ives, 1868–78 | CC0 |
+
+## Added in v2.100.0: batik and the islands of Indonesia (`atlas39.json`, `tapes10.json`)
+
+The batik patterns (`ma_q_21xxx` with the letters `s`, `L`, `o` that are not listed here, tapes `bt_*` that are not listed here) are drawn by PFLEGIORA from traditional motifs (kawung, parang, mega mendung, truntum, ceplok, lereng, buketan, tumpal, sekar jagad). The works below are marked as public domain and released under CC0 by The Metropolitan Museum of Art (Open Access). PFLEGIORA only cropped them, cut an object out along its outline, gave them a torn or perforated paper edge, or took a strip as a tape. The museum does not endorse this app.
+
+| Work | From | Source | Artist | Licence |
+|---|---|---|---|---|
+| Palepai maju (ceremonial banner) (`ma_q_21000L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/316457) | Paminggir artists, 18th–19th century | CC0 |
+| Ceremonial Textile (Tampan) (`ma_q_21001L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/771336) | Maker not recorded, 19th century | CC0 |
+| Ceremonial Textile (Tampan) (`ma_q_21002L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/771334) | Maker not recorded, 19th century | CC0 |
+| Ceremonial Textile (Tampan) (`ma_q_21003L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/771335) | Maker not recorded, 19th century | CC0 |
+| Ceremonial Textile (Tampan) (`ma_q_21004L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/771337) | Maker not recorded, 19th century | CC0 |
+| Ceremonial Textile (Tampan) (`ma_q_21005L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/316415) | Lampung artist, 19th century | CC0 |
+| Tapis, ceremonial skirt with squid pattern (cumi-cumi) iconography (`ma_q_21006L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/817059) | Maker not recorded, Probably 19th century | CC0 |
+| Ceremonial Banner (palepai) (`ma_q_21007L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/855873) | Maker not recorded, 19th century | CC0 |
+| Woman's Ceremonial Skirt (Tapis) (`ma_q_21008L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/315915) | Lampung artist, 18th century or earlier | CC0 |
+| Headcloth (Ikat Tengahan) (`ma_q_21009L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/308258) | Maker not recorded, mid to late 19th century | CC0 |
+| Woman's Ceremonial Skirt (Sora Langi') (`ma_q_21010L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/318098) | Maker not recorded, probably 18th century | CC0 |
+| Java Peacock, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21011L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/420750) | Allen & Ginter, 1889 | CC0 |
+| Cassowary, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21012L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/420722) | Allen & Ginter, 1889 | CC0 |
+| Jungle Fowl, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21013L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/420754) | Allen & Ginter, 1889 | CC0 |
+| Rainbow Pitta, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21014L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/421283) | Allen & Ginter, 1889 | CC0 |
+| Yellow-Casque Black Hornbill, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21015L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/421302) | Allen & Ginter, 1889 | CC0 |
+| Concave-Casqued Hornbill, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21016L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/420732) | Allen & Ginter, 1889 | CC0 |
+| Yellow-Crested Cockatoo, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21017L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/421314) | Allen & Ginter, 1889 | CC0 |
+| King Bird of Paradise, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands (`ma_q_21018L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/406731) | Allen & Ginter, 1889 | CC0 |
+| Red Bird of Paradise, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands (`ma_q_21019L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/406726) | Allen & Ginter, 1889 | CC0 |
+| Great Bird of Paradise, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands (`ma_q_21020L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/406722) | Allen & Ginter, 1889 | CC0 |
+| Magnificent Bird of Paradise, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands (`ma_q_21021L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/406727) | Allen & Ginter, 1889 | CC0 |
+| Java Grosbeak, from the Song Birds of the World series (N23) for Allen & Ginter Cigarettes (`ma_q_21022L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/409671) | Allen & Ginter, 1890 | CC0 |
+| Eclectus Roratus Polychloros (`ma_q_21023L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/363843) | Edward Lear, ca. 1830–32 | CC0 |
+| Palm Tree, Nassau (`ma_q_21024L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/11131) | Winslow Homer, 1898 | CC0 |
+| Male Papaya Tree (`ma_q_21025L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/688168) | Maker not recorded, ca. 1790–1800 | CC0 |
+| Cotton Tree Flowers (`ma_q_21026L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/717767) | Maker not recorded, ca. 1800–1805 | CC0 |
+| Study of Hibiscus Plants (`ma_q_21027L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/372776) | Adolf Senff, 1828 | CC0 |
+| An Arrowhead Blue Butterfly and a Scotch Bonnet Sea Shell (`ma_q_21028L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384116) | Balthasar van der Ast, 17th century | CC0 |
+| A Butterfly (`ma_q_21029L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/400115) | Nicolaas Struyk, early 18th–mid 18th century | CC0 |
+| Javanese court regalia parasols (`ma_q_21030L`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/931272) | Unidentified artist, ca. 1812–16 | CC0 |
+| Ceremonial Banner (palepai) (`ma_q_21007d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/855873) | Maker not recorded, 19th century | CC0 |
+| Ceremonial Textile (Tampan) (`ma_q_21005d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/316415) | Lampung artist, 19th century | CC0 |
+| Ceremonial Textile (Tampan) (`ma_q_21002d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/771334) | Maker not recorded, 19th century | CC0 |
+| Tapis, ceremonial skirt with squid pattern (cumi-cumi) iconography (`ma_q_21006d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/817059) | Maker not recorded, Probably 19th century | CC0 |
+| Headcloth (Ikat Tengahan) (`ma_q_21009d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/308258) | Maker not recorded, mid to late 19th century | CC0 |
+| Woman's Ceremonial Skirt (Sora Langi') (`ma_q_21010d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/318098) | Maker not recorded, probably 18th century | CC0 |
+| Male Papaya Tree (`ma_q_21025d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/688168) | Maker not recorded, ca. 1790–1800 | CC0 |
+| Cotton Tree Flowers (`ma_q_21026d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/717767) | Maker not recorded, ca. 1800–1805 | CC0 |
+| Study of Hibiscus Plants (`ma_q_21027d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/372776) | Adolf Senff, 1828 | CC0 |
+| Palm Tree, Nassau (`ma_q_21024d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/11131) | Winslow Homer, 1898 | CC0 |
+| Palepai maju (ceremonial banner) (`ma_q_21000d`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/316457) | Paminggir artists, 18th–19th century | CC0 |
+| Java Peacock, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21011m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/420750) | Allen & Ginter, 1889 | CC0 |
+| Jungle Fowl, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21013m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/420754) | Allen & Ginter, 1889 | CC0 |
+| Yellow-Casque Black Hornbill, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21015m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/421302) | Allen & Ginter, 1889 | CC0 |
+| Yellow-Crested Cockatoo, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21017m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/421314) | Allen & Ginter, 1889 | CC0 |
+| King Bird of Paradise, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands (`ma_q_21018m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/406731) | Allen & Ginter, 1889 | CC0 |
+| Red Bird of Paradise, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands (`ma_q_21019m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/406726) | Allen & Ginter, 1889 | CC0 |
+| Great Bird of Paradise, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands (`ma_q_21020m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/406722) | Allen & Ginter, 1889 | CC0 |
+| Magnificent Bird of Paradise, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands (`ma_q_21021m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/406727) | Allen & Ginter, 1889 | CC0 |
+| Cotton Tree Flowers (`ma_q_21026m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/717767) | Maker not recorded, ca. 1800–1805 | CC0 |
+| Palm Tree, Nassau (`ma_q_21024m`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/11131) | Winslow Homer, 1898 | CC0 |
+| Lotus (Pripih) (`ma_q_21031c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/49700) | Maker not recorded, Second half of the 8th–second half of the 10th century | CC0 |
+| Disk or Subang Cover with Deer Surrounded by Foliate (`ma_q_21032c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/50443) | Maker not recorded, Last quarter of the 10th–last quarter of the 15th century | CC0 |
+| Disk or Subang Cover with Frog Surrounded by Foliate (`ma_q_21033c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/50448) | Maker not recorded, Last quarter of the 10th–last quarter of the 15th century | CC0 |
+| Ear Ornament (`ma_q_21034c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/40126) | Maker not recorded, early 9th–14th century | CC0 |
+| Ear Ornament (`ma_q_21035c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/40122) | Maker not recorded, Second half of the 8th–second half of the 10th century | CC0 |
+| Ear Ornament (`ma_q_21036c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/49987) | Maker not recorded, Second half of the 8th–second half of the 10th century | CC0 |
+| Ear Ornament (`ma_q_21037c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/49998) | Maker not recorded, Second half of the 8th–second half of the 10th century | CC0 |
+| Circular Ear Ornament (`ma_q_21038c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/50080) | Maker not recorded, Second half of the 8th–second half of the 10th century | CC0 |
+| Circular Ear Ornament (`ma_q_21039c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/50094) | Maker not recorded, Second half of the 8th–second half of the 10th century | CC0 |
+| Oblong-Shaped Ear Ornament (`ma_q_21040c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/50085) | Maker not recorded, Second half of the 8th–second half of the 10th century | CC0 |
+| Base for a Bowl (`ma_q_21041c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/49681) | Maker not recorded, 8th–early 10th century | CC0 |
+| Stirrup-shaped Ring with Oval Bezel and "Java Kuno" (`ma_q_21042c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/50309) | Maker not recorded, Second half of the 9th–first quarter of the 10th century | CC0 |
+| Ring with Circular Bezel with "Java Kuno" Inscription (`ma_q_21043c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/50382) | Maker not recorded, Second half of the 9th–first quarter of the 10th century | CC0 |
+| An Arrowhead Blue Butterfly and a Scotch Bonnet Sea Shell (`ma_q_21028c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384116) | Balthasar van der Ast, 17th century | CC0 |
+| An Arrowhead Blue Butterfly and a Scotch Bonnet Sea Shell (`ma_q_21028e`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/384116) | Balthasar van der Ast, 17th century | CC0 |
+| A Butterfly (`ma_q_21029c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/400115) | Nicolaas Struyk, early 18th–mid 18th century | CC0 |
+| Study of Hibiscus Plants (`ma_q_21027c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/372776) | Adolf Senff, 1828 | CC0 |
+| Great Bird of Paradise, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands (`ma_q_21020c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/406722) | Allen & Ginter, 1889 | CC0 |
+| Red Bird of Paradise, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands (`ma_q_21019c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/406726) | Allen & Ginter, 1889 | CC0 |
+| Magnificent Bird of Paradise, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands (`ma_q_21021c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/406727) | Allen & Ginter, 1889 | CC0 |
+| King Bird of Paradise, from the Birds of the Tropics series (N5) for Allen & Ginter Cigarettes Brands (`ma_q_21018c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/406731) | Allen & Ginter, 1889 | CC0 |
+| Java Peacock, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21011c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/420750) | Allen & Ginter, 1889 | CC0 |
+| Rainbow Pitta, from Birds of the Tropics series (N38) for Allen & Ginter Cigarettes (`ma_q_21014c`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/421283) | Allen & Ginter, 1889 | CC0 |
+| Ceremonial Textile (Tampan) (`tape bt_ship`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/771334) | Maker not recorded, 19th century | CC0 |
+| Ceremonial Banner (palepai) (`tape bt_ship2`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/855873) | Maker not recorded, 19th century | CC0 |
+| Tapis, ceremonial skirt with squid pattern (cumi-cumi) iconography (`tape bt_silk`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/817059) | Maker not recorded, Probably 19th century | CC0 |
+| Woman's Ceremonial Skirt (Tapis) (`tape bt_silk2`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/315915) | Lampung artist, 18th century or earlier | CC0 |
+| Ceremonial Textile (Tampan) (`tape bt_tampan`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/316415) | Lampung artist, 19th century | CC0 |
+| Woman's Ceremonial Skirt (Sora Langi') (`tape bt_weave`) | The Metropolitan Museum of Art | [link](https://www.metmuseum.org/art/collection/search/318098) | Maker not recorded, probably 18th century | CC0 |
+
+
+## Added in v2.100.0: stamps of the world (`atlas40.json`)
+
+Real stamps issued before 1931. The files from Wikimedia Commons carry the public-domain notice named in the table; the stamps of the United States are released under CC0 by the Smithsonian's National Postal Museum. PFLEGIORA only straightened them and cut them out along their own edge.
+
+| Stamp | From | Source | Licence notice |
+|---|---|---|---|
+| Stamp of Albania - 1930 - Colnect 274129 - Lake Butrinto (`ma_q_22003`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Albania_-_1930_-_Colnect_274129_-_Lake_Butrinto.jpeg) | PD-Albania-exempt |
+| Stamp of Albania - 1930 - Colnect 338855 - Ahmed Zog Bridge over the Mat (`ma_q_22005`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Albania_-_1930_-_Colnect_338855_-_Ahmed_Zog_Bridge_over_the_Mat.jpeg) | PD-Albania-exempt |
+| Stamp of Albania - 1930 - Colnect 338857 - Ruins of Fortress Zog (`ma_q_22006`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Albania_-_1930_-_Colnect_338857_-_Ruins_of_Fortress_Zog.jpeg) | PD-Albania-exempt |
+| Stamp of Armenia - 1920 - Colnect 620406 - Mount Ararat (`ma_q_22042`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Armenia_-_1920_-_Colnect_620406_-_Mount_Ararat.jpeg) | PD-AM-exempt |
+| Stamp of Armenia - 1920 - Colnect 683149 - Spinner (`ma_q_22045`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Armenia_-_1920_-_Colnect_683149_-_Spinner.jpeg) | PD-AM-exempt |
+| Stamp of Armenia - 1920 - Colnect 683150 - Mount Ararat (`ma_q_22046`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Armenia_-_1920_-_Colnect_683150_-_Mount_Ararat.jpeg) | PD-AM-exempt |
+| Nyassa 1921 definitive (`ma_q_22088`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Nyassa_1921_definitive.jpg) | CC-PD-Mark, PD Old |
+| Nyassa SW108 - 1921 (`ma_q_22090`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Nyassa_SW108_-_1921.JPG) | CC-PD-Mark, PD Old |
+| Nyassa SW118 - 1921 (`ma_q_22093`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Nyassa_SW118_-_1921.JPG) | CC-PD-Mark, PD Old |
+| 2c stamp of labuan north borneo (`ma_q_22096`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:2c_stamp_of_labuan_north_borneo.jpg) | Public domain, as stated on the page |
+| Newfoundland Cabots ship 1897 issue-10d (`ma_q_22099`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Newfoundland_Cabots_ship_1897_issue-10d.jpg) | Public domain, as stated on the page |
+| Cabot tower stamp (`ma_q_22100`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Cabot_tower_stamp.jpg) | PD-Canada-stamp |
+| Express crossing Newfoundland 5c 1928 issue (`ma_q_22101`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Express_crossing_Newfoundland_5c_1928_issue.jpg) | PD-Canada-stamp |
+| Newfoundland SS Caribou-2d (`ma_q_22103`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Newfoundland_SS_Caribou-2d.jpg) | Public domain, as stated on the page |
+| Stamp Newfoundland 1928 20c Colonial Building (`ma_q_22106`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_Newfoundland_1928_20c_Colonial_Building.jpg) | PD-Canada-stamp |
+| 1898 Huia 3 pence brown (`ma_q_22107`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:1898_Huia_3_pence_brown.JPG) | PD US expired, PD-New Zealand |
+| 1898 pictorial 1 penny blue & brown (Lake Taupo) (`ma_q_22109`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:1898_pictorial_1_penny_blue_&_brown_%28Lake_Taupo%29.JPG) | PD-New Zealand |
+| 1898 pictorial 2 pence halfpenny blue (Lake Wakatipu) (`ma_q_22110`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:1898_pictorial_2_pence_halfpenny_blue_%28Lake_Wakatipu%29.JPG) | PD-New Zealand |
+| 1898 pictorial 2 pence lake (Pembroke Peak) (`ma_q_22112`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:1898_pictorial_2_pence_lake_%28Pembroke_Peak%29.JPG) | PD-New Zealand |
+| 1898 pictorial halfpence green (Mt Cook) (`ma_q_22118`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:1898_pictorial_halfpence_green_%28Mt_Cook%29.JPG) | PD-New Zealand |
+| 1898 pictorial halfpence purple (Mt Cook) (`ma_q_22119`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:1898_pictorial_halfpence_purple_%28Mt_Cook%29.JPG) | PD-New Zealand |
+| Ottoman stamp 1914 - 1.3-4 piastres (`ma_q_22128`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Ottoman_stamp_1914_-_1.3-4_piastres.png) | PD Tr |
+| Turkey 1914 Navy league revenue Sul4958 (`ma_q_22131`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Turkey_1914_Navy_league_revenue_Sul4958.jpg) | CC-PD-Mark, Author died more than 100 years ago public domain images |
+| Turkey 1914 Navy league revenue Sul4960 (`ma_q_22133`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Turkey_1914_Navy_league_revenue_Sul4960.jpg) | CC-PD-Mark, Author died more than 100 years ago public domain images |
+| Turkish postage stamp, Selimiye Mosque, Scott No. J61, issued 1913 (`ma_q_22140`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Turkish_postage_stamp,_Selimiye_Mosque,_Scott_No._J61,_issued_1913.jpg) | PD-Ottoman, PD-scan (PD-Ottoman Empire) |
+| Canada Cartier 1908 issue-20c (`ma_q_22141`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Canada_Cartier_1908_issue-20c.jpg) | PD-Canada-stamp, PD-1996 |
+| Canada bluenose 1928 issue-50c (`ma_q_22143`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Canada_bluenose_1928_issue-50c.jpg) | PD-Canada-stamp, PD-1996 |
+| Stamp China 1923 5c (`ma_q_22155`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_China_1923_5c.jpg) | PD China |
+| Post Stamp Egypt (`ma_q_22194`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Post_Stamp_Egypt.jpg) | PD-Egypt-stamp |
+| Sphinx 5M (`ma_q_22195`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Sphinx_5M.jpg) | PD-Egypt-stamp |
+| ⅒ Cents stamp - French Indo-China (1927) Soundnostalgia 01 (`ma_q_22208`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:⅒_Cents_stamp_-_French_Indo-China_%281927%29_Soundnostalgia_01.jpg) | PD-Vietnam, PD-1996 |
+| GLP 1905 MiNr0052 mt B002 (`ma_q_22223`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:GLP_1905_MiNr0052_mt_B002.jpg) | CC-PD-Mark, Author died more than 100 years ago public domain images |
+| Stamp of Guatemala UPU 1902 (`ma_q_22225`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Guatemala_UPU_1902.jpg) | CC-PD-Mark, PD Old |
+| Stamp Gv (`ma_q_22227`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_Gv.jpg) | CC-PD-Mark, PD Old |
+| Althing-stamp (`ma_q_22230`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Althing-stamp.jpg) | PD Icelandic stamps |
+| StampIceland1930Michel143 (`ma_q_22231`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:StampIceland1930Michel143.jpg) | PD Icelandic stamps, CC-PD-Mark |
+| 1930 Iceland 10 Aur (`ma_q_22232`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:1930_Iceland_10_Aur.png) | PD Icelandic stamps |
+| LIE 1930 MiNr0097A pm B002 (`ma_q_22246`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:LIE_1930_MiNr0097A_pm_B002.jpg) | PD Liechtenstein (Official documents) |
+| LIE 1930 MiNr0099A pm B002 (`ma_q_22247`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:LIE_1930_MiNr0099A_pm_B002.jpg) | CC-PD-Mark, PD-old-80-expired |
+| Stamp of Martinique - 1908 - Colnect 228849 - Fort de France (`ma_q_22260`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Martinique_-_1908_-_Colnect_228849_-_Fort_de_France.jpeg) | PD France |
+| Stamp of Martinique - 1908 - Colnect 228850 - Fort de France (`ma_q_22261`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Martinique_-_1908_-_Colnect_228850_-_Fort_de_France.jpeg) | PD France |
+| Stamp of Martinique - 1908 - Colnect 228851 - Fort de France (`ma_q_22262`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Martinique_-_1908_-_Colnect_228851_-_Fort_de_France.jpeg) | PD France |
+| Stamp of Martinique - 1908 - Colnect 228852 - Fort de France (`ma_q_22263`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Martinique_-_1908_-_Colnect_228852_-_Fort_de_France.jpeg) | PD France |
+| Stamp of Martinique - 1908 - Colnect 228854 - Fort de France (`ma_q_22265`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Martinique_-_1908_-_Colnect_228854_-_Fort_de_France.jpeg) | PD France |
+| Mexico 1895 15c perf 12 Sc251 unused (`ma_q_22279`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Mexico_1895_15c_perf_12_Sc251_unused.jpg) | PD-Mexico, CC-PD-Mark |
+| Stamp Mexico 1895 4c orgred (`ma_q_22302`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_Mexico_1895_4c_orgred.jpg) | PD-Mexico |
+| Estampilla postal con la imagen del salto de juanacatlan (`ma_q_22304`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Estampilla_postal_con_la_imagen_del_salto_de_juanacatlan.gif) | PD-Mexico, PD-scan (PD-Mexico) |
+| Stamp Mexico 1899 5c (`ma_q_22305`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_Mexico_1899_5c.jpg) | CC-PD-Mark, PD Old |
+| Stamp 1905 new Caledonia MiNr0085 mt B002 (`ma_q_22310`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_1905_new_Caledonia_MiNr0085_mt_B002.jpg) | CC-PD-Mark, PD Old |
+| Stamp of Niue.1920.1shilling (`ma_q_22313`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Niue.1920.1shilling.jpg) | PD-New Zealand |
+| 1915 stamp of Panama (`ma_q_22335`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:1915_stamp_of_Panama.jpg) | CC-PD-Mark, PD Old |
+| Stamp of Peru - 1930 - Colnect 431488 - Lima Cathedral (`ma_q_22338`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Peru_-_1930_-_Colnect_431488_-_Lima_Cathedral.jpeg) | PD-Peru-organization |
+| Stamp of Peru - 1930 - Colnect 431489 - Child Hospital (`ma_q_22339`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Peru_-_1930_-_Colnect_431489_-_Child_Hospital.jpeg) | PD-Peru-organization |
+| Portugal 1898 Mi 138 stamp (Fleet of Vasco da Gama on the run) (`ma_q_22349`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Portugal_1898_Mi_138_stamp_%28Fleet_of_Vasco_da_Gama_on_the_run%29.jpg) | CC-PD-Mark, Author died more than 100 years ago public domain images |
+| Portugal 1898 Mi 139 stamp (Arrival at Calicut, India) (`ma_q_22350`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Portugal_1898_Mi_139_stamp_%28Arrival_at_Calicut,_India%29.jpg) | CC-PD-Mark, Author died more than 100 years ago public domain images |
+| Portugal 1898 Mi 142 stamp (Flagship Sao Gabriel) (`ma_q_22353`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Portugal_1898_Mi_142_stamp_%28Flagship_Sao_Gabriel%29.jpg) | CC-PD-Mark, Author died more than 100 years ago public domain images |
+| Portugal 1898 Mi 143 stamp (Archangel Raphael -Patron of the fleet) (`ma_q_22354`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Portugal_1898_Mi_143_stamp_%28Archangel_Raphael_-Patron_of_the_fleet%29.jpg) | CC-PD-Mark, Author died more than 100 years ago public domain images |
+| Portugal 1898 Mi 144 stamp (Arrival of the Fleet) (`ma_q_22355`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Portugal_1898_Mi_144_stamp_%28Arrival_of_the_Fleet%29.jpg) | CC-PD-Mark, Author died more than 100 years ago public domain images |
+| SUI 1930 MiNr0204x pm B002 (`ma_q_22367`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:SUI_1930_MiNr0204x_pm_B002.jpg) | PD Switzerland (Official documents), CC-PD-Mark |
+| Stamp of Tanganyika - 1922 - Colnect 313769 - Giraffe Giraffa camelopardalis (`ma_q_22370`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Tanganyika_-_1922_-_Colnect_313769_-_Giraffe_Giraffa_camelopardalis.jpeg) | PD-Tanzania |
+| Stamp of Tanganyika - 1922 - Colnect 313772 - Giraffe Giraffa camelopardalis (`ma_q_22373`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Tanganyika_-_1922_-_Colnect_313772_-_Giraffe_Giraffa_camelopardalis.jpeg) | PD-Tanzania |
+| Stamp of Tanganyika - 1922 - Colnect 313773 - Giraffe Giraffa camelopardalis (`ma_q_22374`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Tanganyika_-_1922_-_Colnect_313773_-_Giraffe_Giraffa_camelopardalis.jpeg) | PD-Tanzania |
+| Stamp of Tanganyika - 1922 - Colnect 313775 - Giraffe Giraffa camelopardalis (`ma_q_22376`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Tanganyika_-_1922_-_Colnect_313775_-_Giraffe_Giraffa_camelopardalis.jpeg) | PD-Tanzania |
+| Stamp of Tanganyika - 1922 - Colnect 313778 - Giraffe Giraffa camelopardalis (`ma_q_22379`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Tanganyika_-_1922_-_Colnect_313778_-_Giraffe_Giraffa_camelopardalis.jpeg) | PD-Tanzania |
+| Stamp of Tanganyika - 1922 - Colnect 313780 - Giraffe Giraffa camelopardalis (`ma_q_22381`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Tanganyika_-_1922_-_Colnect_313780_-_Giraffe_Giraffa_camelopardalis.jpeg) | PD-Tanzania |
+| Stamp of Tanganyika - 1922 - Colnect 313790 - Giraffe Giraffa camelopardalis (`ma_q_22390`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Tanganyika_-_1922_-_Colnect_313790_-_Giraffe_Giraffa_camelopardalis.jpeg) | PD-Tanzania |
+| 4d Russell Falls (`ma_q_22395`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:4d_Russell_Falls.jpg) | PD-Australia |
+| Stamp Tannu Tuva 1927 2k (`ma_q_22396`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_Tannu_Tuva_1927_2k.jpg) | PD-exUSSR-exempt license tags, PD-RU-exempt (stamps) |
+| Stamp-Ukrainian Peoples Republic-80 Hryven (`ma_q_22399`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp-Ukrainian_Peoples_Republic-80_Hryven.jpg) | PD-UA-exempt (stamps) |
+| Пошта. Українська Народня Республіка. 200 гривень (`ma_q_22411`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Пошта._Українська_Народня_Республіка._200_гривень.jpeg) | CC-PD-Mark, PD Old |
+| Пошта. Українська Народня Республіка. 60 гривень (`ma_q_22413`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Пошта._Українська_Народня_Республіка._60_гривень.jpeg) | CC-PD-Mark, PD Old |
+| Stamp of Zanzibar - 1913 - Colnect 557218 - 1 - Dhow (`ma_q_22431`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Zanzibar_-_1913_-_Colnect_557218_-_1_-_Dhow.jpeg) | PD-Tanzania |
+| Stamp of Zanzibar - 1913 - Colnect 557219 - 1 - Dhow (`ma_q_22433`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Zanzibar_-_1913_-_Colnect_557219_-_1_-_Dhow.jpeg) | PD-Tanzania |
+| Stamp of Zanzibar - 1913 - Colnect 557221 - 1 - Dhow (`ma_q_22435`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Zanzibar_-_1913_-_Colnect_557221_-_1_-_Dhow.jpeg) | PD-Tanzania |
+| Stamp of Zanzibar - 1913 - Colnect 557736 - 1 - Dhow (`ma_q_22437`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Zanzibar_-_1913_-_Colnect_557736_-_1_-_Dhow.jpeg) | PD-Tanzania |
+| Stamp of Zanzibar - 1913 - Colnect 557737 - 1 - Dhow (`ma_q_22438`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Zanzibar_-_1913_-_Colnect_557737_-_1_-_Dhow.jpeg) | PD-Tanzania |
+| Stamp of Zanzibar - 1913 - Colnect 557739 - 1 - Dhow (`ma_q_22440`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Zanzibar_-_1913_-_Colnect_557739_-_1_-_Dhow.jpeg) | PD-Tanzania |
+| Stamp of Zanzibar - 1913 - Colnect 557741 - Dhow (`ma_q_22442`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Zanzibar_-_1913_-_Colnect_557741_-_Dhow.jpeg) | PD-Tanzania |
+| 1905danskvestindien5fr (`ma_q_22461`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:1905danskvestindien5fr.jpg) | CC-PD-Mark, PD Old |
+| DRSaar 1921 MiNr0056 mt B002a (`ma_q_22463`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:DRSaar_1921_MiNr0056_mt_B002a.jpg) | PD-Germany-§134-KUG, PD US expired |
+| DRSaar 1921 MiNr0058 mt B002 (`ma_q_22464`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:DRSaar_1921_MiNr0058_mt_B002.jpg) | PD-Germany-§134-KUG, PD US expired |
+| Stamp Mauritania 1913 2c (`ma_q_22472`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_Mauritania_1913_2c.jpg) | CC-PD-Mark, PD Old |
+| Stamp Madagascar 1903 5c (`ma_q_22474`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_Madagascar_1903_5c.jpg) | CC-PD-Mark, PD Old |
+| 1898 1c Br Guiana Mount Roraima Yv88 SG216 (`ma_q_22475`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:1898_1c_Br_Guiana_Mount_Roraima_Yv88_SG216.jpg) | Public domain, as stated on the page |
+| 1898 2c Br Guiana Kaieteur Falls Yv89 SG217-218 (`ma_q_22476`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:1898_2c_Br_Guiana_Kaieteur_Falls_Yv89_SG217-218.jpg) | Public domain, as stated on the page |
+| Papua Lakatoi 2s 6d stamp with POSTAGIE variety (`ma_q_22479`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Papua_Lakatoi_2s_6d_stamp_with_POSTAGIE_variety.jpg) | Public domain, as stated on the page |
+| 1907 10c telegraph stamp of Costa Rica (`ma_q_22504`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:1907_10c_telegraph_stamp_of_Costa_Rica.jpg) | CC-PD-Mark, PD Old |
+| Stamp of Brazil - 1908 - Colnect 303630 - Centenary of the Opening of the Ports to Friendly Nations (`ma_q_22519`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Brazil_-_1908_-_Colnect_303630_-_Centenary_of_the_Opening_of_the_Ports_to_Friendly_Nations.jpeg) | PD Brazil Government |
+| Thai stamp specimen (`ma_q_22522`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Thai_stamp_specimen.jpg) | PD-1996, PD Old auto: no death date |
+| Stamp Brunei 1907 10c (`ma_q_22548`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_Brunei_1907_10c.jpg) | Public domain, as stated on the page |
+| 19281118 15sant Latvia Postage Stamp (`ma_q_22566`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:19281118_15sant_Latvia_Postage_Stamp.jpg) | PD-user, PD-LV-exempt (stamps) |
+| 19281118 30sant Latvia Postage Stamp (`ma_q_22568`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:19281118_30sant_Latvia_Postage_Stamp.jpg) | PD-user, PD-LV-exempt (stamps) |
+| 19281118 6sant Latvia Postage Stamp (`ma_q_22570`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:19281118_6sant_Latvia_Postage_Stamp.jpg) | PD-user, PD-LV-exempt (stamps) |
+| Stamp of Hungary - 1916 - Colnect 141638 - Reaper (`ma_q_23418`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Hungary_-_1916_-_Colnect_141638_-_Reaper.jpeg) | PD-anon-expired, PD-HU-unknown |
+| Stamp of Hungary - 1916 - Colnect 190085 - Reaper (`ma_q_23428`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Hungary_-_1916_-_Colnect_190085_-_Reaper.jpeg) | PD-anon-expired, PD-HU-unknown |
+| Hermès ailé (1901) - Type a (`ma_q_23530`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Hermès_ailé_%281901%29_-_Type_a.jpg) | PD-anon-70-EU |
+| Hermès ailé (1901) - Type c (`ma_q_23532`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Hermès_ailé_%281901%29_-_Type_c.jpg) | PD-anon-70-EU |
+| Austria 1910 2k Jubilee (`ma_q_23533`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Austria_1910_2k_Jubilee.jpg) | PD US |
+| Olavinlinna-1930 (`ma_q_23561`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Olavinlinna-1930.jpg) | PD Finland (postage stamps published before 1990) |
+| Turku-Castle-1929 (`ma_q_23594`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Turku-Castle-1929.jpg) | PD Finland (postage stamps published before 1990) |
+| Stamp of Finland - 1929 - Colnect 371549 - Definitive series I Lion type m 17 without watermark (`ma_q_23595`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Finland_-_1929_-_Colnect_371549_-_Definitive_series_I_Lion_type_m_17_without_watermark.jpeg) | PD Finland (postage stamps published before 1990) |
+| Stamp of Finland - 1929 - Colnect 45785 - 1 - 700th Anniversary of Turku - wmk Post Horn type w (`ma_q_23600`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Finland_-_1929_-_Colnect_45785_-_1_-_700th_Anniversary_of_Turku_-_wmk_Post_Horn_type_w.jpeg) | PD Finland (postage stamps published before 1990) |
+| Stamp of Finland - 1929 - Colnect 581091 - 1 - 700th Anniversary of Turku Cathedral (`ma_q_23605`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Stamp_of_Finland_-_1929_-_Colnect_581091_-_1_-_700th_Anniversary_of_Turku_Cathedral.jpeg) | PD Finland (postage stamps published before 1990) |
+| Swedish stamp 1903 5 kronor POST.054103 (`ma_q_23622`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:Swedish_stamp_1903_5_kronor_POST.054103.jpg) | Public domain, as stated on the page |
+| España (Correos 01-05-1905) III Centenario publicación Don Quijote, sello 10 céntimos (`ma_q_23625`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:España_%28Correos_01-05-1905%29_III_Centenario_publicación_Don_Quijote,_sello_10_céntimos.png) | CC-PD-Mark, PD-old-95-expired |
+| España (Correos 01-05-1905) III Centenario publicación Don Quijote, sello 15 céntimos (`ma_q_23627`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:España_%28Correos_01-05-1905%29_III_Centenario_publicación_Don_Quijote,_sello_15_céntimos.png) | CC-PD-Mark, PD-old-95-expired |
+| España (Correos 01-05-1905) III Centenario publicación Don Quijote, sello 25 céntimos (`ma_q_23628`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:España_%28Correos_01-05-1905%29_III_Centenario_publicación_Don_Quijote,_sello_25_céntimos.png) | CC-PD-Mark, PD-old-95-expired |
+| España (Correos 01-05-1905) III Centenario publicación Don Quijote, sello 30 céntimos (`ma_q_23629`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:España_%28Correos_01-05-1905%29_III_Centenario_publicación_Don_Quijote,_sello_30_céntimos.png) | CC-PD-Mark, PD-old-95-expired |
+| España (Correos 01-05-1905) III Centenario publicación Don Quijote, sello 4 pesetas (`ma_q_23630`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:España_%28Correos_01-05-1905%29_III_Centenario_publicación_Don_Quijote,_sello_4_pesetas.png) | CC-PD-Mark, PD-old-95-expired |
+| España (Correos 01-05-1905) III Centenario publicación Don Quijote, sello 40 céntimos (`ma_q_23631`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:España_%28Correos_01-05-1905%29_III_Centenario_publicación_Don_Quijote,_sello_40_céntimos.png) | CC-PD-Mark, PD-old-95-expired |
+| L O Merson 2 francs 1900 (`ma_q_23636`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:L_O_Merson_2_francs_1900.jpg) | CC-PD-Mark, Author died more than 100 years ago public domain images |
+| WIKITIMBRES.FR POSTE-1900-24 (`ma_q_23645`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:WIKITIMBRES.FR_POSTE-1900-24.jpg) | PD US |
+| SUI 1914 MiNr0122 pm B002a (`ma_q_23958`) | Wikimedia Commons | [link](https://commons.wikimedia.org/wiki/File:SUI_1914_MiNr0122_pm_B002a.jpg) | PD Switzerland (Official documents), CC-PD-Mark |
+| 2c brown Post Rider & Horse plate proof single (`ma_q_22969`) | National Postal Museum, Smithsonian | npm_1980.2493.545 | CC0 |
+| 3c pale ultramarine Locomotive plate proof single (`ma_q_22974`) | National Postal Museum, Smithsonian | npm_1980.2493.551 | CC0 |
+| 24c Declaration of Independence G Grill single (`ma_q_22976`) | National Postal Museum, Smithsonian | npm_1980.2493.575 | CC0 |
+| 12c S.S. Adriatic G Grill single (`ma_q_22977`) | National Postal Museum, Smithsonian | npm_1980.2493.562 | CC0 |
+| 10c Eagle & Shield single (`ma_q_22988`) | National Postal Museum, Smithsonian | npm_1980.2493.557 | CC0 |
+| 5c Buffalo Balloon imperforate vertical pair (`ma_q_23074`) | National Postal Museum, Smithsonian | npm_0.299565.1 | CC0 |
+| $9 Minerva Newspaper and Periodical single (`ma_q_23080`) | National Postal Museum, Smithsonian | npm_2005.2004.1582 | CC0 |
+| $1.92 Ceres Newspaper and Periodical single (`ma_q_23081`) | National Postal Museum, Smithsonian | npm_2005.2004.1579 | CC0 |
+| $6 Clio Newspaper and Periodical single (`ma_q_23083`) | National Postal Museum, Smithsonian | npm_2005.2004.1581 | CC0 |
+| $24 Peace Newspaper and Periodical single (`ma_q_23086`) | National Postal Museum, Smithsonian | npm_2005.2004.1584 | CC0 |
+| $12 Vesta Newspaper and Periodical single (`ma_q_23087`) | National Postal Museum, Smithsonian | npm_2005.2004.1583 | CC0 |
+| $36 Commerce Newspaper and Periodical single (`ma_q_23088`) | National Postal Museum, Smithsonian | npm_2005.2004.1585 | CC0 |
+| 3c Flagship of Columbus single (`ma_q_23154`) | National Postal Museum, Smithsonian | npm_2008.2006.581 | CC0 |
+| 5c Columbus Soliciting Aid from Isabella single (`ma_q_23170`) | National Postal Museum, Smithsonian | npm_1980.2493.1618 | CC0 |
+| 4c ultramarine Fleet of Columbus single (`ma_q_23171`) | National Postal Museum, Smithsonian | npm_1980.2493.1615 | CC0 |
+| $1 Trans-Mississippi Western Cattle in Storm right arrow block (`ma_q_23249`) | National Postal Museum, Smithsonian | npm_2005.2004.347.1-4 | CC0 |
+| 2c Pan-American Empire State Express Train block of four (`ma_q_23266`) | National Postal Museum, Smithsonian | npm_2005.2004.358.1-4 | CC0 |
+| 4c Pan-American Electric Automobile block of four (`ma_q_23281`) | National Postal Museum, Smithsonian | npm_2005.2004.365.1-4 | CC0 |
+| 10c Pan-American Fast Ocean Navigation block of four (`ma_q_23283`) | National Postal Museum, Smithsonian | npm_2005.2004.383.1-4 | CC0 |
+| 5c Pan-American Bridge at Niagara Falls top arrow block of four (`ma_q_23293`) | National Postal Museum, Smithsonian | npm_2005.2004.369.1-4 | CC0 |
+| 5c Golden Gate block of four (`ma_q_23343`) | National Postal Museum, Smithsonian | npm_2005.2001.121.1-4 | CC0 |

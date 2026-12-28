@@ -380,3 +380,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - No pages of the Qur'an or other holy books, no gods as decoration for fun, no weapons, no battle or killing scenes, no bared breast.
 - Tapes are made by mirroring a strip: never take a strip with writing on it, because the writing would be mirrored too.
 - Before a new kit goes in: the letters in `B` and `N` must be names that the kits already use.
+
+## Stamps of the world, batik (v2.100)
+- Owner's wish (27 Dec 2026): stamps from all over the world as stickers. `ma_q_22xxx` in `data/atlas40.json`, groups `xgStW` (animals, plants), `xgStL` (landscapes, places), `xgStO` (ships, travel, more), shown in every theme (block v2.75). Only stamps issued before 1931 whose public-domain notice was read on the file page, or US stamps of the Smithsonian (CC0). Source and notice of each one in `data/PHOTO-CREDITS.md`.
+- Left out on purpose: signs of hateful regimes, colonial propaganda (for example Congo Free State), war, private addresses. Read all lettering before adding one.
+- Theme `nusan`: pictures `ma_q_21xxx` in `data/atlas39.json`, tapes `bt_*` in `data/tapes10.json`. Batik patterns are drawn by formula (`batik.py`, `own.py`), birds and cloths come from The Metropolitan Museum of Art (CC0). Files: `/mnt/project-files/app/v2.100/`.
