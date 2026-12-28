@@ -469,3 +469,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner (29 Dec 2026): going from the room into a page must be really smooth. Flights have 54 pictures at 60 per second; camera path in `pv60.py` (place and view both come to rest without a kink), pictures in between `warp5.py` (five moods of a place at once), places of the clocks in every second picture (`POS.fl`, 28 entries). Raise `?m=` in `vid` when a film changes. Generator `/mnt/project-files/app/v3.9.2/`.
 - `FLY` moves only `transform` and `opacity` (no `clip-path`: Safari repaints it). The page is built under the film while it is nearly still, then the film fades out. Keep it that way: no view transition after a flight.
 - The wall calendar carries no year any more (`noyear.py` took it out of the finished pictures; in `room.py` leave out the text for the next rendering).
+
+## Learning plant (v3.10)
+- Owner's wish (28 Dec 2026): in Lernen people choose a plant, sow it, and it grows with what they learn. View `#plant`, card `#l43` at the top of `#learn` (block "v3.10"). `S.lpl` = plant now `{k,d,b,m,s}` (kind, day, learned before, growth, step last seen), `S.L.lgar` = greenhouse.
+- `learned()` adds up all kinds of learning; a new learning tool must be added there. `NEED` = growth for each of the eight steps. The plant never withers, shrinks or reminds: watering is only a kind gesture.
+- Pictures `data/look/g/<kind><0-7>.webp` (600 x 800, transparent), our own, generator `/mnt/project-files/app/v3.10/` (`grow.py`, `growh.py`). A new plant needs eight pictures, an entry at the END of `P43` and a name in 11 languages; raise `?m=` in `src` when a picture changes.
