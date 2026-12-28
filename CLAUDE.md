@@ -385,3 +385,11 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner's wish (27 Dec 2026): stamps from all over the world as stickers. `ma_q_22xxx` in `data/atlas40.json`, groups `xgStW` (animals, plants), `xgStL` (landscapes, places), `xgStO` (ships, travel, more), shown in every theme (block v2.75). Only stamps issued before 1931 whose public-domain notice was read on the file page, or US stamps of the Smithsonian (CC0). Source and notice of each one in `data/PHOTO-CREDITS.md`.
 - Left out on purpose: signs of hateful regimes, colonial propaganda (for example Congo Free State), war, private addresses. Read all lettering before adding one.
 - Theme `nusan`: pictures `ma_q_21xxx` in `data/atlas39.json`, tapes `bt_*` in `data/tapes10.json`. Batik patterns are drawn by formula (`batik.py`, `own.py`), birds and cloths come from The Metropolitan Museum of Art (CC0). Files: `/mnt/project-files/app/v2.100/`.
+
+## Looks, day card, gentle motion (v3.0)
+- Owner's wishes (27 and 28 Dec 2026): new colours and design for the whole app; more interactive, but always elegant.
+- `LOOKS` (before `isDark`): nine looks, each with light and dark colours, a deep tone and one painting in `data/look/` (`<look>.webp`, `<look>-s.webp`, area pictures `a-*.webp`; raise `?m=` when a picture changes). `S.lk` = look, `S.lko` = 1 own colours (background, accent, dark background one by one), `S.lks` = the question on Home was answered. `AREAC` = accent of each area; own colours and the colours of Planner and Journal win. Text contrast at least 4.5:1 in light and dark: check with `/mnt/project-files/app/v3.0/con.py` before changing a colour.
+- Paintings: only `isPublicDomain` works of The Met by painters dead for more than 70 years, credits in `data/PHOTO-CREDITS.md`; crop only.
+- `#day30` ("Your day" on Home): ring with one part per topic (to-dos, water, habits, mood, focus); `upd()` changes only what moved. It always works on `TODAY`, never on `cur`.
+- Motion: short (under half a second), only after a tap or on a new page, always switched off with `prefers-reduced-motion`. No sounds, no confetti, nothing that blinks. `render()` of the same page must not animate.
+- Swipe left or right changes the day on `#today` and `#journal`; never start it on fields, canvases, scrolling rows or at the screen edge (back gesture of iOS).

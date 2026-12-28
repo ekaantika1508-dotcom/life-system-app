@@ -4710,3 +4710,24 @@ Real stamps issued before 1931. The files from Wikimedia Commons carry the publi
 | 10c Pan-American Fast Ocean Navigation block of four (`ma_q_23283`) | National Postal Museum, Smithsonian | npm_2005.2004.383.1-4 | CC0 |
 | 5c Pan-American Bridge at Niagara Falls top arrow block of four (`ma_q_23293`) | National Postal Museum, Smithsonian | npm_2005.2004.369.1-4 | CC0 |
 | 5c Golden Gate block of four (`ma_q_23343`) | National Postal Museum, Smithsonian | npm_2005.2001.121.1-4 | CC0 |
+
+## Added in v3.0.0: paintings of the app's looks (`data/look/`)
+
+Works marked as public domain and released under CC0 by The Metropolitan Museum of Art (Open Access). PFLEGIORA only cropped them. The museum does not endorse this app. `batik.webp` is drawn by PFLEGIORA.
+
+| File | Work | Artist | Source | Licence |
+|---|---|---|---|---|
+| `atelier.webp` | Wheat Field with Cypresses | Vincent van Gogh, 1889 | [link](https://www.metmuseum.org/art/collection/search/436535) | CC0 |
+| `rose.webp` | Women Picking Olives | Vincent van Gogh, 1889 | [link](https://www.metmuseum.org/art/collection/search/436536) | CC0 |
+| `lagoon.webp` | The Gulf of Marseille Seen from L'Estaque | Paul Cézanne, ca. 1885 | [link](https://www.metmuseum.org/art/collection/search/435872) | CC0 |
+| `forest.webp` | Jalais Hill, Pontoise | Camille Pissarro, 1867 | [link](https://www.metmuseum.org/art/collection/search/437299) | CC0 |
+| `autumn.webp` | Autumn Oaks | George Inness, ca. 1878 | [link](https://www.metmuseum.org/art/collection/search/11227) | CC0 |
+| `moon.webp` | Winter Scene in Moonlight | Henry Farrer, 1869 | [link](https://www.metmuseum.org/art/collection/search/16577) | CC0 |
+| `iris.webp` | Irises | Vincent van Gogh, 1890 | [link](https://www.metmuseum.org/art/collection/search/436528) | CC0 |
+| `dawn.webp` | Sunset | John Frederick Kensett, 1872 | [link](https://www.metmuseum.org/art/collection/search/11324) | CC0 |
+| `a-learn.webp` | The Banker's Table | William Michael Harnett, 1877 | [link](https://www.metmuseum.org/art/collection/search/10994) | CC0 |
+| `a-journal.webp` | Oleanders | Vincent van Gogh, 1888 | [link](https://www.metmuseum.org/art/collection/search/436530) | CC0 |
+| `a-planner.webp` | The Garden of the Tuileries on a Spring Morning | Camille Pissarro, 1899 | [link](https://www.metmuseum.org/art/collection/search/437313) | CC0 |
+| `a-scrap.webp` | Still Life with Apples and a Pot of Primroses | Paul Cézanne, ca. 1890 | [link](https://www.metmuseum.org/art/collection/search/435882) | CC0 |
+| `a-pflege.webp` | Still Life with Pansies | Henri Fantin-Latour, 1874 | [link](https://www.metmuseum.org/art/collection/search/436294) | CC0 |
+| `a-app.webp` | View of Marly-le-Roi from Coeur-Volant | Alfred Sisley, 1876 | [link](https://www.metmuseum.org/art/collection/search/437682) | CC0 |
