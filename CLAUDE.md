@@ -524,3 +524,12 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 
 ## Routine check (since 29 Dec 2026)
 - Owner's wish: the app is checked every 6 months (8 January and 8 July) for bugs, security and scientific updates; the website does the same on 5 January and 5 July.
+
+## The house (v3.20)
+- Owner's wish (29 Dec 2026): the app is a house one can walk through. Home stays the main room; behind it lie `#rooms/<key>`: planner, kitchen, living, garden, study, studio, care (nursing roles only). The ordinary menu stays exactly as it is; the rooms are an extra way.
+- Block "v3.20.0": `TH[room]()` lists the things `[key, name, pages]`; a thing with several pages asks first (`#ch60`). Pages that do not fit the person stay out (`can`). `data-to` = the exact card on the page (`X60.to`). A new page of the app gets a place on a thing here, in the same release.
+- `H` = places of things, clock and live boards in 0 to 1 plus their depth, written by the build from the 3D scene. After any change to a scene render the room again and build again.
+- The room block of v3.3 draws all rooms: `RM60()` = room from the address, '' = main room. Pictures `data/look/r/<room>-<mood>.webp` (five moods), `<room>-z.png` depth (white = near), `garden-w.png` leaves that move, `t/<room>-<mood>.webp` for the plan of the house (`HS60`). Raise `?m=` in `pic`, `HS60` and the depth address when a picture changes.
+- A page opened from a room leads back into that room (`X60.fr`, read by `upOf`) until the person uses the menu. Test it on the phone after changes to the navigation.
+- Month board, menu board and shopping note show the person's real entries (`LIVE60`); the pictures themselves are blank there. Clocks have no hands in the picture.
+- Texts `/mnt/project-files/app/v3.20/build/t60.py`, scenes and light `/mnt/project-files/app/v3.20/gen/` (`moods.py ROOM WIDTH SAMPLES`: sun, sky, lamps and windows are rendered apart and mixed into five moods).
