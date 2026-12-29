@@ -488,3 +488,12 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Tests draw 3D in software and are slower: run the app check in parts (phone and desktop apart).
 - Files: `/mnt/project-files/app/v3.12/`.
 - The website (pflegiora.de) and the app belong together (owner, 29 Dec 2026): same colours, same objects, one account (the app's). `SITE50` switches the website card on Home on; set it to 1 only when pflegiora.de really shows the site.
+
+## Term cards, photos of dishes, our story (v3.13)
+- Owner's wishes (29 Dec 2026). View `#pcards` (block "v3.13"), only where `PFV()` is true: cards from the nursing glossary, `S.pgd` direction (0 German first, 1 translation, 2 explanation, 3 mixed), progress `S.pgc[German term]` = [box, due day], saved `S.pgs`, hints `S.pgn`, second language `S.pgl`. It replaced the single flashcard on `#pwords`.
+- Photos of dishes: `data/food.json` `{name of the dish (r[5]): [file, photographer, page]}`, pictures `data/food/<file>.webp` (880 x 660) and `-s.webp`; raise `?m=` in `src` when a picture changes. Only free licences (CC0, public domain, CC BY), photographer, licence and "cropped" always under the photo and in `data/PHOTO-CREDITS.md`. Look at every photo: it must really show this dish, no pork or alcohol, no people, no brands, no watermark. No fitting photo = no photo; never a picture of another dish, never an AI picture shown as a photo.
+- Wikimedia Commons and Openverse block the shared address of the build machine (429): do not work around it. The first photos came from the Open Images index (`/mnt/project-files/app/v3.13/photos/`).
+- Own photo of a dish: `S.L.rph` `[{id,k,ph,h}]`, encrypted, synced and in the backup.
+- Shopping list as text (`FO53.bar`): only open items, amounts, no prices; copy or the share sheet of the device. Nothing is sent by the app itself.
+- "About us" tells the story: it began with making nursing easier to learn (the name comes from Pflege), grew into lessons, app, planner and things for people in other fields; nursing stays the heart. Representative, never a complete list; the website tells the same story. Long lists there are folded (`cut()`).
+- Files: `/mnt/project-files/app/v3.13/`.

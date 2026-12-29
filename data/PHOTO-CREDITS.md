@@ -4731,3 +4731,179 @@ Works marked as public domain and released under CC0 by The Metropolitan Museum 
 
 ## Motif tapes of the themes (v3.9.1)
 `mt_*` in `data/tapes11.json` and `data/tapes12.json`: our own strips, put together from the cut-outs credited above.
+
+## Photos of dishes (v3.13)
+
+`data/food/*.webp`, found through the Open Images dataset. All under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped and reduced in size by us. The photographer is named under each photo in the app, with a link to the photo.
+
+| Dish | Photographer | Source |
+|---|---|---|
+| Tiramisù | Kimberly Vardeman | https://www.flickr.com/photos/kimberlykv/2619681447 |
+| Currywurst | pure man meat | https://www.flickr.com/photos/36870717@N07/3510507808 |
+| Quesadillas | hindyg | https://www.flickr.com/photos/hindyg/8673275899 |
+| Ratatouille | marcusrg | https://www.flickr.com/photos/canoafurada/1462876239 |
+| Pad Thai | John Ong | https://www.flickr.com/photos/puck777/16023212830 |
+| Crêpes | Foodista | https://www.flickr.com/photos/foodista/4940591970 |
+| Minestrone | rusvaplauke | https://www.flickr.com/photos/rusvaplauke/869970713 |
+| Vanilla cupcakes | F_A | https://www.flickr.com/photos/seelensturm/4638586369 |
+| Hummus | jules | https://www.flickr.com/photos/stone-soup/8122949121 |
+| Split pea soup | Qfamily | https://www.flickr.com/photos/dasqfamily/2213950065 |
+| Adobo | Roberto Verzo | https://www.flickr.com/photos/verzo/9348114814 |
+| Sauerkraut | david__jones | https://www.flickr.com/photos/cloudsoup/4898162333 |
+| Brigadeiro | Alexandre Hamada Possi | https://www.flickr.com/photos/grandexandi/3321035770/ |
+| Brownies | Bianca Moraes | https://www.flickr.com/photos/twobee/8100347036 |
+| Soda bread | Mike McCune | https://www.flickr.com/photos/mccun934/3363459921 |
+| Gazpacho | Scott Veg | https://www.flickr.com/photos/thrivingveg/9687541069 |
+| Gnocchi di patate | Joy | https://www.flickr.com/photos/joyosity/9368122212 |
+| Banana bread | Suzette - www.suzette.nu | https://www.flickr.com/photos/suzettesuzette/5319955420 |
+| Bread-and-butter pudding | Annie Mole | https://www.flickr.com/photos/anniemole/2798851172 |
+| Rendang | Krista | https://www.flickr.com/photos/scaredykat/3108182888 |
+| Flammkuchen | Jeremy Keith | https://www.flickr.com/photos/adactio/8005102712 |
+| Soto ayam | Alan C. | https://www.flickr.com/photos/alanchan/3994463689 |
+| Cottage pie | Tim Lucas | https://www.flickr.com/photos/toolmantim/3594121861 |
+| Mango lassi | bixentro | https://www.flickr.com/photos/bixentro/5153844495 |
+| Torta di ricotta | fugzu | https://www.flickr.com/photos/70253321@N00/7106008723 |
+| Russischer Zupfkuchen | daspunkt | https://www.flickr.com/photos/daspunkt/8925222720 |
+| No-bake cheesecake | Lori L. Stalteri | https://www.flickr.com/photos/llstalteri/7633785446 |
+| Kısır | F_A | https://www.flickr.com/photos/seelensturm/4411196083 |
+| Scones | Jeremy Keith | https://www.flickr.com/photos/adactio/42127069 |
+| Zitronentarte | ppc1337 | https://www.flickr.com/photos/wihel/14151285744 |
+| Jägerschnitzel | Stephan Mosel | https://www.flickr.com/photos/moe/9255412508 |
+| Roti john | Geoffrey Rhodes | https://www.flickr.com/photos/20940650@N07/5053181097 |
+| Chili con carne | homecooked by deedee | https://www.flickr.com/photos/29850859@N05/3355112630 |
+| Rohrnudeln | Sven | https://www.flickr.com/photos/eleos/3906176967 |
+| Bienenstich | Hendryk Schäfer | https://www.flickr.com/photos/dogma_p/15004684861 |
+| Nasi goreng | shankar s. | https://www.flickr.com/photos/shankaronline/11967588375 |
+| Gulyás | Breville USA | https://www.flickr.com/photos/breville/8736371906 |
+| Tortilla de patatas | Javier Lastras | https://www.flickr.com/photos/jlastras/2423037543 |
+| Shakshuka | Joy | https://www.flickr.com/photos/joyosity/14288758258 |
+| Paska | Michael Himbeault | https://www.flickr.com/photos/riebart/4489489923 |
+| Scotch shortbread | Luca Nebuloni | https://www.flickr.com/photos/nebulux/10513569756 |
+| Kedgeree | jules | https://www.flickr.com/photos/stone-soup/4461810372 |
+| Bratapfel | Stephan Mosel | https://www.flickr.com/photos/moe/11241814675 |
+| Franzbrötchen | Breville USA | https://www.flickr.com/photos/breville/8736318712 |
+| Tahu gejrot | Danumurthi Mahendra | https://www.flickr.com/photos/dmahendra/6175869570 |
+| Ikan bakar | closari | https://www.flickr.com/photos/closari/2437372649 |
+| Birchermüesli | Joy | https://www.flickr.com/photos/joyosity/14346587782 |
+| Rohkostsalat | Seph Swain | https://www.flickr.com/photos/seph_swain/4508804448 |
+| Pecel | nugroho adhi | https://www.flickr.com/photos/alonrider/4992288990 |
+| Apfelstrudel | Roberto Verzo | https://www.flickr.com/photos/verzo/16122330828 |
+| Gado-gado | Monica Arellano-Ongpin | https://www.flickr.com/photos/maong/4448026353 |
+| Soto Banjar | closari | https://www.flickr.com/photos/closari/2440446156 |
+| Bobotie | Frank Steiner | https://www.flickr.com/photos/franksteiner/6983030010 |
+| Mousse au chocolat | mari | https://www.flickr.com/photos/birdies-perch/406877350 |
+| Klappertaart | basibanget | https://www.flickr.com/photos/basibanget/4910085014 |
+| Maultaschen | Jeremy Keith | https://www.flickr.com/photos/adactio/13879055795 |
+| Choriatiki | Konstantinos Koukopoulos | https://www.flickr.com/photos/kkoukopoulos/9769666184 |
+| Irish stew | jeffreyw | https://www.flickr.com/photos/jeffreyww/13393166514 |
+| Kokosmakronen | Maja Dumat | https://www.flickr.com/photos/blumenbiene/5099690864 |
+| Donauwelle | Frank Steiner | https://www.flickr.com/photos/franksteiner/14458108136 |
+| Buchteln | distelfliege | https://www.flickr.com/photos/distelfliege/13974475079 |
+| Vanillekipferl | Roberto Verzo | https://www.flickr.com/photos/verzo/8314603948 |
+| Otak-otak | insatiablemunch | https://www.flickr.com/photos/insatiablemunchies/15441634810 |
+| Pepes ayam | MangAndri Kasep | https://www.flickr.com/photos/andri_suprihadi/4278258525 |
+| Ayam penyet | Emran Kassim | https://www.flickr.com/photos/emrank/8597860298 |
+| Mercimek çorbası | F_A | https://www.flickr.com/photos/seelensturm/3836993624 |
+| Gỏi cuốn bowl | tomatoes and friends | https://www.flickr.com/photos/tomatoesandfriends/7242348804 |
+| Baking powder biscuits | Stacy Spensley | https://www.flickr.com/photos/notahipster/4218173527/ |
+| Griddle cakes | Daniel Zemans | https://www.flickr.com/photos/28655296@N05/13075444795 |
+| Biji salak | Ema Yudistira | https://www.flickr.com/photos/emayudist/2870116400 |
+| Koshari | watashiwani | https://www.flickr.com/photos/yukochatulapoly/5440563336 |
+| Bihun goreng | Naotake Murayama | https://www.flickr.com/photos/naotakem/7812691304 |
+| แกงกะหรี่ | H. Michael Karshis | https://www.flickr.com/photos/hmk/10861885265 |
+| Anzac biscuits | Tristan Ferne | https://www.flickr.com/photos/tristanf/2409458305 |
+| Labskaus | Konstantinos Dafalias | https://www.flickr.com/photos/72906133@N00/6062359957 |
+| Risotto coi pomodori | blue.tofu | https://www.flickr.com/photos/bluetofu/2063595395 |
+| Rhabarberkuchen | suggo | https://www.flickr.com/photos/64443454@N00/158819656 |
+| Marmorkuchen | NKMphotos (DoodleMom) | https://www.flickr.com/photos/scrapgeek/21236682195 |
+| Sambal tempe | Crave Malay Mail | https://www.flickr.com/photos/cravemmail/7701416856 |
+| Hühnersuppe | nayrb7 | https://www.flickr.com/photos/nayrb7/458225230 |
+| Backfisch | Markus Jakobs | https://www.flickr.com/photos/essenstweet/14235478629 |
+| Plecing kangkung | Jos Dielis | https://www.flickr.com/photos/dielis/3866543857 |
+| Sate maranggi | Maurina Rara | https://www.flickr.com/photos/maurina/9760959533 |
+| Kürbissuppe | Hendryk Schäfer | https://www.flickr.com/photos/dogma_p/15498068232 |
+| Zwiebelbrot | Maja Dumat | https://www.flickr.com/photos/blumenbiene/10859588685 |
+| Nasi kuning | zoetnet | https://www.flickr.com/photos/zoetnet/4257933194 |
+| Grünkohlsalat | Lablascovegmenu | https://www.flickr.com/photos/lablasco/7900469348 |
+| Spaghettieis | Christian Cable | https://www.flickr.com/photos/nexus_icon/1191717420 |
+| Windbeutel | Yvonne Esperanza | https://www.flickr.com/photos/yvonsita/2968910506 |
+| Rührei mit Spinat und Brot | Katherine Lim | https://www.flickr.com/photos/ultrakml/8121597563 |
+| Erbsencremesuppe mit Minze | saragoldsmith | https://www.flickr.com/photos/saragoldsmith/2447987034 |
+| Schoko-Rote-Bete-Kuchen | eatingeast | https://www.flickr.com/photos/eatingeast/4982203351 |
+| Tassenkuchen | Martin Cooper | https://www.flickr.com/photos/m-a-r-t-i-n/16614943735 |
+| Schokoladenkuchen | Chocolate-Dessert-Recipes.com | https://www.flickr.com/photos/66677611@N08/6064302961 |
+| Schoko-Kirsch-Kuchen | veggiefrog | https://www.flickr.com/photos/veggiefrog/4760826606 |
+| Spaghetti al pomodoro | Naotake Murayama | https://www.flickr.com/photos/naotakem/9031190726 |
+| Gurkensalat | Christopher Paquette | https://www.flickr.com/photos/chpaquette/3674727367 |
+| Ayam kecap | Elsie Hui | https://www.flickr.com/photos/elsiehui/12425734214 |
+| Kirsch-Käsekuchen | Tracy Hunter | https://www.flickr.com/photos/tracyhunter/110288862 |
+| Nudelsalat | Chelsea Nesvig | https://www.flickr.com/photos/ozmafan/4773423340 |
+| Sup bakso ikan | Reedz Malik | https://www.flickr.com/photos/anakbrunei/8683832901 |
+| Kwetiau goreng | Paul Keller | https://www.flickr.com/photos/paulk/4402945427 |
+| Perkedel jagung | Gavin Tapp | https://www.flickr.com/photos/92795775@N00/4469193010 |
+| Peanut cookies | Brian Schwenk | https://www.flickr.com/photos/bschwenk/5361021874 |
+| Hähnchen in Sahnesoße | Kristin | https://www.flickr.com/photos/kerotab/15345501258 |
+| Möhrenkuchen | Phil Parker | https://www.flickr.com/photos/45131642@N00/6716176419 |
+| Gebrannte Mandeln | Steven Depolo | https://www.flickr.com/photos/stevendepolo/16849138128 |
+| Pepes tahu | Andrea Nguyen | https://www.flickr.com/photos/andrea_nguyen/5334326270 |
+| Ayam bakar madu | jeffreyw | https://www.flickr.com/photos/jeffreyww/6630284309 |
+| Schokowaffeln | @gueamu | https://www.flickr.com/photos/amu/4985602920/ |
+| Lumpia goreng ayam | Michael Ocampo | https://www.flickr.com/photos/coolmikeol/4844977788 |
+| Apfeltaschen | Laura | https://www.flickr.com/photos/twonickels/293924820 |
+| Arroz doce | Kimberly Vardeman | https://www.flickr.com/photos/kimberlykv/2858139997 |
+| Heidelbeer-Buttermilch-Kuchen | Luca Hammer | https://www.flickr.com/photos/8573146@N04/14476276149 |
+| Pisang cokelat | Dani Lurie | https://www.flickr.com/photos/slushpup/4320427892 |
+| Bolu pisang | Nicole Davis | https://www.flickr.com/photos/talkingtourism/5743859773 |
+| Baked macaroni with cheese | Tony Alter | https://www.flickr.com/photos/78428166@N00/4369401708 |
+| Heidelbeermuffins | Jo | https://www.flickr.com/photos/jshontz/7159612575 |
+| Fischfrikadellen | The Travelista | https://www.flickr.com/photos/travelista/7563212160 |
+| Apfelmuffins | ppc1337 | https://www.flickr.com/photos/wihel/16051002257 |
+| Lauchtorte | Squirrel Nation | https://www.flickr.com/photos/squirrelnation/7892669416 |
+| Bubur ayam | ssour | https://www.flickr.com/photos/camusa/1233756579 |
+| Nasi goreng ayam | Patrick Woodward | https://www.flickr.com/photos/patrickwoodward/2208031777/ |
+| Kartoffelbrot | Bart Everson | https://www.flickr.com/photos/editor/6220277856 |
+| Tomatencremesuppe | dirt | https://www.flickr.com/photos/dirt/406107725 |
+| Zimtschnecken | Serene Vannoy | https://www.flickr.com/photos/serenejournal/2051488989 |
+| Ikan kukus jahe | jules | https://www.flickr.com/photos/stone-soup/7264769500 |
+| Erdbeermarmelade | Andrew Beeston | https://www.flickr.com/photos/ants88/8005169236 |
+| Ananaskuchen | Kimberly Vardeman | https://www.flickr.com/photos/kimberlykv/5060858499 |
+| Orangenkuchen | Daniel Paixão Fontes | https://www.flickr.com/photos/danielpaixao/3736752555 |
+| Spargelcremesuppe | julie corsi | https://www.flickr.com/photos/corsinet/7291055850 |
+| Kartoffelgratin | Rooey202 | https://www.flickr.com/photos/rooey/6851240883/ |
+| Kartoffelsuppe | Celeste Lindell | https://www.flickr.com/photos/averagejane/2238550149 |
+| Lumpia sayur | Mae Catherine Melchor | https://www.flickr.com/photos/43584526@N06/8274381746 |
+| Tumis kangkung | Irwandy Mazwir | https://www.flickr.com/photos/irwandy/2881846345 |
+| Koloke ayam | livininoblivion | https://www.flickr.com/photos/pinayako/2200183315 |
+| Zwetschgenkuchen | Roberto Verzo | https://www.flickr.com/photos/verzo/6081848355 |
+| Bakpao ayam | Elsie Hui | https://www.flickr.com/photos/elsiehui/12918248134 |
+| Acar timun | James | https://www.flickr.com/photos/71217725@N00/143556563 |
+| Couscous aux légumes | Yvette  Tan | https://www.flickr.com/photos/glossmania/20942763202 |
+| Fischfilet Müllerin | Geoff Peters | https://www.flickr.com/photos/gpeters/13660264495 |
+| Vanillepudding | Dutchful Thinking | https://www.flickr.com/photos/dutchfulthinking/7779149550 |
+| Erdbeermuffins | kae71463 | https://www.flickr.com/photos/75231152@N00/5518237748 |
+| Karottensalat mit Rosinen | Paul Downey | https://www.flickr.com/photos/psd/8237911 |
+| Walnussbrot | Rebecca Siegel | https://www.flickr.com/photos/grongar/5625932402 |
+| Roti sobek | fugzu | https://www.flickr.com/photos/70253321@N00/9784430512 |
+| Heidelbeerkuchen | Vegan Feast Catering | https://www.flickr.com/photos/veganfeast/4824752531 |
+| Brathähnchen | Annie Mole | https://www.flickr.com/photos/anniemole/3137187851 |
+| Rösti-Ecken | Jaro Larnos | https://www.flickr.com/photos/jlarnos/8333210022 |
+| Kräuteromelett | Tony Alter | https://www.flickr.com/photos/78428166@N00/5344967500 |
+| Fächerkartoffeln | Glenn Dettwiler | https://www.flickr.com/photos/swisschef/17649593229 |
+| Schweineohren | Valters Krontals | https://www.flickr.com/photos/themoonkeeper/8503554446/ |
+| Gulai ikan | Biyu Lau | https://www.flickr.com/photos/plain_queen/3562412876 |
+| Bohnensalat | Drickp | https://www.flickr.com/photos/78377998@N08/8996975136 |
+| Soun goreng | Calgary Reviews | https://www.flickr.com/photos/calgaryreviews/5737510468 |
+| Mohnkuchen | Betsy Weber | https://www.flickr.com/photos/betsyweber/3679874866 |
+| Buttermilchwaffeln | Breville USA | https://www.flickr.com/photos/breville/16035790791 |
+| Spitzbuben | Divya Kudua | https://www.flickr.com/photos/dkudua/5599874235 |
+| Dinkelbrot | poppet with a camera | https://www.flickr.com/photos/infobunny/6823374137 |
+| Lauchcremesuppe | jeffreyw | https://www.flickr.com/photos/jeffreyww/5849815506 |
+| Nasi goreng nanas | Colin McMillen | https://www.flickr.com/photos/colinmcmillen/940538285 |
+| Puding karamel | DeepBluC | https://www.flickr.com/photos/deepsphotos/4763821781 |
+| Bananenbrot | Whitney | https://www.flickr.com/photos/whitneyinchicago/4413479661 |
+| Pai cokelat | Arnold Gatilao | https://www.flickr.com/photos/arndog/1363586393 |
+| Herzwaffeln | yaybiscuits123 | https://www.flickr.com/photos/33755808@N08/3805631916 |
+| Kartoffelpuffer | Vegan Feast Catering | https://www.flickr.com/photos/veganfeast/4164551281 |
+| Bihun kari | Vincent Chow | https://www.flickr.com/photos/_vincent/3697693704 |
+| Kue sus vla | The Integer Club | https://www.flickr.com/photos/integer_club/9321682616 |
+| Sate ayam | Andrew Abogado | https://www.flickr.com/photos/ajabogado/7690698678 |
