@@ -509,4 +509,4 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Never edit the JSON by hand: source `cases*.txt` and checker `mkc.py` in `/mnt/project-files/app/v3.15/`. A new source needs its host in `TR68`.
 - Every reason follows a source that was really read. No doses. The right answer must not stand out by its length. Medicines only "as ordered" or "by the emergency plan of your workplace".
 - Never announce or date an episode that is not out yet, never draw Ora. Always say that this is our own practice material, not official exam questions.
-- Episodes 1 to 4, 8, 9 and 11 to 18 are done; 5, 6, 7 and 10 are covered by the open cases `c` (delirium, pressure ulcer, sepsis, heart failure); 19 to 28 come next.
+- Done: episodes 1 to 4, 8, 9 and 11 to 28 (24 cases, 107 questions, v3.16); 5, 6, 7 and 10 are covered by the open cases `c` (delirium, pressure ulcer, sepsis, heart failure). Sources of 19 to 28: `/mnt/project-files/app/v3.16/`. When cases are added, change the number in the feature line `G` of the block "v3.15" (11 languages).
