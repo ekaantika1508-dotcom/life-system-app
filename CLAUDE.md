@@ -503,3 +503,10 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Search: Openverse API (registered with the owner's yes; the key is not in the repository), sources Flickr and StockSnap, only CC BY, CC0 and public domain. `/mnt/project-files/app/v3.14/photos/`: `q.py` search, `sc.py` + `rk.py` sort by beauty and fit, `mk.py` build from the choice made by eye. Leave out photographers known for claiming money from users of their free photos. Pexels gives no new API keys at the moment and forbids collecting in bulk without one: do not download from there.
 - `data/food.json`: fourth value = licence (`b20` = CC BY 2.0 and default, `b30`, `b40`, `z` = CC0, `p` = public domain mark).
 - `E54` (block "v3.14") = all parts of PFLEGIORA on "About us" and on the ecosystem page: YouTube with Ora (learning in depth), Instagram and TikTok (one minute), both free; Lernen, Design, app; "with head, hands and heart". Keep it in step with the website.
+
+## Case training from the Ora lessons (v3.15)
+- Owner's wish (29 Dec 2026): exam training with the case examples of the Ora animation. Part "Cases step by step" on `#exam` (block "v3.15", `C55`, helpers `Q54`), only for nursing roles like the rest of the page. Data `data/pquiz.json` key `k`: `[id, title, situation, [[source, question, [right, wrong, wrong, wrong], reason]], what to remember]`, all `de|en|id`; the id is `k` + number of the episode, never reuse one. Best result `S.pqk[id]` = [right, day].
+- Never edit the JSON by hand: source `cases*.txt` and checker `mkc.py` in `/mnt/project-files/app/v3.15/`. A new source needs its host in `TR68`.
+- Every reason follows a source that was really read. No doses. The right answer must not stand out by its length. Medicines only "as ordered" or "by the emergency plan of your workplace".
+- Never announce or date an episode that is not out yet, never draw Ora. Always say that this is our own practice material, not official exam questions.
+- Episodes 1 to 4, 8, 9 and 11 to 18 are done; 5, 6, 7 and 10 are covered by the open cases `c` (delirium, pressure ulcer, sepsis, heart failure); 19 to 28 come next.
