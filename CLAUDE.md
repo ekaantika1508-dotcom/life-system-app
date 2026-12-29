@@ -515,3 +515,12 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner (29 Dec 2026): the photos were still not beautiful. Start from beauty, then find the recipe that fits: the most beautiful free photos first (photographers with a clean, bright style, StockSnap), never a mediocre photo because a dish has none. 172 dishes have a photo; 103 weak ones were removed on purpose, do not bring them back.
 - Every photo is looked at large before the release, with the ingredients of the recipe next to it. Leave out a photo with something visible that the recipe does not contain as a main part.
 - Scripts and choice: `/mnt/project-files/app/v3.18.0/` (`c1.py` candidates, `b.py` crop and sheets, `z.json` crops).
+
+## Back on large screens (v3.19)
+- Owner (29 Dec 2026): on a laptop there was no way back except the browser's arrow. From 901 px every page except Home has `.dback` at the top left (`BACK58`, block "v3.19.0"): it leads to the page the person came from, after a fresh start one level up (`upOf`). On phones `.mback` stays as it is. An open recipe closes first.
+- The bar is transparent at the top of the page and solid while scrolling (`body.sc58`); in the scrapbook editor and the PDF planner it does not stick, because their tools stand there. A new page needs nothing; a new sticky toolbar must leave 70 px at the top.
+
+- `L[l].gSteps` is a getter (it hides the course): a new list assigned to it is ignored. Change a step in place (`gSteps[0][1]+=…`) and look at `#guide` afterwards. `gIntro` is `[title, text]`.
+
+## Routine check (since 29 Dec 2026)
+- Owner's wish: the app is checked every 6 months (8 January and 8 July) for bugs, security and scientific updates; the website does the same on 5 January and 5 July.
