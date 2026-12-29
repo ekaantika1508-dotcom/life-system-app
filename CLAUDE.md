@@ -510,3 +510,8 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Every reason follows a source that was really read. No doses. The right answer must not stand out by its length. Medicines only "as ordered" or "by the emergency plan of your workplace".
 - Never announce or date an episode that is not out yet, never draw Ora. Always say that this is our own practice material, not official exam questions.
 - Done: episodes 1 to 4, 8, 9 and 11 to 28 (24 cases, 107 questions, v3.16); 5, 6, 7 and 10 are covered by the open cases `c` (delirium, pressure ulcer, sepsis, heart failure). Sources of 19 to 28: `/mnt/project-files/app/v3.16/`. When cases are added, change the number in the feature line `G` of the block "v3.15" (11 languages).
+
+## Stricter photos of dishes (v3.18)
+- Owner (29 Dec 2026): the photos were still not beautiful. Start from beauty, then find the recipe that fits: the most beautiful free photos first (photographers with a clean, bright style, StockSnap), never a mediocre photo because a dish has none. 172 dishes have a photo; 103 weak ones were removed on purpose, do not bring them back.
+- Every photo is looked at large before the release, with the ingredients of the recipe next to it. Leave out a photo with something visible that the recipe does not contain as a main part.
+- Scripts and choice: `/mnt/project-files/app/v3.18.0/` (`c1.py` candidates, `b.py` crop and sheets, `z.json` crops).

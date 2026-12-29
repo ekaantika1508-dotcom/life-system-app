@@ -4732,230 +4732,179 @@ Works marked as public domain and released under CC0 by The Metropolitan Museum 
 ## Motif tapes of the themes (v3.9.1)
 `mt_*` in `data/tapes11.json` and `data/tapes12.json`: our own strips, put together from the cut-outs credited above.
 
-## Photos of dishes (v3.14)
+## Photos of dishes (v3.18)
 
-`data/food/*.webp`, found through Openverse (Flickr) and the Open Images dataset. CC BY, CC0 or public domain, cropped and reduced in size by us. The photographer and the licence stand under each photo in the app.
+`data/food/*.webp`, found through Openverse (Flickr, StockSnap) and the Open Images dataset. CC BY, CC0 or public domain, cropped and reduced in size by us. The photographer and the licence stand under each photo in the app.
 
-- No-bake cheesecake: Lori L. Stalteri, CC BY 2.0, https://www.flickr.com/photos/llstalteri/7633785446
+- Nasi goreng: hpgonline, CC BY 2.0, https://www.flickr.com/photos/57899191@N02/5330506374
+- Choriatiki: ralph and jenny, CC BY 2.0, https://www.flickr.com/photos/92269745@N00/7846872334
+- Scones: Helen.Yang, CC BY 2.0, https://www.flickr.com/photos/61310814@N05/19345816023
+- Soda bread: Matt Bango, CC0, https://stocksnap.io/photo/homemade-bread-BBKT99QQYN
+- Minestrone: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/8503943169
+- Mousse au chocolat: Brooke Lark, CC0, https://stocksnap.io/photo/strawberry-raspberry-PO80QPCZPH
+- Käsekuchen: zingyyellow...!, CC BY 2.0, https://www.flickr.com/photos/28576278@N03/3375309464
+- Versunkener Apfelkuchen: blumenbiene, CC BY 2.0, https://www.flickr.com/photos/47439717@N05/44171198905
+- Gnocchi di patate: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/37680857941
+- Frittata di cipolle: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/38771548911
+- Kartoffelsuppe: illustir, CC BY 2.0, https://www.flickr.com/photos/12505664@N00/10535931635
+- Berry muffins: StuartWebster, CC BY 2.0, https://www.flickr.com/photos/34883952@N02/4306909293
+- Griddle cakes: Foodie Factor, CC0, https://stocksnap.io/photo/blueberry-pancake-XW4W5IRAJ1
+- Brownies: Helen.Yang, CC BY 2.0, https://www.flickr.com/photos/61310814@N05/20926467606
+- Victoria sandwiches: Sam Cockman, CC BY 2.0, https://www.flickr.com/photos/46005710@N07/5494589833
+- Fischfilet Müllerin: Tim Sullivan, CC0, https://stocksnap.io/photo/gourmet-food-AW3QDDIGZP
+- Kürbissuppe: ella.o, CC BY 2.0, https://www.flickr.com/photos/155807330@N05/32881733498
+- Bauernbrot: Matt Bango, CC0, https://stocksnap.io/photo/homemade-bread-WOBV6IVUD0
+- Butterplätzchen: Travel Photographer, CC0, https://stocksnap.io/photo/milk-cookies-9DVQJLHMSQ
+- Rote Grütze: JESHOOTS.com, CC0, https://stocksnap.io/photo/strawberries-strawberry-2D90A259F0
+- Martabak telur: wasis_i, CC BY 2.0, https://www.flickr.com/photos/90826378@N03/8639562654
+- Fischfrikadellen: bloomsburys, CC BY 2.0, https://www.flickr.com/photos/48086813@N03/4815062471
+- Rote-Bete-Salat: mikaelsoderberg, CC BY 2.0, https://www.flickr.com/photos/35130206@N03/52292092275
+- Herzwaffeln: Yoori Koo, CC0, https://stocksnap.io/photo/pancake-fruits-XI7CBAU8AV
+- Schokoladenkuchen: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/13548575783
+- Nusskuchen: Lisa Fotios, CC0, https://stocksnap.io/photo/sliced-cake-8BQP0WNPMH
+- Zitronenkuchen: timquijano, CC BY 2.0, https://www.flickr.com/photos/7527824@N04/6747165369
+- Russischer Zupfkuchen: daspunkt, CC BY 2.0, https://www.flickr.com/photos/30850308@N08/8925257290
+- Biskuitrolle: t-mizo, CC BY 2.0, https://www.flickr.com/photos/47626742@N07/6825556586
+- Karottenkuchen vom Blech: Lisa Fotios, CC0, https://stocksnap.io/photo/carrot-cake-A48UPBB6XM
+- Zimtschnecken: Snufkin, CC0, https://stocksnap.io/photo/cinnamon-roll-Z60VG68WD0
+- Lebkuchenmänner: Jennifer Pallian, CC0, https://stocksnap.io/photo/bread-breakfast-U7QZYEYGTA
+- Haferflockenplätzchen: Stacy Spensley, CC BY 2.0, https://www.flickr.com/photos/21001756@N06/4054380865
+- Schoko-Haferkekse: Steam Pipe Trunk Distribution Venue, CC BY 2.0, https://www.flickr.com/photos/65067366@N00/53751155864
+- Weihnachtsplätzchen mit Guss: Dano, CC BY 2.0, https://www.flickr.com/photos/36101697408@N01/316665183
+- Schmalzkuchen: City Foodsters, CC BY 2.0, https://www.flickr.com/photos/89060048@N03/9863941013
+- Rosenkuchen: Rachel Tayse, CC BY 2.0, https://www.flickr.com/photos/11921146@N03/4138415452
+- Buttermilchwaffeln: Humphrey Muleba, CC0, https://stocksnap.io/photo/waffles-breakfast-P3NGIKBIFL
+- Dinkelbrot: Foodie Girl, CC0, https://stocksnap.io/photo/homemade-bread-K29ICWKYUO
+- Buttermilchbrot: Stacy Spensley, CC BY 2.0, https://www.flickr.com/photos/21001756@N06/4336955050
+- Zwiebelbrot: blumenbiene, CC BY 2.0, https://www.flickr.com/photos/47439717@N05/10859915253
+- Körnerbrötchen: Tim Reckmann | a59.de, CC BY 2.0, https://www.flickr.com/photos/115225894@N07/14040684532
+- Rosinenstuten: Nic and Kier, CC BY 2.0, https://www.flickr.com/photos/38515008@N06/14442643582
+- Lachsaufstrich: Christine Siracusa, CC0, https://stocksnap.io/photo/food-bread-9110A28WVD
+- Erdbeermarmelade: Jonathan Pielmayer, CC0, https://stocksnap.io/photo/jam-sandwich-MXF29EEJVG
+- Tomatencremesuppe: Jitney58, CC BY 2.0, https://www.flickr.com/photos/42761758@N08/23881815142
+- Brathähnchen: simpleprovisions, CC BY 2.0, https://www.flickr.com/photos/80665970@N03/15365376224
+- Lachs mit Dillsoße: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/15008361037
+- Kirsch-Käsekuchen: RichardBH, CC BY 2.0, https://www.flickr.com/photos/81076746@N00/46558593041
+- Pflaumenkuchen mit Rührteig: seelensturm, CC BY 2.0, https://www.flickr.com/photos/61404197@N00/6339198739
+- Erdbeer-Biskuitboden: adactio, CC BY 2.0, https://www.flickr.com/photos/74105777@N00/2479575937
+- Johannisbeer-Streuselkuchen: Freestocks.org, CC0, https://stocksnap.io/photo/cake-pie-TKNZMKV0P8
+- Eierlikörkuchen ohne Alkohol: Foodie Girl, CC0, https://stocksnap.io/photo/homemade-cake-IPJ4RYWVJK
+- Himbeer-Sahne-Torte: Tilen Travnik, CC BY 2.0, https://www.flickr.com/photos/50873513@N00/2428389235
+- Kirschtaschen: kurmanstaff, CC BY 2.0, https://www.flickr.com/photos/62558987@N07/49265863668
+- Rhabarber-Vanille-Tarte: Didriks, CC BY 2.0, https://www.flickr.com/photos/49889671@N03/8692820191
+- Erdbeer-Sahne-Torte: princedd, CC BY 2.0, https://www.flickr.com/photos/34226407@N04/4530170352
+- Birnen-Walnuss-Kuchen: The Integer Club, CC BY 2.0, https://www.flickr.com/photos/40231253@N05/7187087199
+- Ananaskuchen: Berries.com, CC BY 2.0, https://www.flickr.com/photos/126560659@N06/30082161463
+- Mohn-Orangen-Kuchen: betsyweber, CC BY 2.0, https://www.flickr.com/photos/34666709@N00/3679056279
+- Mandelkuchen: ella.o, CC BY 2.0, https://www.flickr.com/photos/155807330@N05/48839485951
+- Mohnstollen: blumenbiene, CC BY 2.0, https://www.flickr.com/photos/47439717@N05/6451924035
+- Goldtröpfchentorte: Alisa Anton, CC0, https://stocksnap.io/photo/cake-dessert-J53XVOX9CC
+- Quarkwaffeln: Burst, CC0, https://stocksnap.io/photo/pastry-waffles-XVEL8ZOEW8
+- Tassenkuchen: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/28590794906
+- Apfel-Nuss-Muffins: PersonalCreations.com, CC BY 2.0, https://www.flickr.com/photos/127294011@N07/14888835568
+- Frikadellen in Tomatensoße: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/16431267142
+- Gemüsegulasch mit Kichererbsen: T.Tseng, CC BY 2.0, https://www.flickr.com/photos/68147320@N02/30984331252
+- Kartoffelsuppe mit Lachs: comedy_nose, CC BY 2.0, https://www.flickr.com/photos/23408922@N07/53529941922
+- Erdbeerquark: Karly Gomez, CC0, https://stocksnap.io/photo/strawberry-food-K542STPPVN
+- Kirsch-Joghurt-Eis: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/37680861401
+- Kräuteromelett: Kimtaro, CC BY 2.0, https://www.flickr.com/photos/51035729853@N01/4122446030
+- Nastar nanas: chooyutshing, public domain, https://www.flickr.com/photos/25802865@N08/55167105368
+- Brownies kukus: KJGarbutt, CC BY 2.0, https://www.flickr.com/photos/25187937@N05/5646257189
+- Donat kentang: Holiday Scenes, CC0, https://stocksnap.io/photo/sprinkles-donuts-BVQILZMJUQ
+- Kue butir cokelat: Healthy Living, CC0, https://stocksnap.io/photo/baking-cookies-PLA4NU4AEQ
+- Kue ulang tahun cokelat: Berries.com, CC BY 2.0, https://www.flickr.com/photos/126560659@N06/16459354559
+- Mi kocok Bandung: T.Tseng, CC BY 2.0, https://www.flickr.com/photos/68147320@N02/15056259921
+- Soun goreng: gamene, CC BY 2.0, https://www.flickr.com/photos/12670507@N02/4688382935
+- Pastel: chooyutshing, public domain, https://www.flickr.com/photos/25802865@N08/54873873015
+- Kroket kentang: kurmanstaff, CC BY 2.0, https://www.flickr.com/photos/62558987@N07/25065259820
+- Lumpia Semarang: motiqua, CC BY 2.0, https://www.flickr.com/photos/32889716@N04/6362157241
+- Lumpia goreng ayam: Andrea_Nguyen, CC BY 2.0, https://www.flickr.com/photos/41993463@N08/5788093472
+- Acar timun: streetsoffood, CC BY 2.0, https://www.flickr.com/photos/150596023@N08/51348910022
+- Bakwan jagung udang: kurmanstaff, CC BY 2.0, https://www.flickr.com/photos/62558987@N07/50141887216
+- Bolu gulung selai: Tauralbus, CC BY 2.0, https://www.flickr.com/photos/25507134@N00/48565825617
+- Kue jahe kering: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/6638412387
+- Kue kacang cokelat: Helen.Yang, CC BY 2.0, https://www.flickr.com/photos/61310814@N05/19864472154
+- Pai buah: Thad Zajdowicz, CC BY 2.0, https://www.flickr.com/photos/40632439@N00/15446945533
+- Pai cokelat: arnold | inuyaki, CC BY 2.0, https://www.flickr.com/photos/58819758@N00/3923027821
+- Bakpao ayam: elsie.hui, CC BY 2.0, https://www.flickr.com/photos/91188380@N05/14926709923
+- Sop iga: 加蛋不加價, CC BY 2.0, https://www.flickr.com/photos/37198645@N00/28186125105
+- Udang goreng mentega: McPig, CC BY 2.0, https://www.flickr.com/photos/80264890@N00/384139531
+- Bistik ayam: monirquazi, CC BY 2.0, https://www.flickr.com/photos/36206937@N02/3649822984
 - Zitronentarte: ppc1337, CC BY 2.0, https://www.flickr.com/photos/wihel/14151285744
-- Nasi goreng: shankar s., CC BY 2.0, https://www.flickr.com/photos/shankaronline/11967588375
-- Paska: Michael Himbeault, CC BY 2.0, https://www.flickr.com/photos/riebart/4489489923
-- Kedgeree: jules, CC BY 2.0, https://www.flickr.com/photos/stone-soup/4461810372
-- Franzbrötchen: Breville USA, CC BY 2.0, https://www.flickr.com/photos/breville/8736318712
 - Buchteln: distelfliege, CC BY 2.0, https://www.flickr.com/photos/distelfliege/13974475079
 - Sambal tempe: Crave Malay Mail, CC BY 2.0, https://www.flickr.com/photos/cravemmail/7701416856
-- Kürbissuppe: Hendryk Schäfer, CC BY 2.0, https://www.flickr.com/photos/dogma_p/15498068232
 - Schoko-Kirsch-Kuchen: veggiefrog, CC BY 2.0, https://www.flickr.com/photos/veggiefrog/4760826606
-- Fischfrikadellen: The Travelista, CC BY 2.0, https://www.flickr.com/photos/travelista/7563212160
 - Apfelmuffins: ppc1337, CC BY 2.0, https://www.flickr.com/photos/wihel/16051002257
-- Kartoffelbrot: Bart Everson, CC BY 2.0, https://www.flickr.com/photos/editor/6220277856
 - Ikan kukus jahe: jules, CC BY 2.0, https://www.flickr.com/photos/stone-soup/7264769500
-- Erdbeermarmelade: Andrew Beeston, CC BY 2.0, https://www.flickr.com/photos/ants88/8005169236
 - Zwetschgenkuchen: Roberto Verzo, CC BY 2.0, https://www.flickr.com/photos/verzo/6081848355
-- Vanillepudding: Dutchful Thinking, CC BY 2.0, https://www.flickr.com/photos/dutchfulthinking/7779149550
 - Erdbeermuffins: kae71463, CC BY 2.0, https://www.flickr.com/photos/75231152@N00/5518237748
-- Walnussbrot: Rebecca Siegel, CC BY 2.0, https://www.flickr.com/photos/grongar/5625932402
-- Buttermilchwaffeln: Breville USA, CC BY 2.0, https://www.flickr.com/photos/breville/16035790791
-- Dinkelbrot: poppet with a camera, CC BY 2.0, https://www.flickr.com/photos/infobunny/6823374137
-- Puding karamel: DeepBluC, CC BY 2.0, https://www.flickr.com/photos/deepsphotos/4763821781
 - Kue sus vla: The Integer Club, CC BY 2.0, https://www.flickr.com/photos/integer_club/9321682616
-- Spaghetti al pomodoro: sarahstierch, CC BY 2.0, https://www.flickr.com/photos/7633518@N08/51941505585
-- Crêpes: fred_v, CC BY 2.0, https://www.flickr.com/photos/8514720@N04/8192106303
 - Mercimek çorbası: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/14717052850
 - Hummus: ella.o, CC BY 2.0, https://www.flickr.com/photos/155807330@N05/30863436677
-- Couscous aux légumes: Stacy Spensley, CC BY 2.0, https://www.flickr.com/photos/21001756@N06/3354755768
 - Tamr bil laws: Joanna Slodownik, CC BY 2.0, https://www.flickr.com/photos/34214337@N08/7823562798
 - Shakshuka: joyosity, CC BY 2.0, https://www.flickr.com/photos/33993074@N00/14288758258
-- おにぎり: Helen.Yang, CC BY 2.0, https://www.flickr.com/photos/61310814@N05/28906654040
-- Scones: markhillary, CC BY 2.0, https://www.flickr.com/photos/56087830@N00/3170639945
-- Soda bread: ChrisL_AK, CC BY 2.0, https://www.flickr.com/photos/42769910@N00/11590401885
-- Pepparkakor: comedy_nose, CC BY 2.0, https://www.flickr.com/photos/23408922@N07/45999748402
-- Lohikeitto: comedy_nose, CC0, https://www.flickr.com/photos/23408922@N07/51419093820
-- Barszcz: Pille - Nami-nami, CC BY 2.0, https://www.flickr.com/photos/92846239@N00/1441716420
 - Gulyás: elsie.hui, CC BY 2.0, https://www.flickr.com/photos/91188380@N05/14706147387
-- Banana bread: Beckmann's Old World Bakery, CC BY 2.0, https://www.flickr.com/photos/60413841@N08/5529538337
-- Alfajores: tacowitte, CC BY 2.0, https://www.flickr.com/photos/31817492@N00/29681554812
-- Bobotie: CharmaineZoe's Marvelous Melange, CC BY 2.0, https://www.flickr.com/photos/53499099@N00/42563216242
 - Anzac biscuits: tristanf, CC BY 2.0, https://www.flickr.com/photos/89056504@N00/2409458305
 - Tiramisù: diomedenet, CC BY 2.0, https://www.flickr.com/photos/57166722@N00/4729581401
-- Gazpacho: tomatoes and friends, CC BY 2.0, https://www.flickr.com/photos/49845772@N03/4812761687
-- Kısır: seelensturm, CC BY 2.0, https://www.flickr.com/photos/61404197@N00/5067864951
-- Butter chicken: ppacificvancouver, CC BY 2.0, https://www.flickr.com/photos/46246687@N05/35417976650
-- แกงกะหรี่: Howdy, I'm H. Michael Karshis, CC BY 2.0, https://www.flickr.com/photos/48889115061@N01/10861885265
 - パンケーキ: ajay_suresh, CC BY 2.0, https://www.flickr.com/photos/83136374@N05/41950827231
 - Kladdkaka: Rockspindeln, CC BY 2.0, https://www.flickr.com/photos/53030568@N07/15397641304
 - Vanilla cupcakes: seelensturm, CC BY 2.0, https://www.flickr.com/photos/61404197@N00/4638586359
 - Chili con carne: BobPetUK, CC BY 2.0, https://www.flickr.com/photos/22179048@N05/5194636235
 - Vanillekipferl: blumenbiene, CC BY 2.0, https://www.flickr.com/photos/47439717@N05/23458198102
-- Minestrone: whitneyinchicago, CC BY 2.0, https://www.flickr.com/photos/29298849@N05/5854398395
-- Mousse au chocolat: huber.edith, CC BY 2.0, https://www.flickr.com/photos/110476544@N04/36216260786
-- Hefezopf: mhaller1979, CC BY 2.0, https://www.flickr.com/photos/25400848@N04/12156695654
-- Nasi goreng ayam: theerawat, CC BY 2.0, https://www.flickr.com/photos/27504769@N03/10504996775
 - Risotto coi piselli: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/14953078493
-- Frittata di cipolle: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/37884670765
-- Torta di ricotta: fugzu, CC BY 2.0, https://www.flickr.com/photos/70253321@N00/7106008793
 - Kartoffelsalat: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/284126688
-- Baking powder biscuits: grongar, CC BY 2.0, https://www.flickr.com/photos/70757891@N00/8972565194
-- Berry muffins: Leszek.Leszczynski, CC BY 2.0, https://www.flickr.com/photos/47190679@N06/4606441280
-- Golden corn cake: kae71463, CC BY 2.0, https://www.flickr.com/photos/75231152@N00/8358683480
-- Baked macaroni with cheese: Thriving Vegetarian, CC BY 2.0, https://www.flickr.com/photos/90155432@N02/11888599895
-- Brownies: jeffreyw, CC BY 2.0, https://www.flickr.com/photos/7927684@N03/4448807631
-- Peanut cookies: chooyutshing, CC BY 2.0, https://www.flickr.com/photos/25802865@N08/54280628760
-- Bread-and-butter pudding: heatheronhertravels, CC BY 2.0, https://www.flickr.com/photos/22446827@N02/7236020712
-- Scotch shortbread: CDEGlobal, CC BY 2.0, https://www.flickr.com/photos/38623163@N07/7519979640
 - Irish stew: jeffreyw, CC BY 2.0, https://www.flickr.com/photos/7927684@N03/10320713316
-- Königsberger Klopse: johl, CC BY 2.0, https://www.flickr.com/photos/37996627153@N01/36267895723
-- Käsespätzle: Ungry Young Man, CC BY 2.0, https://www.flickr.com/photos/14385354@N00/33032671366
-- Sauerkraut: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/14852372229
 - Laugenbrezeln: joyosity, CC BY 2.0, https://www.flickr.com/photos/33993074@N00/22498231136
-- Zwiebelkuchen: Eljay, CC BY 2.0, https://www.flickr.com/photos/74534949@N00/49728984876
-- Marmorkuchen: sarahstierch, CC BY 2.0, https://www.flickr.com/photos/7633518@N08/52380088582
 - Christstollen: Tim Reckmann | a59.de, CC BY 2.0, https://www.flickr.com/photos/115225894@N07/12164447636
-- Elisenlebkuchen: blumenbiene, CC BY 2.0, https://www.flickr.com/photos/47439717@N05/8295148716
 - Berliner: CharmaineZoe's Marvelous Melange, CC BY 2.0, https://www.flickr.com/photos/53499099@N00/50181419533
-- Rote Grütze: seelensturm, CC BY 2.0, https://www.flickr.com/photos/61404197@N00/8703002330
 - Sate ayam: larryjh1234, CC BY 2.0, https://www.flickr.com/photos/83886716@N00/12218977664
-- Bihun goreng: naotakem, CC BY 2.0, https://www.flickr.com/photos/12832970@N00/7812691304
-- Gudeg: siska maria eviline, CC BY 2.0, https://www.flickr.com/photos/63803822@N06/7984929700
-- Pempek: rotemotorcycle, CC BY 2.0, https://www.flickr.com/photos/197936995@N02/52760770679
 - Rawon: rotemotorcycle, CC BY 2.0, https://www.flickr.com/photos/197936995@N02/52760924390
-- Tumis kangkung: ultrakml, CC BY 2.0, https://www.flickr.com/photos/34948727@N00/15433179101
 - Urap: mainurrisyada, CC BY 2.0, https://www.flickr.com/photos/119972386@N06/13923406433
-- Pecel: Kaeru, CC BY 2.0, https://www.flickr.com/photos/51035756584@N01/30340758481
-- Pisang goreng: chooyutshing, CC BY 2.0, https://www.flickr.com/photos/25802865@N08/54463071234
-- Onde-onde: chooyutshing, public domain, https://www.flickr.com/photos/25802865@N08/54812400559
-- Maultaschen: WordRidden, CC BY 2.0, https://www.flickr.com/photos/97844767@N00/8022821879
-- Gefüllte Paprika: jeffreyw, CC BY 2.0, https://www.flickr.com/photos/7927684@N03/7461795756
-- Grüne Soße: Gwydion M. Williams, CC BY 2.0, https://www.flickr.com/photos/45909111@N00/5891208793
 - Apfelstrudel: Jason M Ramos, CC BY 2.0, https://www.flickr.com/photos/46073115@N06/11064784156
-- Bienenstich: erix!, CC BY 2.0, https://www.flickr.com/photos/68387408@N00/28980317380
-- Kokosmakronen: Stacy Spensley, CC BY 2.0, https://www.flickr.com/photos/21001756@N06/3396616123
-- Kalter Hund: piropiro3, CC BY 2.0, https://www.flickr.com/photos/65630793@N05/25233244053
-- Russischer Zupfkuchen: ThomasKohler, CC BY 2.0, https://www.flickr.com/photos/28077296@N02/5009035155
-- Heidelbeerkuchen: Vegan Feast Catering, CC BY 2.0, https://www.flickr.com/photos/25128194@N02/4825359014
-- Kürbiskuchen: Editor B, CC BY 2.0, https://www.flickr.com/photos/11018968@N00/6309967859
-- Nussecken: manfred-steger.de, CC0, https://www.flickr.com/photos/52982895@N08/49220724238
-- Zimtschnecken: seelensturm, CC BY 2.0, https://www.flickr.com/photos/61404197@N00/11841414474
-- Schweineohren: Valters Krontals, CC BY 2.0, https://www.flickr.com/photos/53442856@N06/8503554446
-- Windbeutel: Sam Howzit, CC BY 2.0, https://www.flickr.com/photos/12508217@N08/14853245296
-- Florentiner: grongar, CC BY 2.0, https://www.flickr.com/photos/70757891@N00/11595762206
-- Apfelkuchen vom Blech: ma_shimaro, CC BY 2.0, https://www.flickr.com/photos/11414181@N08/6924282580
-- Versunkener Apfelkuchen: BruceMatsunaga, CC BY 2.0, https://www.flickr.com/photos/94643613@N00/25810085700
 - Biscotti croccanti: dogplusplus, CC BY 2.0, https://www.flickr.com/photos/96626920@N08/42274789475
 - Arme Ritter: ralph and jenny, CC BY 2.0, https://www.flickr.com/photos/92269745@N00/16251867289
 - Eierkuchen: goldentruffleblog, CC BY 2.0, https://www.flickr.com/photos/197719855@N04/52692949676
 - Hot water gingerbread: ralph and jenny, CC BY 2.0, https://www.flickr.com/photos/92269745@N00/6527308297
-- Victoria sandwiches: say_cheddar, CC BY 2.0, https://www.flickr.com/photos/29271559@N02/3808543198
 - Lemonade: simpleprovisions, CC BY 2.0, https://www.flickr.com/photos/80665970@N03/15800334210
-- Rinderrouladen: crosathorian, CC BY 2.0, https://www.flickr.com/photos/91084415@N00/15244250717
-- Sauerbraten: adactio, CC BY 2.0, https://www.flickr.com/photos/74105777@N00/10501567275
-- Rindergulasch: seelensturm, CC BY 2.0, https://www.flickr.com/photos/61404197@N00/4153250706
-- Hähnchenschnitzel: jeffreyw, CC BY 2.0, https://www.flickr.com/photos/7927684@N03/12915607034
-- Putenschnitzel Wiener Art: tribp, CC BY 2.0, https://www.flickr.com/photos/82088316@N05/9299930183
-- Currywurst: Dominik Schwind, CC BY 2.0, https://www.flickr.com/photos/51035724167@N01/6143808772
-- Bratkartoffeln: chooyutshing, CC BY 2.0, https://www.flickr.com/photos/25802865@N08/52965087886
-- Bauernbrot: grongar, CC BY 2.0, https://www.flickr.com/photos/70757891@N00/4291049603
-- Streuselkuchen: photoskate, CC BY 2.0, https://www.flickr.com/photos/44447572@N06/5531633018
-- Grießbrei: storebukkebruse, CC BY 2.0, https://www.flickr.com/photos/8536261@N07/4801205751
-- Bratapfel: Alabama Extension, CC0, https://www.flickr.com/photos/184594136@N08/50495420941
 - Bakso kuah: closari, CC BY 2.0, https://www.flickr.com/photos/9472272@N08/2388930856
 - Perkedel jagung: *_*, CC BY 2.0, https://www.flickr.com/photos/22539273@N00/32963590453
 - Sambal terasi: PHOTO/arts Magazine, CC BY 2.0, https://www.flickr.com/photos/92357396@N00/3817522513
-- Lumpia sayur: Gary Soup, CC BY 2.0, https://www.flickr.com/photos/87117631@N00/21832206404
-- Spargelcremesuppe: corsi photo, CC BY 2.0, https://www.flickr.com/photos/11211909@N00/7291055850
 - Schwarzwälder Kirschtorte: amanderson2, CC BY 2.0, https://www.flickr.com/photos/49399018@N00/40415313823
-- Spekulatius: The Marmot, CC BY 2.0, https://www.flickr.com/photos/38142119@N00/25841384343
-- Sonntagsbrötchen: Falko Tetzlaff, CC0, https://www.flickr.com/photos/184771871@N05/48836253053
 - Zitronen-Joghurt-Gugelhupf: Stacy Spensley, CC BY 2.0, https://www.flickr.com/photos/21001756@N06/4238371021
 - Sandkuchen: theogeo, CC BY 2.0, https://www.flickr.com/photos/91252560@N00/1464397653
-- Baumkuchenspitzen: Jun Seita, CC BY 2.0, https://www.flickr.com/photos/90454079@N00/11112852645
-- Biskuitrolle: kazuh, CC BY 2.0, https://www.flickr.com/photos/49503142703@N01/2096117
-- Karottenkuchen vom Blech: Renzelle Mae Abasolo, CC BY 2.0, https://www.flickr.com/photos/37796692@N05/8109193348
 - Zucchinikuchen: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/30982869321
 - Spitzbuben: kurmanstaff, CC BY 2.0, https://www.flickr.com/photos/62558987@N07/49123070123
-- Schwarz-Weiß-Gebäck: NGI197, CC BY 2.0, https://www.flickr.com/photos/65225429@N04/5938471647
-- Haferflockenplätzchen: dogplusplus, CC BY 2.0, https://www.flickr.com/photos/96626920@N08/29306728348
-- Gebrannte Mandeln: jshontz, CC BY 2.0, https://www.flickr.com/photos/29332685@N07/6459888545
 - Schokomuffins: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/32737621805
 - Schokoladenpudding: kae71463, CC BY 2.0, https://www.flickr.com/photos/75231152@N00/5393847877
-- Zitronencreme: Stacy Spensley, CC BY 2.0, https://www.flickr.com/photos/21001756@N06/4809132132
-- Apfelmus: Stacy Spensley, CC BY 2.0, https://www.flickr.com/photos/21001756@N06/4319956301
-- Spaghettieis: punctuated, CC BY 2.0, https://www.flickr.com/photos/8567662@N02/5774888188
-- Roggenmischbrot: Beckmann's Old World Bakery, CC BY 2.0, https://www.flickr.com/photos/60413841@N08/5530128104
-- Vollkornbrot: muffinn, CC BY 2.0, https://www.flickr.com/photos/26445715@N00/8360648927
-- Körnerbrötchen: Martin Pettitt, CC BY 2.0, https://www.flickr.com/photos/95012874@N00/27370424584
 - Laugenbrötchen: goodiesfirst, CC BY 2.0, https://www.flickr.com/photos/49215102@N00/4431223174
-- Rosinenstuten: jeffreyw, CC BY 2.0, https://www.flickr.com/photos/7927684@N03/4198418080
-- Schüttelbrot: zimpenfish, CC BY 2.0, https://www.flickr.com/photos/12708857@N00/437993437
-- Lachsaufstrich: David Jackmanson, CC BY 2.0, https://www.flickr.com/photos/58301516@N00/52120210102
-- Tomatencremesuppe: Rachel Tayse, CC BY 2.0, https://www.flickr.com/photos/11921146@N03/4474476125
-- Blumenkohlsuppe: thepinkpeppercorn, CC BY 2.0, https://www.flickr.com/photos/33904751@N04/4298446668
-- Champignoncremesuppe: kimberlykv, CC BY 2.0, https://www.flickr.com/photos/87542849@N00/5339852837
 - Lauchcremesuppe: Homedust, CC BY 2.0, https://www.flickr.com/photos/159630537@N08/42989010822
-- Bärlauchsuppe: HerryLawford, CC BY 2.0, https://www.flickr.com/photos/32662631@N00/49781658836
 - Graupensuppe: kurmanstaff, CC BY 2.0, https://www.flickr.com/photos/62558987@N07/23485357759
 - Bohneneintopf mit Tomaten: emmadiscovery, CC BY 2.0, https://www.flickr.com/photos/8174757@N02/6063498923
-- Jägerschnitzel: elsie.hui, CC BY 2.0, https://www.flickr.com/photos/91188380@N05/14706149027
-- Cordon bleu mit Pute: kimberlykv, CC BY 2.0, https://www.flickr.com/photos/87542849@N00/3556632858
 - Forelle Müllerin: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/21860323709
-- Reibekuchen mit Lachs: goodiesfirst, CC BY 2.0, https://www.flickr.com/photos/49215102@N00/3937451109
 - Bohnensalat: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/14841397968
-- Kroketten: kurmanstaff, CC BY 2.0, https://www.flickr.com/photos/62558987@N07/25360854235
-- Rösti-Ecken: ImpromptuKitchen, CC BY 2.0, https://www.flickr.com/photos/74046279@N05/8616887148
-- Buchweizenpfannkuchen: t-dubisme, CC BY 2.0, https://www.flickr.com/photos/64685095@N00/6400761753
 - Knuspermüsli: Stacy Spensley, CC BY 2.0, https://www.flickr.com/photos/21001756@N06/4402862563
-- Kirsch-Käsekuchen: The Marmot, CC BY 2.0, https://www.flickr.com/photos/38142119@N00/34096604231
-- Pflaumenkuchen mit Rührteig: seelensturm, CC BY 2.0, https://www.flickr.com/photos/61404197@N00/6339198729
-- Birnenkuchen: corsi photo, CC BY 2.0, https://www.flickr.com/photos/11211909@N00/27232102417
-- Apfelkuchen mit Guss: Kai Hendry, CC BY 2.0, https://www.flickr.com/photos/16105436@N00/4060451946
-- Erdbeer-Biskuitboden: syvwlch, CC BY 2.0, https://www.flickr.com/photos/27164521@N00/4891313030
 - Heidelbeer-Buttermilch-Kuchen: kae71463, CC BY 2.0, https://www.flickr.com/photos/75231152@N00/5394447030
 - Orangenkuchen: ella.o, CC BY 2.0, https://www.flickr.com/photos/155807330@N05/48839116778
 - Kaffeekuchen: dichohecho, CC BY 2.0, https://www.flickr.com/photos/8978957@N07/4330736172
 - Schokoladentorte: kimberlykv, CC BY 2.0, https://www.flickr.com/photos/87542849@N00/4222665114
-- Möhrenmuffins: realfoodforager, CC BY 2.0, https://www.flickr.com/photos/64326243@N07/8552975848
-- Lebkuchenmänner: Gwyrosydd, CC BY 2.0, https://www.flickr.com/photos/57201140@N08/5609831971
 - Marzipankartoffeln: Tim Reckmann | a59.de, CC BY 2.0, https://www.flickr.com/photos/115225894@N07/12163898795
 - Früchtebrot: kurmanstaff, CC BY 2.0, https://www.flickr.com/photos/62558987@N07/49239909576
 - Joghurtcreme mit Beeren: kimberlykv, CC BY 2.0, https://www.flickr.com/photos/87542849@N00/3706381685
-- Apfeltaschen: mitchenall, CC BY 2.0, https://www.flickr.com/photos/85996011@N00/7300908734
-- Kirschtaschen: kurmanstaff, CC BY 2.0, https://www.flickr.com/photos/62558987@N07/49265863683
-- Erdbeer-Sahne-Torte: Kelly Hunter, CC BY 2.0, https://www.flickr.com/photos/47149893@N07/9827093964
 - Heidelbeermuffins: thebittenword.com, CC BY 2.0, https://www.flickr.com/photos/22198928@N00/3640781431
-- Walnusskuchen: chooyutshing, public domain, https://www.flickr.com/photos/25802865@N08/54672901384
 - Linzertorte: TheHungryDudes, CC BY 2.0, https://www.flickr.com/photos/47854142@N04/5552944846
-- Schoko-Haferkekse: Steam Pipe Trunk Distribution Venue, CC BY 2.0, https://www.flickr.com/photos/65067366@N00/53749911897
-- Tassenkuchen: jjeff, CC BY 2.0, https://www.flickr.com/photos/48889037035@N01/3053033784
 - Joghurtkuchen: Stacy Spensley, CC BY 2.0, https://www.flickr.com/photos/21001756@N06/4643352093
 - Hähnchenspieße: KFoodaddict, CC BY 2.0, https://www.flickr.com/photos/61056459@N05/6325410086
-- Rinderschmorbraten: jeffreyw, CC BY 2.0, https://www.flickr.com/photos/7927684@N03/7331360786
-- Frikadellen in Tomatensoße: manda_wong, CC BY 2.0, https://www.flickr.com/photos/86227611@N00/4756420357
-- Nudeln mit Hacksoße: chooyutshing, public domain, https://www.flickr.com/photos/25802865@N08/54706781448
 - Döner-Sandwich mit Hähnchen: Tim Reckmann | a59.de, CC BY 2.0, https://www.flickr.com/photos/115225894@N07/16131797939
 - Möhrensuppe mit Ingwer: JamesCohen, CC BY 2.0, https://www.flickr.com/photos/31599292@N00/6738184447
 - Erbsencremesuppe mit Minze: T.Tseng, CC BY 2.0, https://www.flickr.com/photos/68147320@N02/9753071063
-- Kartoffelsuppe mit Lachs: comedy_nose, CC BY 2.0, https://www.flickr.com/photos/23408922@N07/52690978908
 - Glasierte Möhren: sousvideguy, CC BY 2.0, https://www.flickr.com/photos/140547216@N04/27607341317
-- Erdbeerquark: t-mizo, CC BY 2.0, https://www.flickr.com/photos/47626742@N07/6243404813
-- Kirsch-Joghurt-Eis: jules:stonesoup, CC BY 2.0, https://www.flickr.com/photos/58367355@N00/37680861211
-- Nastar nanas: chooyutshing, CC BY 2.0, https://www.flickr.com/photos/25802865@N08/53078605168
-- Bolu pandan: chooyutshing, public domain, https://www.flickr.com/photos/25802865@N08/55190000851
-- Kue ku: chooyutshing, public domain, https://www.flickr.com/photos/25802865@N08/54803654555
-- Kue semprong: chooyutshing, CC BY 2.0, https://www.flickr.com/photos/25802865@N08/53564062798
-- Singkong keju: fugzu, CC BY 2.0, https://www.flickr.com/photos/70253321@N00/6429782905
-- Gulai kambing: Seph Swain, CC BY 2.0, https://www.flickr.com/photos/23149749@N08/2315806563
-- Mi Aceh: rendy cipta muliawan, CC BY 2.0, https://www.flickr.com/photos/97555709@N06/12858091573
-- Nasi biryani ayam: gavinwhitner, CC BY 2.0, https://www.flickr.com/photos/156466858@N02/42778426030
-- Ayam penyet: Kai Hendry, CC BY 2.0, https://www.flickr.com/photos/16105436@N00/11301381475
-- Otak-otak: closari, CC BY 2.0, https://www.flickr.com/photos/9472272@N08/2423545260
 - Kepiting saus Padang: jh_tan84, CC BY 2.0, https://www.flickr.com/photos/21045446@N00/9474086940
 - Cumi goreng tepung: pointnshoot, CC BY 2.0, https://www.flickr.com/photos/18244673@N00/464819704
-- Sambal kacang: grongar, CC BY 2.0, https://www.flickr.com/photos/70757891@N00/13198250723
-- Sup bakso ikan: chooyutshing, CC BY 2.0, https://www.flickr.com/photos/25802865@N08/53590140731
 - Roti cane: Geoff Peters 604, CC BY 2.0, https://www.flickr.com/photos/54359128@N00/4553382417
 - Brownies pisang: Vegan Feast Catering, CC BY 2.0, https://www.flickr.com/photos/25128194@N02/4466939303
-- Kue jahe kering: byzantiumbooks, CC BY 2.0, https://www.flickr.com/photos/10688882@N00/51406638984
-- Kue selai stroberi: moonlightbulb, CC BY 2.0, https://www.flickr.com/photos/24532534@N02/4353050292
-- Pai cokelat: spongebabyalwaysfull, CC0, https://www.flickr.com/photos/73080909@N03/10737113103
-- Bakpao ayam: elsie.hui, CC BY 2.0, https://www.flickr.com/photos/91188380@N05/12918248134
-- Roti tawar pandan: chooyutshing, CC BY 2.0, https://www.flickr.com/photos/25802865@N08/52808649105
+- Kedgeree: jules, CC BY 2.0, https://www.flickr.com/photos/stone-soup/4461810372
+- Kısır: seelensturm, CC BY 2.0, https://www.flickr.com/photos/61404197@N00/5067864951
+- Onde-onde: chooyutshing, public domain, https://www.flickr.com/photos/25802865@N08/54812400559
+- Florentiner: grongar, CC BY 2.0, https://www.flickr.com/photos/70757891@N00/11595762206
+- Sonntagsbrötchen: Falko Tetzlaff, CC0, https://www.flickr.com/photos/184771871@N05/48836253053
+- Nasi biryani ayam: gavinwhitner, CC BY 2.0, https://www.flickr.com/photos/156466858@N02/42778426030
