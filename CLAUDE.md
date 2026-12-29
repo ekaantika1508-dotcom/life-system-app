@@ -487,7 +487,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Packs that arrive must never redraw a page while a file is being chosen (`#ppFile`); the block hands on the change event of a file field that was redrawn meanwhile.
 - Tests draw 3D in software and are slower: run the app check in parts (phone and desktop apart).
 - Files: `/mnt/project-files/app/v3.12/`.
-- The website (pflegiora.de) and the app belong together (owner, 29 Dec 2026): same colours, same objects, one account (the app's). `SITE50` switches the website card on Home on; set it to 1 only when pflegiora.de really shows the site.
+- The website (pflegiora.de) and the app belong together (owner, 29 Dec 2026): same colours, same objects, one account (the app's). The website is live since 29 Dec 2026 (v3.17): `SITE50` = 1, every link to it goes through `WU('#part')`, which adds the language. PFLEGIORA is a brand, not a registered company: never call it a company. Legal notice and address stand only on the website, the app links to them.
 
 ## Term cards, photos of dishes, our story (v3.13)
 - Owner's wishes (29 Dec 2026). View `#pcards` (block "v3.13"), only where `PFV()` is true: cards from the nursing glossary, `S.pgd` direction (0 German first, 1 translation, 2 explanation, 3 mixed), progress `S.pgc[German term]` = [box, due day], saved `S.pgs`, hints `S.pgn`, second language `S.pgl`. It replaced the single flashcard on `#pwords`.
