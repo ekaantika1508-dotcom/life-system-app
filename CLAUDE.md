@@ -441,7 +441,7 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - `COUNT38()` counts `.big` numbers up once when a page opens; the final text is always the original one.
 - Dark mode: cards are translucent over a soft light in the accent colour. No blur filters, they cost battery.
 - The course video is now number 29. Files: `/mnt/project-files/app/v3.6/`.
-- Owner (28 Dec 2026): the interactive room is the FIRST thing one sees when the app opens, in every look. Nothing may stand above it on Home; the picture of the look is inside `#day30`. A start of the installed app with `#dashboard` (old installations) opens Home.
+- Owner (28 and 30 Dec 2026): the house from outside (v3.21) is the FIRST thing one sees when the app opens, in every look. Nothing may stand above it on Home; the picture of the look is inside `#day30`. A start of the installed app with `#dashboard` (old installations) opens Home.
 - v3.6.1: on the phone, labels in the room that would be cut off are hidden and arrows at the sides (`EDGE39`) show that it goes on; at rest the room is always drawn sharp. The scrapbook page shows 12 themes first, a button opens the rest. Every input needs the common field style: check new pages with `/mnt/project-files/app/v3.6/pr.js` (small fields, tables that are too wide, cards that touch).
 - v3.6.2 (owner, 28 Dec 2026): opening the installed app always shows the room first: every fresh start, also after the reload of an update, and after ten minutes in the background. `STAY62` lists the pages that stay open because something is under way (editor, timer, exam, recipe ...); a new page of that kind belongs there.
 
@@ -526,10 +526,19 @@ Single-file PWA (`index.html` + `sw.js`), hosted on GitHub Pages from `main` (ro
 - Owner's wish: the app is checked every 6 months (8 January and 8 July) for bugs, security and scientific updates; the website does the same on 5 January and 5 July.
 
 ## The house (v3.20)
-- Owner's wish (29 Dec 2026): the app is a house one can walk through. Home stays the main room; behind it lie `#rooms/<key>`: planner, kitchen, living, garden, study, studio, care (nursing roles only). The ordinary menu stays exactly as it is; the rooms are an extra way.
+- Owner's wish (29 Dec 2026): the app is a house one can walk through. Behind the front door lie the main room and `#rooms/<key>`: planner, kitchen, living, garden, study, studio, care (nursing roles only). The ordinary menu stays exactly as it is; the rooms are an extra way.
 - Block "v3.20.0": `TH[room]()` lists the things `[key, name, pages]`; a thing with several pages asks first (`#ch60`). Pages that do not fit the person stay out (`can`). `data-to` = the exact card on the page (`X60.to`). A new page of the app gets a place on a thing here, in the same release.
 - `H` = places of things, clock and live boards in 0 to 1 plus their depth, written by the build from the 3D scene. After any change to a scene render the room again and build again.
 - The room block of v3.3 draws all rooms: `RM60()` = room from the address, '' = main room. Pictures `data/look/r/<room>-<mood>.webp` (five moods), `<room>-z.png` depth (white = near), `garden-w.png` leaves that move, `t/<room>-<mood>.webp` for the plan of the house (`HS60`). Raise `?m=` in `pic`, `HS60` and the depth address when a picture changes.
 - A page opened from a room leads back into that room (`X60.fr`, read by `upOf`) until the person uses the menu. Test it on the phone after changes to the navigation.
 - Month board, menu board and shopping note show the person's real entries (`LIVE60`); the pictures themselves are blank there. Clocks have no hands in the picture.
 - Texts `/mnt/project-files/app/v3.20/build/t60.py`, scenes and light `/mnt/project-files/app/v3.20/gen/` (`moods.py ROOM WIDTH SAMPLES`: sun, sky, lamps and windows are rendered apart and mixed into five moods).
+
+## One house, first-person walks (v3.21)
+- Owner's wishes (30 Dec 2026): Home is ONE whole 3D house seen from outside, because PFLEGIORA is a brand with a big meaning: a house in which people discover and learn many things. No row of small room pictures. Changing rooms always looks like walking there in first person.
+- `RM60()` = `'house'` (Home, `#hub`), `''` (main room, `#rooms/main`, the room of v3.3), otherwise the key of the room. `KY(hash)` gives the same for any address, null for a page. `SC61(k)` draws a scene, `ROOM33()` the main room, `HS60()` the coloured doors under a room, `CO61` their colours (the same as shutters, awnings and doors in the hall: a room has ONE colour everywhere). A new room needs a window or door in the house, a colour, a door in the hall and pictures.
+- Walking: `lib/world/walk.js` (three.js, loaded when needed). `X60.walk(address, element, fallback)` starts it for things in a room, coloured doors and the back button; the ordinary menu opens at once. Pictures `data/look/h/`: `hall-<mood>` (all surfaces and doors), `<room>-<mood>` (wide view) with `-z` (distance), `front-<mood>` (front door), `meta.json` (cameras, colours). The two ends of a walk are the pictures of `data/look/r/`, so both must come from the same scene. If something is missing or slow, the zoom of v3.3 or the plain page change follows; with `prefers-reduced-motion` there is no walk.
+- After a change to a scene: render the room (r and wide view) again, then `walkpics.py`, `housepics.py`, and look at the walk picture by picture (`wk.js`). Raise `V` in `walk.js` and `?m=` in `pic`.
+- Films from the main room are kept only for journal, crafts, focus, laptop and the clock.
+- Photos of dishes: 21 more were taken out (30 Dec 2026) because they did not match the dish exactly; 151 are left. Do not bring them back.
+- Files: `/mnt/project-files/app/v3.21/`.
